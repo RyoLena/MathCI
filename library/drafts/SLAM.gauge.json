@@ -1,0 +1,33 @@
+{
+  "id": "SLAM.gauge",
+  "title": "二维位姿图 · 公共平移和旋转不改变相对观测",
+  "note": "使用同一个世界系变换左乘两个节点。公共坐标变换无法由这条相对边区分。绝对先验会改变此结论。",
+  "uses": [
+    "SE2.relative"
+  ],
+  "vars": [
+    "C",
+    "S",
+    "tx",
+    "ty"
+  ],
+  "let": {
+    "Xi": "C*xi-S*yi+tx",
+    "Yi": "S*xi+C*yi+ty",
+    "Xj": "C*xj-S*yj+tx",
+    "Yj": "S*xj+C*yj+ty",
+    "Ci": "C*ci-S*si",
+    "Si": "S*ci+C*si",
+    "Cj": "C*cj-S*sj",
+    "Sj": "S*cj+C*sj"
+  },
+  "assume": [
+    "C**2+S**2==1"
+  ],
+  "claims": [
+    "Ci*(Xj-Xi)+Si*(Yj-Yi)==relx",
+    "-Si*(Xj-Xi)+Ci*(Yj-Yi)==rely",
+    "Ci*Cj+Si*Sj==relc",
+    "Ci*Sj-Si*Cj==rels"
+  ]
+}

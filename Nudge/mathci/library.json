@@ -1,0 +1,3882 @@
+{
+  "history": {
+    "A.all": [
+      {
+        "version": 1,
+        "doc": {
+          "format": "mathci/2",
+          "id": "A.all",
+          "title": "十条全被曲率门禁淘汰，回退引发左舵",
+          "vars": [],
+          "assume": [],
+          "let": {},
+          "steps": [
+            "unresolved(\"缺十条实际参数、离散采样、逐条淘汰原因、回退标志及同拍控制输出\")"
+          ],
+          "note": ""
+        },
+        "fingerprint": "6e66c480d7d7de59e3664c0bf2d8ddfc41cd651e03e808f55fe93ef2b20a90b7",
+        "engine": "b20cdf5c2dec7055fdc725b3b4e9ed8af1f00db402e39d2141eb0ad4f60543dc",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "UNKNOWN",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L1",
+            "kind": "input",
+            "title": "输入",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "unresolved(\"缺十条实际参数、离散采样、逐条淘汰原因、回退标志及同拍控制输出\")",
+            "status": "UNKNOWN",
+            "message": "待形式化 unresolved(\"缺十条实际参数、离散采样、逐条淘汰原因、回退标志及同拍控制输出\")"
+          }
+        ],
+        "assumptions": [],
+        "proved": [],
+        "message": "待形式化 unresolved(\"缺十条实际参数、离散采样、逐条淘汰原因、回退标志及同拍控制输出\")",
+        "time": "2026-12-31T08:56:31+00:00"
+      },
+      {
+        "version": 2,
+        "doc": {
+          "format": "mathci/2",
+          "id": "A.all",
+          "title": "十条全被曲率门禁淘汰，回退引发左舵",
+          "vars": [],
+          "assume": [],
+          "let": {},
+          "steps": [
+            "unresolved(\"缺十条实际参数、离散采样、逐条淘汰原因、回退标志及同拍控制输出\")"
+          ],
+          "note": ""
+        },
+        "fingerprint": "f8c86448088bdaaed71d905eb821a44e51ba08897020270febad80c3aa2cd6d5",
+        "engine": "927b9404044a374eff3b0c67836d592f391478c274065c2e90203de236c93983",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "UNKNOWN",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L1",
+            "kind": "input",
+            "title": "输入",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "unresolved(\"缺十条实际参数、离散采样、逐条淘汰原因、回退标志及同拍控制输出\")",
+            "status": "UNKNOWN",
+            "message": "待形式化 unresolved(\"缺十条实际参数、离散采样、逐条淘汰原因、回退标志及同拍控制输出\")"
+          }
+        ],
+        "assumptions": [],
+        "proved": [],
+        "message": "待形式化 unresolved(\"缺十条实际参数、离散采样、逐条淘汰原因、回退标志及同拍控制输出\")",
+        "time": "2026-12-31T09:05:56+00:00"
+      }
+    ],
+    "A.angle": [
+      {
+        "version": 1,
+        "doc": {
+          "format": "mathci/2",
+          "id": "A.angle",
+          "title": "初始斜率及剩余横移量",
+          "vars": [],
+          "assume": [],
+          "let": {},
+          "steps": [
+            "atan(-0.212556562)<-12*pi()/180",
+            "-12*pi()/180<atan(-0.212556561)",
+            "-0.65-(-0.05)=-0.60",
+            "approx(5.774*0.60,3.46,0.005)"
+          ],
+          "note": ""
+        },
+        "fingerprint": "bbcfc75f4ecc2b9847bb90226b3ba17bb52975b2264cf36fe2f3896f226f5e52",
+        "engine": "b20cdf5c2dec7055fdc725b3b4e9ed8af1f00db402e39d2141eb0ad4f60543dc",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "VERIFIED",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "atan(-0.212556562)<-12*pi()/180",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 2 步",
+            "required": true,
+            "statement": "-12*pi()/180<atan(-0.212556561)",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 3 步",
+            "required": true,
+            "statement": "-0.65-(-0.05)=-0.60",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 4 步",
+            "required": true,
+            "statement": "approx(5.774*0.60,3.46,0.005)",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          }
+        ],
+        "assumptions": [],
+        "proved": [
+          "atan(-0.212556562)<-12*pi()/180",
+          "-12*pi()/180<atan(-0.212556561)",
+          "-0.65-(-0.05)=-0.60",
+          "approx(5.774*0.60,3.46,0.005)"
+        ],
+        "message": "4 步及相关运算条件全部通过",
+        "time": "2026-12-31T08:56:31+00:00"
+      },
+      {
+        "version": 2,
+        "doc": {
+          "format": "mathci/2",
+          "id": "A.angle",
+          "title": "初始斜率及剩余横移量",
+          "vars": [],
+          "assume": [],
+          "let": {},
+          "steps": [
+            "atan(-0.212556562)<-12*pi()/180",
+            "-12*pi()/180<atan(-0.212556561)",
+            "-0.65-(-0.05)=-0.60",
+            "approx(5.774*0.60,3.46,0.005)"
+          ],
+          "note": ""
+        },
+        "fingerprint": "ed41b3b3c888865143c45fa1b74856ad8726d20e4d7ac8fc2f20268f6f7410d1",
+        "engine": "927b9404044a374eff3b0c67836d592f391478c274065c2e90203de236c93983",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "VERIFIED",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "atan(-0.212556562)<-12*pi()/180",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 2 步",
+            "required": true,
+            "statement": "-12*pi()/180<atan(-0.212556561)",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 3 步",
+            "required": true,
+            "statement": "-0.65-(-0.05)=-0.60",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 4 步",
+            "required": true,
+            "statement": "approx(5.774*0.60,3.46,0.005)",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          }
+        ],
+        "assumptions": [],
+        "proved": [
+          "atan(-0.212556562)<-12*pi()/180",
+          "-12*pi()/180<atan(-0.212556561)",
+          "-0.65-(-0.05)=-0.60",
+          "approx(5.774*0.60,3.46,0.005)"
+        ],
+        "message": "4 步及相关运算条件全部通过",
+        "time": "2026-12-31T09:05:56+00:00"
+      }
+    ],
+    "A.boundary": [
+      {
+        "version": 1,
+        "doc": {
+          "format": "mathci/2",
+          "id": "A.boundary",
+          "title": "五次插值的六个边界条件及几何曲率",
+          "vars": [
+            "u",
+            "L",
+            "D",
+            "m"
+          ],
+          "assume": [
+            "L>0",
+            "0<=u<=1"
+          ],
+          "let": {
+            "f": "10*u^3-15*u^4+6*u^5",
+            "g": "u-6*u^3+8*u^4-3*u^5",
+            "y": "D*f+L*m*g",
+            "p": "diff(y,u)/L",
+            "q": "diff(p,u)/L",
+            "K2": "q^2/(1+p^2)^3"
+          },
+          "steps": [
+            "implies(u=0,y=0 and p=m and q=0)",
+            "implies(u=1,y=D and p=0 and q=0)",
+            "K2<=q^2"
+          ],
+          "note": "假设局部参考线笔直，横移终点斜率和首尾二阶导为零，u=s/L。"
+        },
+        "fingerprint": "e7a8cd84daf40127587282be0c43131d2cd4b9c2192a554361713092a5fad153",
+        "engine": "b20cdf5c2dec7055fdc725b3b4e9ed8af1f00db402e39d2141eb0ad4f60543dc",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "VERIFIED",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L1",
+            "kind": "domain",
+            "title": "定义域",
+            "why": "(L) != 0",
+            "required": true,
+            "statement": "定义",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L1",
+            "kind": "domain",
+            "title": "定义域",
+            "why": "(L) != 0",
+            "required": true,
+            "statement": "定义",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L1",
+            "kind": "domain",
+            "title": "定义域",
+            "why": "((1+p**2)**3) != 0",
+            "required": true,
+            "statement": "定义",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "implies(u=0,y=0 and p=m and q=0)",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 2 步",
+            "required": true,
+            "statement": "implies(u=1,y=D and p=0 and q=0)",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 3 步",
+            "required": true,
+            "statement": "K2<=q^2",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          }
+        ],
+        "assumptions": [
+          "L>0",
+          "0<=u<=1"
+        ],
+        "proved": [
+          "implies(u=0,y=0 and p=m and q=0)",
+          "implies(u=1,y=D and p=0 and q=0)",
+          "K2<=q^2"
+        ],
+        "message": "3 步及相关运算条件全部通过",
+        "time": "2026-12-31T08:56:31+00:00"
+      },
+      {
+        "version": 2,
+        "doc": {
+          "format": "mathci/2",
+          "id": "A.boundary",
+          "title": "五次插值的六个边界条件及几何曲率",
+          "vars": [
+            "u",
+            "L",
+            "D",
+            "m"
+          ],
+          "assume": [
+            "L>0",
+            "0<=u<=1"
+          ],
+          "let": {
+            "f": "10*u^3-15*u^4+6*u^5",
+            "g": "u-6*u^3+8*u^4-3*u^5",
+            "y": "D*f+L*m*g",
+            "p": "diff(y,u)/L",
+            "q": "diff(p,u)/L",
+            "K2": "q^2/(1+p^2)^3"
+          },
+          "steps": [
+            "implies(u=0,y=0 and p=m and q=0)",
+            "implies(u=1,y=D and p=0 and q=0)",
+            "K2<=q^2"
+          ],
+          "note": "假设局部参考线笔直，横移终点斜率和首尾二阶导为零，u=s/L。"
+        },
+        "fingerprint": "f644555e2745f8d7746f78a6994698c562cdf11f97a71f829ba31fa8c684453c",
+        "engine": "927b9404044a374eff3b0c67836d592f391478c274065c2e90203de236c93983",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "VERIFIED",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L1",
+            "kind": "domain",
+            "title": "定义域",
+            "why": "(L) != 0",
+            "required": true,
+            "statement": "定义",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L1",
+            "kind": "domain",
+            "title": "定义域",
+            "why": "(L) != 0",
+            "required": true,
+            "statement": "定义",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L1",
+            "kind": "domain",
+            "title": "定义域",
+            "why": "((1+p**2)**3) != 0",
+            "required": true,
+            "statement": "定义",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "implies(u=0,y=0 and p=m and q=0)",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 2 步",
+            "required": true,
+            "statement": "implies(u=1,y=D and p=0 and q=0)",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 3 步",
+            "required": true,
+            "statement": "K2<=q^2",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          }
+        ],
+        "assumptions": [
+          "L>0",
+          "0<=u<=1"
+        ],
+        "proved": [
+          "implies(u=0,y=0 and p=m and q=0)",
+          "implies(u=1,y=D and p=0 and q=0)",
+          "K2<=q^2"
+        ],
+        "message": "3 步及相关运算条件全部通过",
+        "time": "2026-12-31T09:05:56+00:00"
+      }
+    ],
+    "A.distance": [
+      {
+        "version": 1,
+        "doc": {
+          "format": "mathci/2",
+          "id": "A.distance",
+          "title": "同一静止障碍、同一纵向坐标的距离账",
+          "vars": [],
+          "assume": [],
+          "let": {},
+          "steps": [
+            "3.5-0.8=2.2",
+            "3.5-0.8=2.7",
+            "3.5-0.8-2.2=0.5",
+            "0.80*0.3=0.24"
+          ],
+          "note": "最后一项仅按恒速 0.80 m/s 计算。若前缘、投影或目标改变，原距离账不能直接套用。"
+        },
+        "fingerprint": "2fc17fa35533002cdaa9253de68a9928cfbce8342b59b980ad42ca97e191083e",
+        "engine": "b20cdf5c2dec7055fdc725b3b4e9ed8af1f00db402e39d2141eb0ad4f60543dc",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "FAILED",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "3.5-0.8=2.2",
+            "status": "FAILED",
+            "message": "关系不成立，左边 27/10，右边 11/5",
+            "witness": {},
+            "reason": "counterexample",
+            "sides": [
+              "27/10",
+              "11/5"
+            ]
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 2 步",
+            "required": true,
+            "statement": "3.5-0.8=2.7",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 3 步",
+            "required": true,
+            "statement": "3.5-0.8-2.2=0.5",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 4 步",
+            "required": true,
+            "statement": "0.80*0.3=0.24",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          }
+        ],
+        "assumptions": [],
+        "proved": [
+          "3.5-0.8=2.7",
+          "3.5-0.8-2.2=0.5",
+          "0.80*0.3=0.24"
+        ],
+        "reason": "counterexample",
+        "message": "关系不成立，左边 27/10，右边 11/5",
+        "witness": {},
+        "time": "2026-12-31T08:56:31+00:00"
+      },
+      {
+        "version": 2,
+        "doc": {
+          "format": "mathci/2",
+          "id": "A.distance",
+          "title": "同一静止障碍、同一纵向坐标的距离账",
+          "vars": [],
+          "assume": [],
+          "let": {},
+          "steps": [
+            "3.5-0.8=2.2",
+            "3.5-0.8=2.7",
+            "3.5-0.8-2.2=0.5",
+            "0.80*0.3=0.24"
+          ],
+          "note": "最后一项仅按恒速 0.80 m/s 计算。若前缘、投影或目标改变，原距离账不能直接套用。"
+        },
+        "fingerprint": "7471fde76e5f6a0db08f731b8bd4489d9bcef5b36c1d03103fbed502b58196a5",
+        "engine": "927b9404044a374eff3b0c67836d592f391478c274065c2e90203de236c93983",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "FAILED",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "3.5-0.8=2.2",
+            "status": "FAILED",
+            "message": "关系不成立，左边 27/10，右边 11/5",
+            "witness": {},
+            "reason": "counterexample",
+            "sides": [
+              "27/10",
+              "11/5"
+            ]
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 2 步",
+            "required": true,
+            "statement": "3.5-0.8=2.7",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 3 步",
+            "required": true,
+            "statement": "3.5-0.8-2.2=0.5",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 4 步",
+            "required": true,
+            "statement": "0.80*0.3=0.24",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          }
+        ],
+        "assumptions": [],
+        "proved": [
+          "3.5-0.8=2.7",
+          "3.5-0.8-2.2=0.5",
+          "0.80*0.3=0.24"
+        ],
+        "reason": "counterexample",
+        "message": "关系不成立，左边 27/10，右边 11/5",
+        "witness": {},
+        "time": "2026-12-31T09:05:56+00:00"
+      }
+    ],
+    "A.gate": [
+      {
+        "version": 1,
+        "doc": {
+          "format": "mathci/2",
+          "id": "A.gate",
+          "title": "示例曲线在整个区间都不超过门限吗",
+          "vars": [
+            "u"
+          ],
+          "assume": [
+            "0<=u<=1"
+          ],
+          "let": {
+            "D": "-0.60",
+            "L": "1",
+            "m": "-0.212556562",
+            "f": "10*u^3-15*u^4+6*u^5",
+            "g": "u-6*u^3+8*u^4-3*u^5",
+            "y": "D*f+L*m*g",
+            "p": "diff(y,u)/L",
+            "q": "diff(p,u)/L",
+            "K2": "q^2/(1+p^2)^3"
+          },
+          "steps": [
+            "K2<=0.52^2"
+          ],
+          "note": ""
+        },
+        "fingerprint": "7678de2483ce7f35430c50721c01677db4fa1037cbfad91844970b4f8e4ffac0",
+        "engine": "b20cdf5c2dec7055fdc725b3b4e9ed8af1f00db402e39d2141eb0ad4f60543dc",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "FAILED",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L1",
+            "kind": "domain",
+            "title": "定义域",
+            "why": "((1+p**2)**3) != 0",
+            "required": true,
+            "statement": "定义",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "K2<=0.52^2",
+            "status": "FAILED",
+            "message": "关系不成立，左边 2560896169677102343407830801842176000000000000000000000000000000/628217476548625015565958149097662991037257655184689222022329961，右边 169/625",
+            "witness": {
+              "u": "3/4"
+            },
+            "reason": "counterexample",
+            "sides": [
+              "2560896169677102343407830801842176000000000000000000000000000000/628217476548625015565958149097662991037257655184689222022329961",
+              "169/625"
+            ]
+          }
+        ],
+        "assumptions": [
+          "0<=u<=1"
+        ],
+        "proved": [],
+        "reason": "counterexample",
+        "message": "关系不成立，左边 2560896169677102343407830801842176000000000000000000000000000000/628217476548625015565958149097662991037257655184689222022329961，右边 169/625",
+        "witness": {
+          "u": "3/4"
+        },
+        "time": "2026-12-31T08:56:31+00:00"
+      },
+      {
+        "version": 2,
+        "doc": {
+          "format": "mathci/2",
+          "id": "A.gate",
+          "title": "示例曲线在整个区间都不超过门限吗",
+          "vars": [
+            "u"
+          ],
+          "assume": [
+            "0<=u<=1"
+          ],
+          "let": {
+            "D": "-0.60",
+            "L": "1",
+            "m": "-0.212556562",
+            "f": "10*u^3-15*u^4+6*u^5",
+            "g": "u-6*u^3+8*u^4-3*u^5",
+            "y": "D*f+L*m*g",
+            "p": "diff(y,u)/L",
+            "q": "diff(p,u)/L",
+            "K2": "q^2/(1+p^2)^3"
+          },
+          "steps": [
+            "K2<=0.52^2"
+          ],
+          "note": ""
+        },
+        "fingerprint": "40f9c14f7ea237fa98c8039460dd8a3c36747b794153dca96f85f3b9293cbd08",
+        "engine": "927b9404044a374eff3b0c67836d592f391478c274065c2e90203de236c93983",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "FAILED",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L1",
+            "kind": "domain",
+            "title": "定义域",
+            "why": "((1+p**2)**3) != 0",
+            "required": true,
+            "statement": "定义",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "K2<=0.52^2",
+            "status": "FAILED",
+            "message": "关系不成立，左边 2560896169677102343407830801842176000000000000000000000000000000/628217476548625015565958149097662991037257655184689222022329961，右边 169/625",
+            "witness": {
+              "u": "3/4"
+            },
+            "reason": "counterexample",
+            "sides": [
+              "2560896169677102343407830801842176000000000000000000000000000000/628217476548625015565958149097662991037257655184689222022329961",
+              "169/625"
+            ]
+          }
+        ],
+        "assumptions": [
+          "0<=u<=1"
+        ],
+        "proved": [],
+        "reason": "counterexample",
+        "message": "关系不成立，左边 2560896169677102343407830801842176000000000000000000000000000000/628217476548625015565958149097662991037257655184689222022329961，右边 169/625",
+        "witness": {
+          "u": "3/4"
+        },
+        "time": "2026-12-31T09:05:56+00:00"
+      }
+    ],
+    "A.lock": [
+      {
+        "version": 1,
+        "doc": {
+          "format": "mathci/2",
+          "id": "A.lock",
+          "title": "小于 2 m 就一定取到下限吗",
+          "vars": [
+            "s",
+            "r"
+          ],
+          "assume": [
+            "0<=s<2",
+            "r>0.85"
+          ],
+          "let": {
+            "h": "max(0.85,min(s-0.55,r))"
+          },
+          "steps": [
+            "h=0.85",
+            "implies(s=1.8 and r=2,h=1.25)"
+          ],
+          "note": ""
+        },
+        "fingerprint": "c4907213e91a40c1fa4d8dea9f4708bde1f0427b9d607435dd4035e02cdeb6ad",
+        "engine": "b20cdf5c2dec7055fdc725b3b4e9ed8af1f00db402e39d2141eb0ad4f60543dc",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "FAILED",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "h=0.85",
+            "status": "FAILED",
+            "message": "关系不成立，左边 19/20，右边 17/20",
+            "witness": {
+              "s": "3/2",
+              "r": "2"
+            },
+            "reason": "counterexample",
+            "sides": [
+              "19/20",
+              "17/20"
+            ]
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 2 步",
+            "required": true,
+            "statement": "implies(s=1.8 and r=2,h=1.25)",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          }
+        ],
+        "assumptions": [
+          "0<=s<2",
+          "r>0.85"
+        ],
+        "proved": [
+          "implies(s=1.8 and r=2,h=1.25)"
+        ],
+        "reason": "counterexample",
+        "message": "关系不成立，左边 19/20，右边 17/20",
+        "witness": {
+          "s": "3/2",
+          "r": "2"
+        },
+        "time": "2026-12-31T08:56:31+00:00"
+      },
+      {
+        "version": 2,
+        "doc": {
+          "format": "mathci/2",
+          "id": "A.lock",
+          "title": "小于 2 m 就一定取到下限吗",
+          "vars": [
+            "s",
+            "r"
+          ],
+          "assume": [
+            "0<=s<2",
+            "r>0.85"
+          ],
+          "let": {
+            "h": "max(0.85,min(s-0.55,r))"
+          },
+          "steps": [
+            "h=0.85",
+            "implies(s=1.8 and r=2,h=1.25)"
+          ],
+          "note": ""
+        },
+        "fingerprint": "ef1c1a2b4d40b1a54e9d07d22c9ad2aba20b4f4fa4a2c1565dd43e708f5667b2",
+        "engine": "927b9404044a374eff3b0c67836d592f391478c274065c2e90203de236c93983",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "FAILED",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "h=0.85",
+            "status": "FAILED",
+            "message": "关系不成立，左边 19/20，右边 17/20",
+            "witness": {
+              "s": "3/2",
+              "r": "2"
+            },
+            "reason": "counterexample",
+            "sides": [
+              "19/20",
+              "17/20"
+            ]
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 2 步",
+            "required": true,
+            "statement": "implies(s=1.8 and r=2,h=1.25)",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          }
+        ],
+        "assumptions": [
+          "0<=s<2",
+          "r>0.85"
+        ],
+        "proved": [
+          "implies(s=1.8 and r=2,h=1.25)"
+        ],
+        "reason": "counterexample",
+        "message": "关系不成立，左边 19/20，右边 17/20",
+        "witness": {
+          "s": "3/2",
+          "r": "2"
+        },
+        "time": "2026-12-31T09:05:56+00:00"
+      }
+    ],
+    "A.peak085": [
+      {
+        "version": 1,
+        "doc": {
+          "format": "mathci/2",
+          "id": "A.peak085",
+          "title": "长度 0.85 m 的全段峰值界",
+          "vars": [
+            "u"
+          ],
+          "assume": [
+            "0<=u<=1"
+          ],
+          "let": {
+            "D": "-0.60",
+            "L": "0.85",
+            "m": "-0.212556562",
+            "f": "10*u^3-15*u^4+6*u^5",
+            "g": "u-6*u^3+8*u^4-3*u^5",
+            "y": "D*f+L*m*g",
+            "p": "diff(y,u)/L",
+            "q": "diff(p,u)/L",
+            "K2": "q^2/(1+p^2)^3"
+          },
+          "steps": [
+            "K2<3.4722^2",
+            "implies(u=0.8506,K2>3.4721^2)"
+          ],
+          "note": "固定初始斜率为 -0.212556562。待证峰值区间为 (3.4721, 3.4722) 每米。"
+        },
+        "fingerprint": "a44c9b63371f9c058e444f28f14a82b7ffdff12c205ab3a94b35b04c0d70dee2",
+        "engine": "b20cdf5c2dec7055fdc725b3b4e9ed8af1f00db402e39d2141eb0ad4f60543dc",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "VERIFIED",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L1",
+            "kind": "domain",
+            "title": "定义域",
+            "why": "((1+p**2)**3) != 0",
+            "required": true,
+            "statement": "定义",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "K2<3.4722^2",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 2 步",
+            "required": true,
+            "statement": "implies(u=0.8506,K2>3.4721^2)",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          }
+        ],
+        "assumptions": [
+          "0<=u<=1"
+        ],
+        "proved": [
+          "K2<3.4722^2",
+          "implies(u=0.8506,K2>3.4721^2)"
+        ],
+        "message": "2 步及相关运算条件全部通过",
+        "time": "2026-12-31T08:56:31+00:00"
+      },
+      {
+        "version": 2,
+        "doc": {
+          "format": "mathci/2",
+          "id": "A.peak085",
+          "title": "长度 0.85 m 的全段峰值界",
+          "vars": [
+            "u"
+          ],
+          "assume": [
+            "0<=u<=1"
+          ],
+          "let": {
+            "D": "-0.60",
+            "L": "0.85",
+            "m": "-0.212556562",
+            "f": "10*u^3-15*u^4+6*u^5",
+            "g": "u-6*u^3+8*u^4-3*u^5",
+            "y": "D*f+L*m*g",
+            "p": "diff(y,u)/L",
+            "q": "diff(p,u)/L",
+            "K2": "q^2/(1+p^2)^3"
+          },
+          "steps": [
+            "K2<3.4722^2",
+            "implies(u=0.8506,K2>3.4721^2)"
+          ],
+          "note": "固定初始斜率为 -0.212556562。待证峰值区间为 (3.4721, 3.4722) 每米。"
+        },
+        "fingerprint": "5bff22b7d5793f24410a13fca97e10bc4dd11e0310d395dd15044e331120082a",
+        "engine": "927b9404044a374eff3b0c67836d592f391478c274065c2e90203de236c93983",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "VERIFIED",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L1",
+            "kind": "domain",
+            "title": "定义域",
+            "why": "((1+p**2)**3) != 0",
+            "required": true,
+            "statement": "定义",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "K2<3.4722^2",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 2 步",
+            "required": true,
+            "statement": "implies(u=0.8506,K2>3.4721^2)",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          }
+        ],
+        "assumptions": [
+          "0<=u<=1"
+        ],
+        "proved": [
+          "K2<3.4722^2",
+          "implies(u=0.8506,K2>3.4721^2)"
+        ],
+        "message": "2 步及相关运算条件全部通过",
+        "time": "2026-12-31T09:05:56+00:00"
+      }
+    ],
+    "A.peak100": [
+      {
+        "version": 1,
+        "doc": {
+          "format": "mathci/2",
+          "id": "A.peak100",
+          "title": "长度 1 m 的全段峰值界",
+          "vars": [
+            "u"
+          ],
+          "assume": [
+            "0<=u<=1"
+          ],
+          "let": {
+            "D": "-0.60",
+            "L": "1",
+            "m": "-0.212556562",
+            "f": "10*u^3-15*u^4+6*u^5",
+            "g": "u-6*u^3+8*u^4-3*u^5",
+            "y": "D*f+L*m*g",
+            "p": "diff(y,u)/L",
+            "q": "diff(p,u)/L",
+            "K2": "q^2/(1+p^2)^3"
+          },
+          "steps": [
+            "K2<2.5664^2",
+            "implies(u=0.8395,K2>2.5663^2)"
+          ],
+          "note": "固定初始斜率为 -0.212556562。待证峰值区间为 (2.5663, 2.5664) 每米。"
+        },
+        "fingerprint": "3d0b7e888f78c178dea06496804072a489f4846c1e80757f490eedb02e216c30",
+        "engine": "b20cdf5c2dec7055fdc725b3b4e9ed8af1f00db402e39d2141eb0ad4f60543dc",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "VERIFIED",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L1",
+            "kind": "domain",
+            "title": "定义域",
+            "why": "((1+p**2)**3) != 0",
+            "required": true,
+            "statement": "定义",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "K2<2.5664^2",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 2 步",
+            "required": true,
+            "statement": "implies(u=0.8395,K2>2.5663^2)",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          }
+        ],
+        "assumptions": [
+          "0<=u<=1"
+        ],
+        "proved": [
+          "K2<2.5664^2",
+          "implies(u=0.8395,K2>2.5663^2)"
+        ],
+        "message": "2 步及相关运算条件全部通过",
+        "time": "2026-12-31T08:56:31+00:00"
+      },
+      {
+        "version": 2,
+        "doc": {
+          "format": "mathci/2",
+          "id": "A.peak100",
+          "title": "长度 1 m 的全段峰值界",
+          "vars": [
+            "u"
+          ],
+          "assume": [
+            "0<=u<=1"
+          ],
+          "let": {
+            "D": "-0.60",
+            "L": "1",
+            "m": "-0.212556562",
+            "f": "10*u^3-15*u^4+6*u^5",
+            "g": "u-6*u^3+8*u^4-3*u^5",
+            "y": "D*f+L*m*g",
+            "p": "diff(y,u)/L",
+            "q": "diff(p,u)/L",
+            "K2": "q^2/(1+p^2)^3"
+          },
+          "steps": [
+            "K2<2.5664^2",
+            "implies(u=0.8395,K2>2.5663^2)"
+          ],
+          "note": "固定初始斜率为 -0.212556562。待证峰值区间为 (2.5663, 2.5664) 每米。"
+        },
+        "fingerprint": "295a2e30ac3f129c52b6c6d26bbf7f73fc87393a9cbedc6b8f23409c73668450",
+        "engine": "927b9404044a374eff3b0c67836d592f391478c274065c2e90203de236c93983",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "VERIFIED",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L1",
+            "kind": "domain",
+            "title": "定义域",
+            "why": "((1+p**2)**3) != 0",
+            "required": true,
+            "statement": "定义",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "K2<2.5664^2",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 2 步",
+            "required": true,
+            "statement": "implies(u=0.8395,K2>2.5663^2)",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          }
+        ],
+        "assumptions": [
+          "0<=u<=1"
+        ],
+        "proved": [
+          "K2<2.5664^2",
+          "implies(u=0.8395,K2>2.5663^2)"
+        ],
+        "message": "2 步及相关运算条件全部通过",
+        "time": "2026-12-31T09:05:56+00:00"
+      }
+    ],
+    "A.peak105": [
+      {
+        "version": 1,
+        "doc": {
+          "format": "mathci/2",
+          "id": "A.peak105",
+          "title": "长度 1.05 m 的全段峰值界",
+          "vars": [
+            "u"
+          ],
+          "assume": [
+            "0<=u<=1"
+          ],
+          "let": {
+            "D": "-0.60",
+            "L": "1.05",
+            "m": "-0.212556562",
+            "f": "10*u^3-15*u^4+6*u^5",
+            "g": "u-6*u^3+8*u^4-3*u^5",
+            "y": "D*f+L*m*g",
+            "p": "diff(y,u)/L",
+            "q": "diff(p,u)/L",
+            "K2": "q^2/(1+p^2)^3"
+          },
+          "steps": [
+            "K2<2.3399^2",
+            "implies(u=0.8361,K2>2.3398^2)"
+          ],
+          "note": "固定初始斜率为 -0.212556562。待证峰值区间为 (2.3398, 2.3399) 每米。"
+        },
+        "fingerprint": "f1c4baeb3bd06faead07e87e734aa21326947f4ddaacf33176cd93ffb704a43b",
+        "engine": "b20cdf5c2dec7055fdc725b3b4e9ed8af1f00db402e39d2141eb0ad4f60543dc",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "VERIFIED",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L1",
+            "kind": "domain",
+            "title": "定义域",
+            "why": "((1+p**2)**3) != 0",
+            "required": true,
+            "statement": "定义",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "K2<2.3399^2",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 2 步",
+            "required": true,
+            "statement": "implies(u=0.8361,K2>2.3398^2)",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          }
+        ],
+        "assumptions": [
+          "0<=u<=1"
+        ],
+        "proved": [
+          "K2<2.3399^2",
+          "implies(u=0.8361,K2>2.3398^2)"
+        ],
+        "message": "2 步及相关运算条件全部通过",
+        "time": "2026-12-31T08:56:31+00:00"
+      },
+      {
+        "version": 2,
+        "doc": {
+          "format": "mathci/2",
+          "id": "A.peak105",
+          "title": "长度 1.05 m 的全段峰值界",
+          "vars": [
+            "u"
+          ],
+          "assume": [
+            "0<=u<=1"
+          ],
+          "let": {
+            "D": "-0.60",
+            "L": "1.05",
+            "m": "-0.212556562",
+            "f": "10*u^3-15*u^4+6*u^5",
+            "g": "u-6*u^3+8*u^4-3*u^5",
+            "y": "D*f+L*m*g",
+            "p": "diff(y,u)/L",
+            "q": "diff(p,u)/L",
+            "K2": "q^2/(1+p^2)^3"
+          },
+          "steps": [
+            "K2<2.3399^2",
+            "implies(u=0.8361,K2>2.3398^2)"
+          ],
+          "note": "固定初始斜率为 -0.212556562。待证峰值区间为 (2.3398, 2.3399) 每米。"
+        },
+        "fingerprint": "16f50e0359c2fadf7727bcca9a8bbb0bdb8ef4c16f75f5a33890e5c010c10766",
+        "engine": "927b9404044a374eff3b0c67836d592f391478c274065c2e90203de236c93983",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "VERIFIED",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L1",
+            "kind": "domain",
+            "title": "定义域",
+            "why": "((1+p**2)**3) != 0",
+            "required": true,
+            "statement": "定义",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "K2<2.3399^2",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 2 步",
+            "required": true,
+            "statement": "implies(u=0.8361,K2>2.3398^2)",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          }
+        ],
+        "assumptions": [
+          "0<=u<=1"
+        ],
+        "proved": [
+          "K2<2.3399^2",
+          "implies(u=0.8361,K2>2.3398^2)"
+        ],
+        "message": "2 步及相关运算条件全部通过",
+        "time": "2026-12-31T09:05:56+00:00"
+      }
+    ],
+    "A.peak165": [
+      {
+        "version": 1,
+        "doc": {
+          "format": "mathci/2",
+          "id": "A.peak165",
+          "title": "长度 1.65 m 的全段峰值界",
+          "vars": [
+            "u"
+          ],
+          "assume": [
+            "0<=u<=1"
+          ],
+          "let": {
+            "D": "-0.60",
+            "L": "1.65",
+            "m": "-0.212556562",
+            "f": "10*u^3-15*u^4+6*u^5",
+            "g": "u-6*u^3+8*u^4-3*u^5",
+            "y": "D*f+L*m*g",
+            "p": "diff(y,u)/L",
+            "q": "diff(p,u)/L",
+            "K2": "q^2/(1+p^2)^3"
+          },
+          "steps": [
+            "K2<0.9530^2",
+            "implies(u=0.8055,K2>0.9529^2)"
+          ],
+          "note": "固定初始斜率为 -0.212556562。待证峰值区间为 (0.9529, 0.9530) 每米。"
+        },
+        "fingerprint": "95728235ddca298450019e4110e4617330332f87cf9da4d52f27e64e4d48e7fd",
+        "engine": "b20cdf5c2dec7055fdc725b3b4e9ed8af1f00db402e39d2141eb0ad4f60543dc",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "VERIFIED",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L1",
+            "kind": "domain",
+            "title": "定义域",
+            "why": "((1+p**2)**3) != 0",
+            "required": true,
+            "statement": "定义",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "K2<0.9530^2",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 2 步",
+            "required": true,
+            "statement": "implies(u=0.8055,K2>0.9529^2)",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          }
+        ],
+        "assumptions": [
+          "0<=u<=1"
+        ],
+        "proved": [
+          "K2<0.9530^2",
+          "implies(u=0.8055,K2>0.9529^2)"
+        ],
+        "message": "2 步及相关运算条件全部通过",
+        "time": "2026-12-31T08:56:31+00:00"
+      },
+      {
+        "version": 2,
+        "doc": {
+          "format": "mathci/2",
+          "id": "A.peak165",
+          "title": "长度 1.65 m 的全段峰值界",
+          "vars": [
+            "u"
+          ],
+          "assume": [
+            "0<=u<=1"
+          ],
+          "let": {
+            "D": "-0.60",
+            "L": "1.65",
+            "m": "-0.212556562",
+            "f": "10*u^3-15*u^4+6*u^5",
+            "g": "u-6*u^3+8*u^4-3*u^5",
+            "y": "D*f+L*m*g",
+            "p": "diff(y,u)/L",
+            "q": "diff(p,u)/L",
+            "K2": "q^2/(1+p^2)^3"
+          },
+          "steps": [
+            "K2<0.9530^2",
+            "implies(u=0.8055,K2>0.9529^2)"
+          ],
+          "note": "固定初始斜率为 -0.212556562。待证峰值区间为 (0.9529, 0.9530) 每米。"
+        },
+        "fingerprint": "c4dbfdc58783c9d618028b0d6d9826faf0dd3974f4d8e54f013b63f26048e3fe",
+        "engine": "927b9404044a374eff3b0c67836d592f391478c274065c2e90203de236c93983",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "VERIFIED",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L1",
+            "kind": "domain",
+            "title": "定义域",
+            "why": "((1+p**2)**3) != 0",
+            "required": true,
+            "statement": "定义",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "K2<0.9530^2",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 2 步",
+            "required": true,
+            "statement": "implies(u=0.8055,K2>0.9529^2)",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          }
+        ],
+        "assumptions": [
+          "0<=u<=1"
+        ],
+        "proved": [
+          "K2<0.9530^2",
+          "implies(u=0.8055,K2>0.9529^2)"
+        ],
+        "message": "2 步及相关运算条件全部通过",
+        "time": "2026-12-31T09:05:56+00:00"
+      }
+    ],
+    "A.peak295": [
+      {
+        "version": 1,
+        "doc": {
+          "format": "mathci/2",
+          "id": "A.peak295",
+          "title": "长度 2.95 m 的全段峰值界",
+          "vars": [
+            "u"
+          ],
+          "assume": [
+            "0<=u<=1"
+          ],
+          "let": {
+            "D": "-0.60",
+            "L": "2.95",
+            "m": "-0.212556562",
+            "f": "10*u^3-15*u^4+6*u^5",
+            "g": "u-6*u^3+8*u^4-3*u^5",
+            "y": "D*f+L*m*g",
+            "p": "diff(y,u)/L",
+            "q": "diff(p,u)/L",
+            "K2": "q^2/(1+p^2)^3"
+          },
+          "steps": [
+            "K2<0.2600^2",
+            "implies(u=0.7653,K2>0.2599^2)"
+          ],
+          "note": "固定初始斜率为 -0.212556562。待证峰值区间为 (0.2599, 0.2600) 每米。"
+        },
+        "fingerprint": "8dd54691c7cf6367e833bad1b6b848de509fcaf2e9db04e221a8072dfed5a8d4",
+        "engine": "b20cdf5c2dec7055fdc725b3b4e9ed8af1f00db402e39d2141eb0ad4f60543dc",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "VERIFIED",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L1",
+            "kind": "domain",
+            "title": "定义域",
+            "why": "((1+p**2)**3) != 0",
+            "required": true,
+            "statement": "定义",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "K2<0.2600^2",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 2 步",
+            "required": true,
+            "statement": "implies(u=0.7653,K2>0.2599^2)",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          }
+        ],
+        "assumptions": [
+          "0<=u<=1"
+        ],
+        "proved": [
+          "K2<0.2600^2",
+          "implies(u=0.7653,K2>0.2599^2)"
+        ],
+        "message": "2 步及相关运算条件全部通过",
+        "time": "2026-12-31T08:56:31+00:00"
+      },
+      {
+        "version": 2,
+        "doc": {
+          "format": "mathci/2",
+          "id": "A.peak295",
+          "title": "长度 2.95 m 的全段峰值界",
+          "vars": [
+            "u"
+          ],
+          "assume": [
+            "0<=u<=1"
+          ],
+          "let": {
+            "D": "-0.60",
+            "L": "2.95",
+            "m": "-0.212556562",
+            "f": "10*u^3-15*u^4+6*u^5",
+            "g": "u-6*u^3+8*u^4-3*u^5",
+            "y": "D*f+L*m*g",
+            "p": "diff(y,u)/L",
+            "q": "diff(p,u)/L",
+            "K2": "q^2/(1+p^2)^3"
+          },
+          "steps": [
+            "K2<0.2600^2",
+            "implies(u=0.7653,K2>0.2599^2)"
+          ],
+          "note": "固定初始斜率为 -0.212556562。待证峰值区间为 (0.2599, 0.2600) 每米。"
+        },
+        "fingerprint": "83cf1dc4c2a3cccfd355c58fc2df114e15e931f108c853e6557ebfc9f329a56a",
+        "engine": "927b9404044a374eff3b0c67836d592f391478c274065c2e90203de236c93983",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "VERIFIED",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L1",
+            "kind": "domain",
+            "title": "定义域",
+            "why": "((1+p**2)**3) != 0",
+            "required": true,
+            "statement": "定义",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "K2<0.2600^2",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 2 步",
+            "required": true,
+            "statement": "implies(u=0.7653,K2>0.2599^2)",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          }
+        ],
+        "assumptions": [
+          "0<=u<=1"
+        ],
+        "proved": [
+          "K2<0.2600^2",
+          "implies(u=0.7653,K2>0.2599^2)"
+        ],
+        "message": "2 步及相关运算条件全部通过",
+        "time": "2026-12-31T09:05:56+00:00"
+      }
+    ],
+    "A.ramp": [
+      {
+        "version": 1,
+        "doc": {
+          "format": "mathci/2",
+          "id": "A.ramp",
+          "title": "过渡段下限的精确触发条件",
+          "vars": [
+            "s",
+            "r"
+          ],
+          "assume": [
+            "s>=0",
+            "r>=0"
+          ],
+          "let": {
+            "h": "max(0.85,min(s-0.55,r))"
+          },
+          "steps": [
+            "implies(r>0.85, (h>0.85 or s<=1.40) and (s>1.40 or h=0.85))",
+            "implies(r<=0.85,h=0.85)",
+            "implies(s=1.60,0.85<=h<=1.05)",
+            "implies(s=2.20 and r>=1.65,h=1.65)",
+            "implies(s=3.5 and r>=2.95,h=2.95)"
+          ],
+          "note": "s 是障碍物前缘距离，r 是 req_ramp。"
+        },
+        "fingerprint": "bd81ca663221b2f2cad44de60a4e11cb093ec584e537612782b1262935293cc0",
+        "engine": "b20cdf5c2dec7055fdc725b3b4e9ed8af1f00db402e39d2141eb0ad4f60543dc",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "VERIFIED",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "implies(r>0.85, (h>0.85 or s<=1.40) and (s>1.40 or h=0.85))",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 2 步",
+            "required": true,
+            "statement": "implies(r<=0.85,h=0.85)",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 3 步",
+            "required": true,
+            "statement": "implies(s=1.60,0.85<=h<=1.05)",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 4 步",
+            "required": true,
+            "statement": "implies(s=2.20 and r>=1.65,h=1.65)",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 5 步",
+            "required": true,
+            "statement": "implies(s=3.5 and r>=2.95,h=2.95)",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          }
+        ],
+        "assumptions": [
+          "s>=0",
+          "r>=0"
+        ],
+        "proved": [
+          "implies(r>0.85, (h>0.85 or s<=1.40) and (s>1.40 or h=0.85))",
+          "implies(r<=0.85,h=0.85)",
+          "implies(s=1.60,0.85<=h<=1.05)",
+          "implies(s=2.20 and r>=1.65,h=1.65)",
+          "implies(s=3.5 and r>=2.95,h=2.95)"
+        ],
+        "message": "5 步及相关运算条件全部通过",
+        "time": "2026-12-31T08:56:31+00:00"
+      },
+      {
+        "version": 2,
+        "doc": {
+          "format": "mathci/2",
+          "id": "A.ramp",
+          "title": "过渡段下限的精确触发条件",
+          "vars": [
+            "s",
+            "r"
+          ],
+          "assume": [
+            "s>=0",
+            "r>=0"
+          ],
+          "let": {
+            "h": "max(0.85,min(s-0.55,r))"
+          },
+          "steps": [
+            "implies(r>0.85, (h>0.85 or s<=1.40) and (s>1.40 or h=0.85))",
+            "implies(r<=0.85,h=0.85)",
+            "implies(s=1.60,0.85<=h<=1.05)",
+            "implies(s=2.20 and r>=1.65,h=1.65)",
+            "implies(s=3.5 and r>=2.95,h=2.95)"
+          ],
+          "note": "s 是障碍物前缘距离，r 是 req_ramp。"
+        },
+        "fingerprint": "0f510b89297ec0f94c39e18061bf9c0f6f4cb24cfb7a8e54260ceee7f393f255",
+        "engine": "927b9404044a374eff3b0c67836d592f391478c274065c2e90203de236c93983",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "VERIFIED",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "implies(r>0.85, (h>0.85 or s<=1.40) and (s>1.40 or h=0.85))",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 2 步",
+            "required": true,
+            "statement": "implies(r<=0.85,h=0.85)",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 3 步",
+            "required": true,
+            "statement": "implies(s=1.60,0.85<=h<=1.05)",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 4 步",
+            "required": true,
+            "statement": "implies(s=2.20 and r>=1.65,h=1.65)",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 5 步",
+            "required": true,
+            "statement": "implies(s=3.5 and r>=2.95,h=2.95)",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          }
+        ],
+        "assumptions": [
+          "s>=0",
+          "r>=0"
+        ],
+        "proved": [
+          "implies(r>0.85, (h>0.85 or s<=1.40) and (s>1.40 or h=0.85))",
+          "implies(r<=0.85,h=0.85)",
+          "implies(s=1.60,0.85<=h<=1.05)",
+          "implies(s=2.20 and r>=1.65,h=1.65)",
+          "implies(s=3.5 and r>=2.95,h=2.95)"
+        ],
+        "message": "5 步及相关运算条件全部通过",
+        "time": "2026-12-31T09:05:56+00:00"
+      }
+    ],
+    "A.robust": [
+      {
+        "version": 1,
+        "doc": {
+          "format": "mathci/2",
+          "id": "A.robust",
+          "title": "给定短过渡区间的超限见证",
+          "vars": [
+            "u",
+            "L",
+            "m"
+          ],
+          "assume": [
+            "u=0.85",
+            "0.85<=L<=1.05",
+            "-0.213<=m<=-0.21"
+          ],
+          "let": {
+            "D": "-0.60",
+            "f": "10*u^3-15*u^4+6*u^5",
+            "g": "u-6*u^3+8*u^4-3*u^5",
+            "y": "D*f+L*m*g",
+            "p": "diff(y,u)/L",
+            "q": "diff(p,u)/L",
+            "K2": "q^2/(1+p^2)^3"
+          },
+          "steps": [
+            "K2>2.30^2",
+            "K2>0.52^2"
+          ],
+          "note": "只需证明一个曲线位置超限。这里的纵向位置为总过渡长度的 85%。"
+        },
+        "fingerprint": "6955359bdab9da671ac281cd515d463b628ad97359e2a6b2cdced1e1c323a5b7",
+        "engine": "b20cdf5c2dec7055fdc725b3b4e9ed8af1f00db402e39d2141eb0ad4f60543dc",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "VERIFIED",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L1",
+            "kind": "domain",
+            "title": "定义域",
+            "why": "(L) != 0",
+            "required": true,
+            "statement": "定义",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L1",
+            "kind": "domain",
+            "title": "定义域",
+            "why": "(L) != 0",
+            "required": true,
+            "statement": "定义",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L1",
+            "kind": "domain",
+            "title": "定义域",
+            "why": "((1+p**2)**3) != 0",
+            "required": true,
+            "statement": "定义",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "K2>2.30^2",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 2 步",
+            "required": true,
+            "statement": "K2>0.52^2",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          }
+        ],
+        "assumptions": [
+          "u=0.85",
+          "0.85<=L<=1.05",
+          "-0.213<=m<=-0.21"
+        ],
+        "proved": [
+          "K2>2.30^2",
+          "K2>0.52^2"
+        ],
+        "message": "2 步及相关运算条件全部通过",
+        "time": "2026-12-31T08:56:31+00:00"
+      },
+      {
+        "version": 2,
+        "doc": {
+          "format": "mathci/2",
+          "id": "A.robust",
+          "title": "给定短过渡区间的超限见证",
+          "vars": [
+            "u",
+            "L",
+            "m"
+          ],
+          "assume": [
+            "u=0.85",
+            "0.85<=L<=1.05",
+            "-0.213<=m<=-0.21"
+          ],
+          "let": {
+            "D": "-0.60",
+            "f": "10*u^3-15*u^4+6*u^5",
+            "g": "u-6*u^3+8*u^4-3*u^5",
+            "y": "D*f+L*m*g",
+            "p": "diff(y,u)/L",
+            "q": "diff(p,u)/L",
+            "K2": "q^2/(1+p^2)^3"
+          },
+          "steps": [
+            "K2>2.30^2",
+            "K2>0.52^2"
+          ],
+          "note": "只需证明一个曲线位置超限。这里的纵向位置为总过渡长度的 85%。"
+        },
+        "fingerprint": "6a63e36c5cda41c46d13a2531caa24fb5b620799f925f92238020f8033251460",
+        "engine": "927b9404044a374eff3b0c67836d592f391478c274065c2e90203de236c93983",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "VERIFIED",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L1",
+            "kind": "domain",
+            "title": "定义域",
+            "why": "(L) != 0",
+            "required": true,
+            "statement": "定义",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L1",
+            "kind": "domain",
+            "title": "定义域",
+            "why": "(L) != 0",
+            "required": true,
+            "statement": "定义",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L1",
+            "kind": "domain",
+            "title": "定义域",
+            "why": "((1+p**2)**3) != 0",
+            "required": true,
+            "statement": "定义",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "K2>2.30^2",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 2 步",
+            "required": true,
+            "statement": "K2>0.52^2",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          }
+        ],
+        "assumptions": [
+          "u=0.85",
+          "0.85<=L<=1.05",
+          "-0.213<=m<=-0.21"
+        ],
+        "proved": [
+          "K2>2.30^2",
+          "K2>0.52^2"
+        ],
+        "message": "2 步及相关运算条件全部通过",
+        "time": "2026-12-31T09:05:56+00:00"
+      }
+    ],
+    "A.small": [
+      {
+        "version": 1,
+        "doc": {
+          "format": "mathci/2",
+          "id": "A.small",
+          "title": "同样的起始姿态和长度，小横移不一定被淘汰",
+          "vars": [
+            "u",
+            "m"
+          ],
+          "assume": [
+            "0<=u<=1",
+            "-0.213<=m<=-0.21"
+          ],
+          "let": {
+            "L": "1",
+            "D": "m*L/2",
+            "f": "10*u^3-15*u^4+6*u^5",
+            "g": "u-6*u^3+8*u^4-3*u^5",
+            "y": "D*f+L*m*g",
+            "p": "diff(y,u)/L",
+            "q": "diff(p,u)/L",
+            "K2": "q^2/(1+p^2)^3"
+          },
+          "steps": [
+            "y=m*(u-u^3+u^4/2)",
+            "q=-6*m*u*(1-u)",
+            "abs(q)<=0.3195",
+            "5.774*abs(D)/L^2>0.52",
+            "K2<0.52^2"
+          ],
+          "note": "构造数学对照，未假定它属于真实 10 条候选。"
+        },
+        "fingerprint": "de24d2c201cdd0a7c3b0889fc9786843048a4be49c8d233ba6c99998a9cd472e",
+        "engine": "b20cdf5c2dec7055fdc725b3b4e9ed8af1f00db402e39d2141eb0ad4f60543dc",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "VERIFIED",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L1",
+            "kind": "domain",
+            "title": "定义域",
+            "why": "((1+p**2)**3) != 0",
+            "required": true,
+            "statement": "定义",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "y=m*(u-u^3+u^4/2)",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 2 步",
+            "required": true,
+            "statement": "q=-6*m*u*(1-u)",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 3 步",
+            "required": true,
+            "statement": "abs(q)<=0.3195",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 4 步",
+            "required": true,
+            "statement": "5.774*abs(D)/L^2>0.52",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 5 步",
+            "required": true,
+            "statement": "K2<0.52^2",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          }
+        ],
+        "assumptions": [
+          "0<=u<=1",
+          "-0.213<=m<=-0.21"
+        ],
+        "proved": [
+          "y=m*(u-u^3+u^4/2)",
+          "q=-6*m*u*(1-u)",
+          "abs(q)<=0.3195",
+          "5.774*abs(D)/L^2>0.52",
+          "K2<0.52^2"
+        ],
+        "message": "5 步及相关运算条件全部通过",
+        "time": "2026-12-31T08:56:31+00:00"
+      },
+      {
+        "version": 2,
+        "doc": {
+          "format": "mathci/2",
+          "id": "A.small",
+          "title": "同样的起始姿态和长度，小横移不一定被淘汰",
+          "vars": [
+            "u",
+            "m"
+          ],
+          "assume": [
+            "0<=u<=1",
+            "-0.213<=m<=-0.21"
+          ],
+          "let": {
+            "L": "1",
+            "D": "m*L/2",
+            "f": "10*u^3-15*u^4+6*u^5",
+            "g": "u-6*u^3+8*u^4-3*u^5",
+            "y": "D*f+L*m*g",
+            "p": "diff(y,u)/L",
+            "q": "diff(p,u)/L",
+            "K2": "q^2/(1+p^2)^3"
+          },
+          "steps": [
+            "y=m*(u-u^3+u^4/2)",
+            "q=-6*m*u*(1-u)",
+            "abs(q)<=0.3195",
+            "5.774*abs(D)/L^2>0.52",
+            "K2<0.52^2"
+          ],
+          "note": "构造数学对照，未假定它属于真实 10 条候选。"
+        },
+        "fingerprint": "b2b1602d2c6b840d4155e9d69856afa2476d372e14a4fa1cf810e9607ada4b6a",
+        "engine": "927b9404044a374eff3b0c67836d592f391478c274065c2e90203de236c93983",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "VERIFIED",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L1",
+            "kind": "domain",
+            "title": "定义域",
+            "why": "((1+p**2)**3) != 0",
+            "required": true,
+            "statement": "定义",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "y=m*(u-u^3+u^4/2)",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 2 步",
+            "required": true,
+            "statement": "q=-6*m*u*(1-u)",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 3 步",
+            "required": true,
+            "statement": "abs(q)<=0.3195",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 4 步",
+            "required": true,
+            "statement": "5.774*abs(D)/L^2>0.52",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 5 步",
+            "required": true,
+            "statement": "K2<0.52^2",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          }
+        ],
+        "assumptions": [
+          "0<=u<=1",
+          "-0.213<=m<=-0.21"
+        ],
+        "proved": [
+          "y=m*(u-u^3+u^4/2)",
+          "q=-6*m*u*(1-u)",
+          "abs(q)<=0.3195",
+          "5.774*abs(D)/L^2>0.52",
+          "K2<0.52^2"
+        ],
+        "message": "5 步及相关运算条件全部通过",
+        "time": "2026-12-31T09:05:56+00:00"
+      }
+    ],
+    "A.standard": [
+      {
+        "version": 1,
+        "doc": {
+          "format": "mathci/2",
+          "id": "A.standard",
+          "title": "零端点斜率五次基函数的二阶导峰值",
+          "vars": [
+            "u"
+          ],
+          "assume": [
+            "0<=u<=1"
+          ],
+          "let": {
+            "f": "10*u^3-15*u^4+6*u^5",
+            "q": "diff(diff(f,u),u)",
+            "t": "(3-sqrt(3))/6"
+          },
+          "steps": [
+            "diff(diff(f,u),u)=60*u*(1-u)*(1-2*u)",
+            "q^2<=100/3",
+            "(60*t*(1-t)*(1-2*t))^2=100/3",
+            "approx(sqrt(100/3),5.774,0.0005)"
+          ],
+          "note": ""
+        },
+        "fingerprint": "bf28f61cabb209e6bc8cf8facb77ef682afad9203d266dc44f3752a416a0911c",
+        "engine": "b20cdf5c2dec7055fdc725b3b4e9ed8af1f00db402e39d2141eb0ad4f60543dc",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "VERIFIED",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "diff(diff(f,u),u)=60*u*(1-u)*(1-2*u)",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 2 步",
+            "required": true,
+            "statement": "q^2<=100/3",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 3 步",
+            "required": true,
+            "statement": "(60*t*(1-t)*(1-2*t))^2=100/3",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 4 步",
+            "required": true,
+            "statement": "approx(sqrt(100/3),5.774,0.0005)",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          }
+        ],
+        "assumptions": [
+          "0<=u<=1"
+        ],
+        "proved": [
+          "diff(diff(f,u),u)=60*u*(1-u)*(1-2*u)",
+          "q^2<=100/3",
+          "(60*t*(1-t)*(1-2*t))^2=100/3",
+          "approx(sqrt(100/3),5.774,0.0005)"
+        ],
+        "message": "4 步及相关运算条件全部通过",
+        "time": "2026-12-31T08:56:31+00:00"
+      },
+      {
+        "version": 2,
+        "doc": {
+          "format": "mathci/2",
+          "id": "A.standard",
+          "title": "零端点斜率五次基函数的二阶导峰值",
+          "vars": [
+            "u"
+          ],
+          "assume": [
+            "0<=u<=1"
+          ],
+          "let": {
+            "f": "10*u^3-15*u^4+6*u^5",
+            "q": "diff(diff(f,u),u)",
+            "t": "(3-sqrt(3))/6"
+          },
+          "steps": [
+            "diff(diff(f,u),u)=60*u*(1-u)*(1-2*u)",
+            "q^2<=100/3",
+            "(60*t*(1-t)*(1-2*t))^2=100/3",
+            "approx(sqrt(100/3),5.774,0.0005)"
+          ],
+          "note": ""
+        },
+        "fingerprint": "49f66d08084ce5c10d05b2a67e0cde339e3113e48de092ddda5a32bc18b37acd",
+        "engine": "927b9404044a374eff3b0c67836d592f391478c274065c2e90203de236c93983",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "VERIFIED",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "diff(diff(f,u),u)=60*u*(1-u)*(1-2*u)",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 2 步",
+            "required": true,
+            "statement": "q^2<=100/3",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 3 步",
+            "required": true,
+            "statement": "(60*t*(1-t)*(1-2*t))^2=100/3",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 4 步",
+            "required": true,
+            "statement": "approx(sqrt(100/3),5.774,0.0005)",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          }
+        ],
+        "assumptions": [
+          "0<=u<=1"
+        ],
+        "proved": [
+          "diff(diff(f,u),u)=60*u*(1-u)*(1-2*u)",
+          "q^2<=100/3",
+          "(60*t*(1-t)*(1-2*t))^2=100/3",
+          "approx(sqrt(100/3),5.774,0.0005)"
+        ],
+        "message": "4 步及相关运算条件全部通过",
+        "time": "2026-12-31T09:05:56+00:00"
+      }
+    ],
+    "A.terminal": [
+      {
+        "version": 1,
+        "doc": {
+          "format": "mathci/2",
+          "id": "A.terminal",
+          "title": "只使用终点平行条件得到的横移必要界的数值",
+          "vars": [],
+          "assume": [],
+          "let": {
+            "L": "1.05",
+            "c": "0.52",
+            "b": "(1-sqrt(1-(c*L)^2))/c"
+          },
+          "steps": [
+            "0.52*L<1",
+            "0.31195<b<0.31196",
+            "b<0.60"
+          ],
+          "note": "积分论证见核验说明。这里仅检验代入界值。"
+        },
+        "fingerprint": "b50bf15b74dcf5992c55c4141bc7f843d63629da3b32bddb9613a401d988812f",
+        "engine": "b20cdf5c2dec7055fdc725b3b4e9ed8af1f00db402e39d2141eb0ad4f60543dc",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "VERIFIED",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "0.52*L<1",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 2 步",
+            "required": true,
+            "statement": "0.31195<b<0.31196",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 3 步",
+            "required": true,
+            "statement": "b<0.60",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          }
+        ],
+        "assumptions": [],
+        "proved": [
+          "0.52*L<1",
+          "0.31195<b<0.31196",
+          "b<0.60"
+        ],
+        "message": "3 步及相关运算条件全部通过",
+        "time": "2026-12-31T08:56:31+00:00"
+      },
+      {
+        "version": 2,
+        "doc": {
+          "format": "mathci/2",
+          "id": "A.terminal",
+          "title": "只使用终点平行条件得到的横移必要界的数值",
+          "vars": [],
+          "assume": [],
+          "let": {
+            "L": "1.05",
+            "c": "0.52",
+            "b": "(1-sqrt(1-(c*L)^2))/c"
+          },
+          "steps": [
+            "0.52*L<1",
+            "0.31195<b<0.31196",
+            "b<0.60"
+          ],
+          "note": "积分论证见核验说明。这里仅检验代入界值。"
+        },
+        "fingerprint": "fce4eb022338e538c3eb934f32624c332ce39965dafabe3822ffbc30c7734f7f",
+        "engine": "927b9404044a374eff3b0c67836d592f391478c274065c2e90203de236c93983",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "VERIFIED",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "0.52*L<1",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 2 步",
+            "required": true,
+            "statement": "0.31195<b<0.31196",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 3 步",
+            "required": true,
+            "statement": "b<0.60",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          }
+        ],
+        "assumptions": [],
+        "proved": [
+          "0.52*L<1",
+          "0.31195<b<0.31196",
+          "b<0.60"
+        ],
+        "message": "3 步及相关运算条件全部通过",
+        "time": "2026-12-31T09:05:56+00:00"
+      }
+    ],
+    "B.bare": [
+      {
+        "version": 1,
+        "doc": {
+          "format": "mathci/2",
+          "id": "B.bare",
+          "title": "改用裸车半宽的净空上界",
+          "vars": [
+            "d",
+            "gap"
+          ],
+          "assume": [
+            "0<=d<=0.415",
+            "0<=gap<=max(0,d-0.370)"
+          ],
+          "let": {},
+          "steps": [
+            "gap<=0.045",
+            "gap<0.10"
+          ],
+          "note": ""
+        },
+        "fingerprint": "ba8a995fa25427df10c372d3e6d0f70594e5c9a966c8fb9b7011524876c76d5a",
+        "engine": "b20cdf5c2dec7055fdc725b3b4e9ed8af1f00db402e39d2141eb0ad4f60543dc",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "VERIFIED",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "gap<=0.045",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 2 步",
+            "required": true,
+            "statement": "gap<0.10",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          }
+        ],
+        "assumptions": [
+          "0<=d<=0.415",
+          "0<=gap<=max(0,d-0.370)"
+        ],
+        "proved": [
+          "gap<=0.045",
+          "gap<0.10"
+        ],
+        "message": "2 步及相关运算条件全部通过",
+        "time": "2026-12-31T08:56:31+00:00"
+      },
+      {
+        "version": 2,
+        "doc": {
+          "format": "mathci/2",
+          "id": "B.bare",
+          "title": "改用裸车半宽的净空上界",
+          "vars": [
+            "d",
+            "gap"
+          ],
+          "assume": [
+            "0<=d<=0.415",
+            "0<=gap<=max(0,d-0.370)"
+          ],
+          "let": {},
+          "steps": [
+            "gap<=0.045",
+            "gap<0.10"
+          ],
+          "note": ""
+        },
+        "fingerprint": "d47dfa46560315c110dcdf9a3bac37d49684e250cd6e393ce3ab463e0faaa6d9",
+        "engine": "927b9404044a374eff3b0c67836d592f391478c274065c2e90203de236c93983",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "VERIFIED",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "gap<=0.045",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 2 步",
+            "required": true,
+            "statement": "gap<0.10",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          }
+        ],
+        "assumptions": [
+          "0<=d<=0.415",
+          "0<=gap<=max(0,d-0.370)"
+        ],
+        "proved": [
+          "gap<=0.045",
+          "gap<0.10"
+        ],
+        "message": "2 步及相关运算条件全部通过",
+        "time": "2026-12-31T09:05:56+00:00"
+      }
+    ],
+    "B.cause": [
+      {
+        "version": 1,
+        "doc": {
+          "format": "mathci/2",
+          "id": "B.cause",
+          "title": "靶点前移是这次向障碍侧反拉的原因",
+          "vars": [],
+          "assume": [],
+          "let": {},
+          "steps": [
+            "unresolved(\"缺同版本代码、代价图、靶点索引及轨迹分项评分\")"
+          ],
+          "note": ""
+        },
+        "fingerprint": "ecd64bc75ee0596c3b034c8b2c1e8f12a2e3f12209a1b3ed7bfbb956d16f64e9",
+        "engine": "b20cdf5c2dec7055fdc725b3b4e9ed8af1f00db402e39d2141eb0ad4f60543dc",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "UNKNOWN",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L1",
+            "kind": "input",
+            "title": "输入",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "unresolved(\"缺同版本代码、代价图、靶点索引及轨迹分项评分\")",
+            "status": "UNKNOWN",
+            "message": "待形式化 unresolved(\"缺同版本代码、代价图、靶点索引及轨迹分项评分\")"
+          }
+        ],
+        "assumptions": [],
+        "proved": [],
+        "message": "待形式化 unresolved(\"缺同版本代码、代价图、靶点索引及轨迹分项评分\")",
+        "time": "2026-12-31T08:56:31+00:00"
+      },
+      {
+        "version": 2,
+        "doc": {
+          "format": "mathci/2",
+          "id": "B.cause",
+          "title": "靶点前移是这次向障碍侧反拉的原因",
+          "vars": [],
+          "assume": [],
+          "let": {},
+          "steps": [
+            "unresolved(\"缺同版本代码、代价图、靶点索引及轨迹分项评分\")"
+          ],
+          "note": ""
+        },
+        "fingerprint": "1a95d8ecf7f71a8de9075e068cdbad3f2799df22a87169b2428861112486a2e0",
+        "engine": "927b9404044a374eff3b0c67836d592f391478c274065c2e90203de236c93983",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "UNKNOWN",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L1",
+            "kind": "input",
+            "title": "输入",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "unresolved(\"缺同版本代码、代价图、靶点索引及轨迹分项评分\")",
+            "status": "UNKNOWN",
+            "message": "待形式化 unresolved(\"缺同版本代码、代价图、靶点索引及轨迹分项评分\")"
+          }
+        ],
+        "assumptions": [],
+        "proved": [],
+        "message": "待形式化 unresolved(\"缺同版本代码、代价图、靶点索引及轨迹分项评分\")",
+        "time": "2026-12-31T09:05:56+00:00"
+      }
+    ],
+    "B.clearance": [
+      {
+        "version": 1,
+        "doc": {
+          "format": "mathci/2",
+          "id": "B.clearance",
+          "title": "同中心同障碍的圆与外包矩形距离界",
+          "vars": [
+            "d",
+            "gap"
+          ],
+          "assume": [
+            "0<=d<=0.415",
+            "gap<=max(0,d-0.415)"
+          ],
+          "let": {},
+          "steps": [
+            "gap<=0",
+            "gap<0.10"
+          ],
+          "note": "连续几何，矩形包含半径 0.415 m 的同心圆。gap 为点到闭矩形的非负距离，上界来自集合包含。"
+        },
+        "fingerprint": "543ee3fe42392b1e165f7af589042d5ce887d25856418d2e055f966833e25156",
+        "engine": "b20cdf5c2dec7055fdc725b3b4e9ed8af1f00db402e39d2141eb0ad4f60543dc",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "VERIFIED",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "gap<=0",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 2 步",
+            "required": true,
+            "statement": "gap<0.10",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          }
+        ],
+        "assumptions": [
+          "0<=d<=0.415",
+          "gap<=max(0,d-0.415)"
+        ],
+        "proved": [
+          "gap<=0",
+          "gap<0.10"
+        ],
+        "message": "2 步及相关运算条件全部通过",
+        "time": "2026-12-31T08:56:31+00:00"
+      },
+      {
+        "version": 2,
+        "doc": {
+          "format": "mathci/2",
+          "id": "B.clearance",
+          "title": "同中心同障碍的圆与外包矩形距离界",
+          "vars": [
+            "d",
+            "gap"
+          ],
+          "assume": [
+            "0<=d<=0.415",
+            "gap<=max(0,d-0.415)"
+          ],
+          "let": {},
+          "steps": [
+            "gap<=0",
+            "gap<0.10"
+          ],
+          "note": "连续几何，矩形包含半径 0.415 m 的同心圆。gap 为点到闭矩形的非负距离，上界来自集合包含。"
+        },
+        "fingerprint": "eeb01d03bf0557585807685da17123178e4a0a64c3436a50ca9f8df290909e19",
+        "engine": "927b9404044a374eff3b0c67836d592f391478c274065c2e90203de236c93983",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "VERIFIED",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "gap<=0",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 2 步",
+            "required": true,
+            "statement": "gap<0.10",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          }
+        ],
+        "assumptions": [
+          "0<=d<=0.415",
+          "gap<=max(0,d-0.415)"
+        ],
+        "proved": [
+          "gap<=0",
+          "gap<0.10"
+        ],
+        "message": "2 步及相关运算条件全部通过",
+        "time": "2026-12-31T09:05:56+00:00"
+      }
+    ],
+    "C.cause": [
+      {
+        "version": 1,
+        "doc": {
+          "format": "mathci/2",
+          "id": "C.cause",
+          "title": "角减速上限放宽导致直线摇摆",
+          "vars": [],
+          "assume": [],
+          "let": {},
+          "steps": [
+            "unresolved(\"缺闭环模型和保持其余参数不变的对照数据\")"
+          ],
+          "note": ""
+        },
+        "fingerprint": "042f6913c1f0624dfe7c2c96ee8d249ce19d52d864f55fc4e6dd840aab95e2d3",
+        "engine": "b20cdf5c2dec7055fdc725b3b4e9ed8af1f00db402e39d2141eb0ad4f60543dc",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "UNKNOWN",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L1",
+            "kind": "input",
+            "title": "输入",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "unresolved(\"缺闭环模型和保持其余参数不变的对照数据\")",
+            "status": "UNKNOWN",
+            "message": "待形式化 unresolved(\"缺闭环模型和保持其余参数不变的对照数据\")"
+          }
+        ],
+        "assumptions": [],
+        "proved": [],
+        "message": "待形式化 unresolved(\"缺闭环模型和保持其余参数不变的对照数据\")",
+        "time": "2026-12-31T08:56:31+00:00"
+      },
+      {
+        "version": 2,
+        "doc": {
+          "format": "mathci/2",
+          "id": "C.cause",
+          "title": "角减速上限放宽导致直线摇摆",
+          "vars": [],
+          "assume": [],
+          "let": {},
+          "steps": [
+            "unresolved(\"缺闭环模型和保持其余参数不变的对照数据\")"
+          ],
+          "note": ""
+        },
+        "fingerprint": "bfc46ea360afb8eacc34ae721deb86b170e0701a724bfb29b938cf93391de464",
+        "engine": "927b9404044a374eff3b0c67836d592f391478c274065c2e90203de236c93983",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "UNKNOWN",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L1",
+            "kind": "input",
+            "title": "输入",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "unresolved(\"缺闭环模型和保持其余参数不变的对照数据\")",
+            "status": "UNKNOWN",
+            "message": "待形式化 unresolved(\"缺闭环模型和保持其余参数不变的对照数据\")"
+          }
+        ],
+        "assumptions": [],
+        "proved": [],
+        "message": "待形式化 unresolved(\"缺闭环模型和保持其余参数不变的对照数据\")",
+        "time": "2026-12-31T09:05:56+00:00"
+      }
+    ],
+    "C.rates": [
+      {
+        "version": 1,
+        "doc": {
+          "format": "mathci/2",
+          "id": "C.rates",
+          "title": "时延位移、角速度减幅和理想回零时间",
+          "vars": [],
+          "assume": [],
+          "let": {},
+          "steps": [
+            "0.8*0.240=0.192",
+            "0.35/0.20=1.75",
+            "0.42/0.30=1.4",
+            "0.20/0.20=1",
+            "approx(0.20/0.35,0.5714,0.00005)"
+          ],
+          "note": "回零时间按初始角速度绝对值 0.20 rad/s 且持续达到限制值计算，不是闭环阻尼。"
+        },
+        "fingerprint": "6ecf6621db4bb10358c0de8015f6d27bff00bcec2b26a2f06bed7baebe4e5e01",
+        "engine": "b20cdf5c2dec7055fdc725b3b4e9ed8af1f00db402e39d2141eb0ad4f60543dc",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "VERIFIED",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "0.8*0.240=0.192",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 2 步",
+            "required": true,
+            "statement": "0.35/0.20=1.75",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 3 步",
+            "required": true,
+            "statement": "0.42/0.30=1.4",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 4 步",
+            "required": true,
+            "statement": "0.20/0.20=1",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 5 步",
+            "required": true,
+            "statement": "approx(0.20/0.35,0.5714,0.00005)",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          }
+        ],
+        "assumptions": [],
+        "proved": [
+          "0.8*0.240=0.192",
+          "0.35/0.20=1.75",
+          "0.42/0.30=1.4",
+          "0.20/0.20=1",
+          "approx(0.20/0.35,0.5714,0.00005)"
+        ],
+        "message": "5 步及相关运算条件全部通过",
+        "time": "2026-12-31T08:56:31+00:00"
+      },
+      {
+        "version": 2,
+        "doc": {
+          "format": "mathci/2",
+          "id": "C.rates",
+          "title": "时延位移、角速度减幅和理想回零时间",
+          "vars": [],
+          "assume": [],
+          "let": {},
+          "steps": [
+            "0.8*0.240=0.192",
+            "0.35/0.20=1.75",
+            "0.42/0.30=1.4",
+            "0.20/0.20=1",
+            "approx(0.20/0.35,0.5714,0.00005)"
+          ],
+          "note": "回零时间按初始角速度绝对值 0.20 rad/s 且持续达到限制值计算，不是闭环阻尼。"
+        },
+        "fingerprint": "f7817acfd866052753a0d6109b7b499854351f2c93fc5dc522305f96d5405d66",
+        "engine": "927b9404044a374eff3b0c67836d592f391478c274065c2e90203de236c93983",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "VERIFIED",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "0.8*0.240=0.192",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 2 步",
+            "required": true,
+            "statement": "0.35/0.20=1.75",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 3 步",
+            "required": true,
+            "statement": "0.42/0.30=1.4",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 4 步",
+            "required": true,
+            "statement": "0.20/0.20=1",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 5 步",
+            "required": true,
+            "statement": "approx(0.20/0.35,0.5714,0.00005)",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          }
+        ],
+        "assumptions": [],
+        "proved": [
+          "0.8*0.240=0.192",
+          "0.35/0.20=1.75",
+          "0.42/0.30=1.4",
+          "0.20/0.20=1",
+          "approx(0.20/0.35,0.5714,0.00005)"
+        ],
+        "message": "5 步及相关运算条件全部通过",
+        "time": "2026-12-31T09:05:56+00:00"
+      }
+    ],
+    "A.at220": [
+      {
+        "version": 1,
+        "doc": {
+          "format": "mathci/2",
+          "id": "A.at220",
+          "title": "前缘距 2.20 m 时该候选已经超限",
+          "vars": [
+            "u",
+            "L",
+            "m"
+          ],
+          "assume": [
+            "u=0.85",
+            "0.85<=L<=1.65",
+            "-0.213<=m<=-0.21"
+          ],
+          "let": {
+            "D": "-0.60",
+            "f": "10*u^3-15*u^4+6*u^5",
+            "g": "u-6*u^3+8*u^4-3*u^5",
+            "y": "D*f+L*m*g",
+            "p": "diff(y,u)/L",
+            "q": "diff(p,u)/L",
+            "K2": "q^2/(1+p^2)^3"
+          },
+          "steps": [
+            "K2>0.89^2",
+            "K2>0.52^2"
+          ],
+          "note": "由长度公式可知不论 req_ramp 取值，L 都在该区间内。仅约束题述同一横移与初始斜率。"
+        },
+        "fingerprint": "70d2b27aa4db7b338b7034475e03149200b0f82162d96594dcc860684763715a",
+        "engine": "b20cdf5c2dec7055fdc725b3b4e9ed8af1f00db402e39d2141eb0ad4f60543dc",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "VERIFIED",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L1",
+            "kind": "domain",
+            "title": "定义域",
+            "why": "(L) != 0",
+            "required": true,
+            "statement": "定义",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L1",
+            "kind": "domain",
+            "title": "定义域",
+            "why": "(L) != 0",
+            "required": true,
+            "statement": "定义",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L1",
+            "kind": "domain",
+            "title": "定义域",
+            "why": "((1+p**2)**3) != 0",
+            "required": true,
+            "statement": "定义",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "K2>0.89^2",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 2 步",
+            "required": true,
+            "statement": "K2>0.52^2",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          }
+        ],
+        "assumptions": [
+          "u=0.85",
+          "0.85<=L<=1.65",
+          "-0.213<=m<=-0.21"
+        ],
+        "proved": [
+          "K2>0.89^2",
+          "K2>0.52^2"
+        ],
+        "message": "2 步及相关运算条件全部通过",
+        "time": "2026-12-31T08:57:07+00:00"
+      },
+      {
+        "version": 2,
+        "doc": {
+          "format": "mathci/2",
+          "id": "A.at220",
+          "title": "前缘距 2.20 m 时该候选已经超限",
+          "vars": [
+            "u",
+            "L",
+            "m"
+          ],
+          "assume": [
+            "u=0.85",
+            "0.85<=L<=1.65",
+            "-0.213<=m<=-0.21"
+          ],
+          "let": {
+            "D": "-0.60",
+            "f": "10*u^3-15*u^4+6*u^5",
+            "g": "u-6*u^3+8*u^4-3*u^5",
+            "y": "D*f+L*m*g",
+            "p": "diff(y,u)/L",
+            "q": "diff(p,u)/L",
+            "K2": "q^2/(1+p^2)^3"
+          },
+          "steps": [
+            "K2>0.89^2",
+            "K2>0.52^2"
+          ],
+          "note": "由长度公式可知不论 req_ramp 取值，L 都在该区间内。仅约束题述同一横移与初始斜率。"
+        },
+        "fingerprint": "710b8e4207cba4d67f05b10f11ab5eea79de29a4925be91cdd10c506b0cf0dd4",
+        "engine": "927b9404044a374eff3b0c67836d592f391478c274065c2e90203de236c93983",
+        "solver": "5.5.0",
+        "parents": {},
+        "source_state": "local",
+        "status": "VERIFIED",
+        "checks": [
+          {
+            "level": "L1",
+            "kind": "assume",
+            "title": "前提可满足性",
+            "why": "前提存在可行输入",
+            "required": true,
+            "statement": "变量及前提",
+            "status": "VERIFIED",
+            "message": "可行"
+          },
+          {
+            "level": "L1",
+            "kind": "domain",
+            "title": "定义域",
+            "why": "(L) != 0",
+            "required": true,
+            "statement": "定义",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L1",
+            "kind": "domain",
+            "title": "定义域",
+            "why": "(L) != 0",
+            "required": true,
+            "statement": "定义",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L1",
+            "kind": "domain",
+            "title": "定义域",
+            "why": "((1+p**2)**3) != 0",
+            "required": true,
+            "statement": "定义",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 1 步",
+            "required": true,
+            "statement": "K2>0.89^2",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          },
+          {
+            "level": "L2",
+            "kind": "relation",
+            "title": "数学关系",
+            "why": "第 2 步",
+            "required": true,
+            "statement": "K2>0.52^2",
+            "status": "VERIFIED",
+            "message": "不存在违反该条件的输入"
+          }
+        ],
+        "assumptions": [
+          "u=0.85",
+          "0.85<=L<=1.65",
+          "-0.213<=m<=-0.21"
+        ],
+        "proved": [
+          "K2>0.89^2",
+          "K2>0.52^2"
+        ],
+        "message": "2 步及相关运算条件全部通过",
+        "time": "2026-12-31T09:05:56+00:00"
+      }
+    ]
+  },
+  "active": {
+    "A.angle": 2,
+    "A.boundary": 2,
+    "A.peak085": 2,
+    "A.peak100": 2,
+    "A.peak105": 2,
+    "A.peak165": 2,
+    "A.peak295": 2,
+    "A.ramp": 2,
+    "A.robust": 2,
+    "A.small": 2,
+    "A.standard": 2,
+    "A.terminal": 2,
+    "B.bare": 2,
+    "B.clearance": 2,
+    "C.rates": 2,
+    "A.at220": 2
+  }
+}

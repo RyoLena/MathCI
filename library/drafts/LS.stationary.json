@@ -1,0 +1,19 @@
+{
+  "id": "LS.stationary",
+  "title": "线性最小二乘 · 正规方程下的一次项消失与增量非负",
+  "note": "把损失增量按一次项与平方项分开。令 g=0 后一次项消失，非负性的正交分解见 LS.minimum。",
+  "uses": [
+    "LS.expansion"
+  ],
+  "let": {
+    "linearTerm": "g1*h1+g2*h2"
+  },
+  "assume": [
+    "g1==0",
+    "g2==0"
+  ],
+  "claims": [
+    "linearTerm==0",
+    "linearTerm+(d1**2+d2**2+d3**2)/2>=0"
+  ]
+}

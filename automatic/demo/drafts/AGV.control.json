@@ -1,0 +1,11 @@
+{
+  "id": "AGV.control",
+  "title": "速度更新",
+  "derivation": [
+    "w_next = clip(request, w-rate_max*dt, w+rate_max*dt)"
+  ],
+  "assume": [
+    "dt > 0",
+    "rate_max > 0"
+  ]
+}

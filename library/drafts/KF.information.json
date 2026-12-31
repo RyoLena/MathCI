@@ -1,0 +1,25 @@
+{
+  "id": "KF.information",
+  "title": "信息滤波 · 标量信息更新与创新形式等价",
+  "note": "线性测量 z=Hx+噪声，先验均值 mu，方差严格为正。后验精度为先验精度与测量信息之和。",
+  "uses": [
+    "KF.joseph"
+  ],
+  "vars": [
+    "mu",
+    "z"
+  ],
+  "let": {
+    "precision": "1/P+H**2/R",
+    "eta": "mu/P+H*z/R",
+    "corrected": "mu+K*(z-H*mu)"
+  },
+  "assume": [
+    "P>0"
+  ],
+  "claims": [
+    "precision>0",
+    "1/precision==opt",
+    "eta/precision==corrected"
+  ]
+}

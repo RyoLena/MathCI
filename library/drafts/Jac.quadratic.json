@@ -1,0 +1,32 @@
+{
+  "id": "Jac.quadratic",
+  "title": "雅可比矩阵 · 二次函数的一阶近似和精确余项",
+  "note": "q 是一般二元二次多项式，H 为 Hessian 矩阵。逐项验证 q(x+h) = q(x) + ∇qᵀh + hᵀHh/2。只保留一阶项会丢失最后一项。",
+  "vars": [
+    "p",
+    "q",
+    "h",
+    "k",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+  ],
+  "let": {
+    "value": "A*p**2+B*p*q+C*q**2+D*p+E*q+F",
+    "moved": "A*(p+h)**2+B*(p+h)*(q+k)+C*(q+k)**2+D*(p+h)+E*(q+k)+F",
+    "gp": "diff(value,p)",
+    "gq": "diff(value,q)",
+    "hpp": "diff(gp,p)",
+    "hpq": "diff(gp,q)",
+    "hqq": "diff(gq,q)",
+    "linear": "gp*h+gq*k",
+    "quadratic": "(hpp*h**2+2*hpq*h*k+hqq*k**2)/2"
+  },
+  "claims": [
+    "diff(gq,p)==hpq",
+    "moved-value-linear==quadratic"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "Graph.marginal",
+  "title": "图优化 · 消元后的二次代价和回代",
+  "note": "要求 d>0，对给定 x，yBack 使代价最小。保留消元产生的常数项，验证 Schur 补对应的完整平方分解。只讨论二次代价最小化。",
+  "uses": [
+    "Graph.schur"
+  ],
+  "let": {
+    "full": "(a*x**2+2*b*x*y+d*y**2)/2-p*x-q*y",
+    "reduced": "S*x**2/2-rhs*x-q**2/(2*d)"
+  },
+  "assume": [
+    "d>0"
+  ],
+  "claims": [
+    "full==reduced+d*(y-yBack)**2/2",
+    "d*(y-yBack)**2>=0",
+    "diff(reduced,x)==S*x-rhs"
+  ]
+}

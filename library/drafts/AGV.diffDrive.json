@@ -1,0 +1,23 @@
+{
+  "id": "AGV.diffDrive",
+  "title": "差速底盘 · 左右轮速度与车身速度互逆",
+  "note": "两轮纯滚动，轮距 track>0。输入为轮缘线速度，左轮沿车体 y 正方向。",
+  "vars": [
+    "left",
+    "right",
+    "track"
+  ],
+  "let": {
+    "forward": "(right+left)/2",
+    "omega": "(right-left)/track"
+  },
+  "assume": [
+    "track>0"
+  ],
+  "claims": [
+    "forward-track*omega/2==left",
+    "forward+track*omega/2==right",
+    "diff(omega,left)==-1/track",
+    "diff(omega,right)==1/track"
+  ]
+}

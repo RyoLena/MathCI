@@ -1,0 +1,26 @@
+{
+  "id": "GN.range",
+  "title": "高斯牛顿 · 真实 Hessian 与 JᵀJ 近似的差",
+  "note": "上游测距残差的局部线性模型 L=‖r+Jh‖²/2。直接求二阶导数得 JᵀJ，真实 Hessian 另有 2rI。单条测距约束的近似 Hessian 行列式为零。",
+  "uses": [
+    "SLAM.range"
+  ],
+  "vars": [
+    "hx",
+    "hy"
+  ],
+  "let": {
+    "local": "(r+jx*hx+jy*hy)**2/2",
+    "h11": "diff(diff(local,hx),hx)",
+    "h12": "diff(diff(local,hx),hy)",
+    "h22": "diff(diff(local,hy),hy)"
+  },
+  "claims": [
+    "h11==jx**2",
+    "h12==jx*jy",
+    "h22==jy**2",
+    "h11*h22-h12**2==0",
+    "diff(gx,x)-h11==2*r",
+    "diff(gy,y)-h22==2*r"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "SE3.increment",
+  "title": "三维左扰动 · 点的一阶增量矩阵",
+  "note": "给定左扰动的一阶模型 p′=p+δt+δθ×p，按平移在前、旋转在后的顺序验证 3×6 矩阵 [I,−[p]×]。不主张有限转角时此式精确。",
+  "vars": [
+    "dx",
+    "dy",
+    "dz",
+    "wx",
+    "wy",
+    "wz"
+  ],
+  "let": {
+    "Px": "X+dx+wy*Z-wz*Y",
+    "Py": "Y+dy+wz*X-wx*Z",
+    "Pz": "Z+dz+wx*Y-wy*X"
+  },
+  "claims": [
+    "diff(Px,dx)==1",
+    "diff(Px,dy)==0",
+    "diff(Px,dz)==0",
+    "diff(Px,wx)==0",
+    "diff(Px,wy)==Z",
+    "diff(Px,wz)==-Y",
+    "diff(Py,dx)==0",
+    "diff(Py,dy)==1",
+    "diff(Py,dz)==0",
+    "diff(Py,wx)==-Z",
+    "diff(Py,wy)==0",
+    "diff(Py,wz)==X",
+    "diff(Pz,dx)==0",
+    "diff(Pz,dy)==0",
+    "diff(Pz,dz)==1",
+    "diff(Pz,wx)==Y",
+    "diff(Pz,wy)==-X",
+    "diff(Pz,wz)==0"
+  ],
+  "uses": [
+    "R3.norm"
+  ]
+}

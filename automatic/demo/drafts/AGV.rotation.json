@@ -1,0 +1,7 @@
+{
+  "id": "AGV.rotation",
+  "title": "车体到地图",
+  "derivation": [
+    "R = [[cos(theta),-sin(theta)],[sin(theta),cos(theta)]]"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "KF.joseph",
+  "title": "卡尔曼滤波 · 标量 Joseph 更新和简式等价",
+  "note": "使用最优增益时，两种后验方差公式在精确实数上相等，并且后验方差不大于先验。该等式未验证浮点误差。",
+  "uses": [
+    "KF.gain"
+  ],
+  "let": {
+    "joseph": "(1-K*H)**2*P+K**2*R",
+    "simple": "(1-K*H)*P"
+  },
+  "claims": [
+    "joseph==simple",
+    "simple==opt",
+    "0<=opt<=P"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "format": "mathci/2",
+  "id": "T2.latch",
+  "title": "固定几何下截取原曲线后缀的保证",
+  "steps": [
+    "implies(s>=cut,clearance>=0.1)"
+  ],
+  "vars": [
+    "s",
+    "cut",
+    "clearance"
+  ],
+  "assume": [
+    "0<=s<=1",
+    "0<=cut<=1",
+    "clearance>=0.1"
+  ],
+  "let": {},
+  "note": "条件命题，原线整段同一净空函数已满足条件，截取没有新增连接段。"
+}

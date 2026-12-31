@@ -1,0 +1,28 @@
+{
+  "id": "AGV.delay",
+  "title": "时延与固定偏差 · 不同速度下的双参数辨识",
+  "note": "有符号纵向误差 e=vτ+b。两次观测的速度不同、误差模型相同且无噪声时，可唯一反推 τ 和 b。",
+  "vars": [
+    "v1",
+    "v2",
+    "e1",
+    "e2",
+    "tau",
+    "bias"
+  ],
+  "let": {
+    "lag": "(e2-e1)/(v2-v1)",
+    "shift": "e1-v1*lag",
+    "res1": "v1*tau+bias-e1",
+    "res2": "v2*tau+bias-e2"
+  },
+  "assume": [
+    "v1!=v2"
+  ],
+  "claims": [
+    "v1*lag+shift==e1",
+    "v2*lag+shift==e2",
+    "res2-res1==(v2-v1)*(tau-lag)",
+    "res1!=0 or res2!=0 or (tau==lag and bias==shift)"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "format": "mathci/2",
+  "id": "T3.cpu",
+  "title": "零额外 CPU 开销",
+  "steps": [
+    "unresolved(\"缺同场景耗时与处理量对照\")"
+  ],
+  "vars": [],
+  "assume": [],
+  "let": {},
+  "note": ""
+}

@@ -1,0 +1,1875 @@
+[
+  {
+    "id": "Good.symmetric",
+    "kind": "symmetric",
+    "A": [
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ]
+  },
+  {
+    "id": "Bad.symmetric",
+    "kind": "symmetric",
+    "A": [
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        0
+      ]
+    ]
+  },
+  {
+    "id": "Good.skew",
+    "kind": "skew",
+    "A": [
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        0
+      ]
+    ]
+  },
+  {
+    "id": "Bad.skew",
+    "kind": "skew",
+    "A": [
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ]
+  },
+  {
+    "id": "Good.pd",
+    "kind": "pd",
+    "A": [
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ]
+  },
+  {
+    "id": "Bad.pd",
+    "kind": "pd",
+    "A": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "id": "Good.psd",
+    "kind": "psd",
+    "A": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "id": "Bad.psd",
+    "kind": "psd",
+    "A": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ]
+    ]
+  },
+  {
+    "id": "Good.orthogonal",
+    "kind": "orthogonal",
+    "uses": [
+      "SE2.rotate"
+    ],
+    "A": [
+      [
+        "c",
+        "-s"
+      ],
+      [
+        "s",
+        "c"
+      ]
+    ]
+  },
+  {
+    "id": "Bad.orthogonal",
+    "kind": "orthogonal",
+    "uses": [
+      "SE2.rotate"
+    ],
+    "A": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "id": "Good.rotation",
+    "kind": "rotation",
+    "uses": [
+      "SE2.rotate"
+    ],
+    "A": [
+      [
+        "c",
+        "-s"
+      ],
+      [
+        "s",
+        "c"
+      ]
+    ]
+  },
+  {
+    "id": "Bad.rotation",
+    "kind": "rotation",
+    "uses": [
+      "SE2.rotate"
+    ],
+    "A": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        -1
+      ]
+    ]
+  },
+  {
+    "id": "Good.rigid",
+    "kind": "rigid",
+    "uses": [
+      "SE2.pose"
+    ],
+    "A": [
+      [
+        "c",
+        "-s",
+        "tx"
+      ],
+      [
+        "s",
+        "c",
+        "ty"
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "id": "Bad.rigid",
+    "kind": "rigid",
+    "uses": [
+      "SE2.pose"
+    ],
+    "A": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "id": "Good.inverse",
+    "kind": "inverse",
+    "uses": [
+      "SE2.rotate"
+    ],
+    "A": [
+      [
+        "c",
+        "-s"
+      ],
+      [
+        "s",
+        "c"
+      ]
+    ],
+    "B": [
+      [
+        "c",
+        "s"
+      ],
+      [
+        "-s",
+        "c"
+      ]
+    ]
+  },
+  {
+    "id": "Bad.inverse",
+    "kind": "inverse",
+    "uses": [
+      "SE2.rotate"
+    ],
+    "A": [
+      [
+        "c",
+        "-s"
+      ],
+      [
+        "s",
+        "c"
+      ]
+    ],
+    "B": [
+      [
+        "c",
+        "-s"
+      ],
+      [
+        "s",
+        "c"
+      ]
+    ]
+  },
+  {
+    "id": "Good.full_rank",
+    "kind": "full_rank",
+    "A": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "id": "Bad.full_rank",
+    "kind": "full_rank",
+    "A": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        6
+      ]
+    ]
+  },
+  {
+    "id": "Good.null",
+    "kind": "null",
+    "A": [
+      [
+        1,
+        -1,
+        0
+      ],
+      [
+        0,
+        1,
+        -1
+      ]
+    ],
+    "z": [
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "id": "Bad.null",
+    "kind": "null",
+    "A": [
+      [
+        1,
+        -1,
+        0
+      ],
+      [
+        0,
+        1,
+        -1
+      ]
+    ],
+    "z": [
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "Good.covariance",
+    "kind": "covariance",
+    "F": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "P": [
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "Q": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "A": [
+      [
+        7,
+        3
+      ],
+      [
+        3,
+        3
+      ]
+    ]
+  },
+  {
+    "id": "Bad.covariance",
+    "kind": "covariance",
+    "F": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "P": [
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "Q": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "A": [
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ]
+  },
+  {
+    "id": "Good.joseph",
+    "kind": "joseph",
+    "P": [
+      [
+        2
+      ]
+    ],
+    "K": [
+      [
+        "1/2"
+      ]
+    ],
+    "H": [
+      [
+        1
+      ]
+    ],
+    "R": [
+      [
+        1
+      ]
+    ],
+    "A": [
+      [
+        "3/4"
+      ]
+    ]
+  },
+  {
+    "id": "Bad.joseph",
+    "kind": "joseph",
+    "P": [
+      [
+        2
+      ]
+    ],
+    "K": [
+      [
+        "1/2"
+      ]
+    ],
+    "H": [
+      [
+        1
+      ]
+    ],
+    "R": [
+      [
+        1
+      ]
+    ],
+    "A": [
+      [
+        1
+      ]
+    ]
+  },
+  {
+    "id": "Good.normal",
+    "kind": "normal",
+    "J": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "A": [
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ]
+  },
+  {
+    "id": "Bad.normal",
+    "kind": "normal",
+    "J": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "A": [
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        0
+      ]
+    ]
+  },
+  {
+    "id": "Good.jacobian",
+    "kind": "jacobian",
+    "uses": [
+      "Jac.camera"
+    ],
+    "wrt": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "f": [
+      "u",
+      "v"
+    ],
+    "A": [
+      [
+        "fx/Z",
+        0,
+        "-fx*X/Z**2"
+      ],
+      [
+        0,
+        "fy/Z",
+        "-fy*Y/Z**2"
+      ]
+    ]
+  },
+  {
+    "id": "Bad.jacobian",
+    "kind": "jacobian",
+    "uses": [
+      "Jac.camera"
+    ],
+    "wrt": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "f": [
+      "u",
+      "v"
+    ],
+    "A": [
+      [
+        "fx/Z",
+        0,
+        "fx*X/Z**2"
+      ],
+      [
+        0,
+        "fy/Z",
+        "-fy*Y/Z**2"
+      ]
+    ]
+  },
+  {
+    "id": "Good.hessian",
+    "kind": "hessian",
+    "vars": [
+      "x",
+      "y"
+    ],
+    "wrt": [
+      "x",
+      "y"
+    ],
+    "f": [
+      "x*x+x*y+y*y"
+    ],
+    "A": [
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ]
+  },
+  {
+    "id": "Bad.hessian",
+    "kind": "hessian",
+    "vars": [
+      "x",
+      "y"
+    ],
+    "wrt": [
+      "x",
+      "y"
+    ],
+    "f": [
+      "x*x+x*y+y*y"
+    ],
+    "A": [
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        0
+      ]
+    ]
+  },
+  {
+    "id": "Good.convex",
+    "kind": "convex",
+    "vars": [
+      "x",
+      "y"
+    ],
+    "wrt": [
+      "x",
+      "y"
+    ],
+    "f": [
+      "(x-y)**2"
+    ]
+  },
+  {
+    "id": "Bad.convex",
+    "kind": "convex",
+    "vars": [
+      "x",
+      "y"
+    ],
+    "wrt": [
+      "x",
+      "y"
+    ],
+    "f": [
+      "x*x-y*y"
+    ]
+  },
+  {
+    "id": "Good.taylor",
+    "kind": "taylor",
+    "vars": [
+      "x"
+    ],
+    "wrt": [
+      "x"
+    ],
+    "f": [
+      "1/(1+x)-(1-x+x**2)"
+    ],
+    "at": 0,
+    "order": 3
+  },
+  {
+    "id": "Bad.taylor",
+    "kind": "taylor",
+    "vars": [
+      "x"
+    ],
+    "wrt": [
+      "x"
+    ],
+    "f": [
+      "1/(1+x)-(1-x+x**2)"
+    ],
+    "at": 0,
+    "order": 4
+  },
+  {
+    "id": "Good.monotone",
+    "kind": "monotone",
+    "vars": [
+      "x"
+    ],
+    "wrt": [
+      "x"
+    ],
+    "f": [
+      "x**3"
+    ]
+  },
+  {
+    "id": "Bad.monotone",
+    "kind": "monotone",
+    "vars": [
+      "x"
+    ],
+    "wrt": [
+      "x"
+    ],
+    "f": [
+      "x**2"
+    ]
+  },
+  {
+    "id": "Good.domain",
+    "kind": "domain",
+    "vars": [
+      "v",
+      "w"
+    ],
+    "assume": [
+      "v!=0"
+    ],
+    "f": [
+      "w/v"
+    ]
+  },
+  {
+    "id": "Bad.domain",
+    "kind": "domain",
+    "vars": [
+      "v",
+      "w"
+    ],
+    "assume": [],
+    "f": [
+      "w/v"
+    ]
+  },
+  {
+    "id": "Good.range",
+    "kind": "range",
+    "vars": [
+      "v"
+    ],
+    "f": [
+      "clip(v,-1,1)"
+    ],
+    "lo": -1,
+    "hi": 1
+  },
+  {
+    "id": "Bad.range",
+    "kind": "range",
+    "vars": [
+      "v"
+    ],
+    "f": [
+      "clip(v,-1,1)"
+    ],
+    "lo": -1,
+    "hi": "0.9"
+  },
+  {
+    "id": "Good.nonnegative",
+    "kind": "nonnegative",
+    "uses": [
+      "LS.gradient"
+    ],
+    "f": [
+      "loss"
+    ]
+  },
+  {
+    "id": "Bad.nonnegative",
+    "kind": "nonnegative",
+    "uses": [
+      "LS.gradient"
+    ],
+    "f": [
+      "-loss"
+    ]
+  },
+  {
+    "id": "Good.bounded_rate",
+    "kind": "bounded_rate",
+    "vars": [
+      "x",
+      "u"
+    ],
+    "args": [
+      "x",
+      "clip(u,x-0.1,x+0.1)",
+      1,
+      "0.1"
+    ]
+  },
+  {
+    "id": "Bad.bounded_rate",
+    "kind": "bounded_rate",
+    "vars": [
+      "x",
+      "u"
+    ],
+    "args": [
+      "x",
+      "u",
+      1,
+      "0.1"
+    ]
+  },
+  {
+    "id": "Good.invariant",
+    "kind": "invariant",
+    "vars": [
+      "x"
+    ],
+    "state": [
+      "x"
+    ],
+    "lo": -1,
+    "hi": 1,
+    "f": [
+      "x/2"
+    ]
+  },
+  {
+    "id": "Bad.invariant",
+    "kind": "invariant",
+    "vars": [
+      "x"
+    ],
+    "state": [
+      "x"
+    ],
+    "lo": -1,
+    "hi": 1,
+    "f": [
+      "2*x"
+    ]
+  },
+  {
+    "id": "Good.contraction",
+    "kind": "contraction",
+    "vars": [
+      "x"
+    ],
+    "args": [
+      "x",
+      "-x/2"
+    ]
+  },
+  {
+    "id": "Bad.contraction",
+    "kind": "contraction",
+    "vars": [
+      "x"
+    ],
+    "args": [
+      "x",
+      "-x"
+    ]
+  },
+  {
+    "id": "Good.injective",
+    "kind": "injective",
+    "vars": [
+      "a",
+      "b",
+      "v",
+      "w"
+    ],
+    "params": [
+      "a",
+      "b"
+    ],
+    "f": [
+      "a*v+b",
+      "a*w+b"
+    ],
+    "assume": [
+      "v!=w"
+    ]
+  },
+  {
+    "id": "Bad.injective",
+    "kind": "injective",
+    "vars": [
+      "a",
+      "b",
+      "v",
+      "w"
+    ],
+    "params": [
+      "a",
+      "b"
+    ],
+    "f": [
+      "a*v+b",
+      "a*w+b"
+    ],
+    "assume": []
+  },
+  {
+    "id": "Good.unit",
+    "kind": "unit",
+    "vars": [
+      "t"
+    ],
+    "f": [
+      "(1-t*t)/(1+t*t)",
+      "2*t/(1+t*t)"
+    ]
+  },
+  {
+    "id": "Bad.unit",
+    "kind": "unit",
+    "vars": [
+      "t"
+    ],
+    "f": [
+      1,
+      0,
+      1
+    ]
+  },
+  {
+    "id": "Good.norm",
+    "kind": "norm",
+    "uses": [
+      "SE2.rotate"
+    ],
+    "f": [
+      "rx",
+      "ry"
+    ],
+    "z": [
+      "px",
+      "py"
+    ]
+  },
+  {
+    "id": "Bad.norm",
+    "kind": "norm",
+    "uses": [
+      "SE2.rotate"
+    ],
+    "f": [
+      "rx",
+      "ry+1"
+    ],
+    "z": [
+      "px",
+      "py"
+    ]
+  },
+  {
+    "id": "Good.simplex",
+    "kind": "simplex",
+    "vars": [
+      "p"
+    ],
+    "assume": [
+      "0<=p<=1"
+    ],
+    "f": [
+      "p",
+      "1-p"
+    ]
+  },
+  {
+    "id": "Bad.simplex",
+    "kind": "simplex",
+    "vars": [
+      "p"
+    ],
+    "assume": [
+      "0<=p<=1"
+    ],
+    "f": [
+      "p",
+      "p"
+    ]
+  },
+  {
+    "id": "Good.ess",
+    "kind": "ess",
+    "f": [
+      "1/4",
+      "3/4"
+    ],
+    "value": "8/5"
+  },
+  {
+    "id": "Bad.ess",
+    "kind": "ess",
+    "f": [
+      "1/4",
+      "3/4"
+    ],
+    "value": 2
+  },
+  {
+    "id": "Good.twist",
+    "kind": "twist",
+    "uses": [
+      "AGV.twist"
+    ],
+    "args": [
+      "vx",
+      "vy",
+      "a",
+      "b",
+      "w",
+      "refX",
+      "refY"
+    ]
+  },
+  {
+    "id": "Bad.twist",
+    "kind": "twist",
+    "uses": [
+      "AGV.twist"
+    ],
+    "args": [
+      "vx",
+      "vy",
+      "a",
+      "b",
+      "w",
+      "refX",
+      "vy-a*w"
+    ]
+  },
+  {
+    "id": "Good.diff_drive",
+    "kind": "diff_drive",
+    "uses": [
+      "AGV.diffDrive"
+    ],
+    "args": [
+      "left",
+      "right",
+      "track",
+      "forward",
+      "omega"
+    ]
+  },
+  {
+    "id": "Bad.diff_drive",
+    "kind": "diff_drive",
+    "uses": [
+      "AGV.diffDrive"
+    ],
+    "args": [
+      "right",
+      "left",
+      "track",
+      "forward",
+      "omega"
+    ]
+  },
+  {
+    "id": "Good.ackermann",
+    "kind": "ackermann",
+    "uses": [
+      "AGV.ackermann"
+    ],
+    "args": [
+      "v",
+      "omega",
+      "L",
+      "t"
+    ]
+  },
+  {
+    "id": "Bad.ackermann",
+    "kind": "ackermann",
+    "uses": [
+      "AGV.ackermann"
+    ],
+    "args": [
+      "v",
+      "-omega",
+      "L",
+      "t"
+    ]
+  },
+  {
+    "id": "Good.curvature",
+    "kind": "curvature",
+    "vars": [
+      "v",
+      "w"
+    ],
+    "args": [
+      "v",
+      "clip(w,-abs(v)/2,abs(v)/2)",
+      2
+    ]
+  },
+  {
+    "id": "Bad.curvature",
+    "kind": "curvature",
+    "vars": [
+      "v",
+      "w"
+    ],
+    "args": [
+      "v",
+      "w",
+      2
+    ]
+  },
+  {
+    "id": "Good.euler",
+    "kind": "euler",
+    "uses": [
+      "SE2.rotate"
+    ],
+    "vars": [
+      "v",
+      "w",
+      "a"
+    ],
+    "args": [
+      "v",
+      "w",
+      "a",
+      "c",
+      "s",
+      1,
+      "v*c-a*w*s",
+      "v*s+a*w*c",
+      "w"
+    ]
+  },
+  {
+    "id": "Bad.euler",
+    "kind": "euler",
+    "uses": [
+      "SE2.rotate"
+    ],
+    "vars": [
+      "v",
+      "w",
+      "a"
+    ],
+    "args": [
+      "v",
+      "w",
+      "a",
+      "c",
+      "s",
+      1,
+      "v*c",
+      "v*s",
+      "w"
+    ]
+  },
+  {
+    "id": "Good.projection",
+    "kind": "projection",
+    "uses": [
+      "Jac.camera"
+    ],
+    "args": [
+      "X",
+      "Y",
+      "Z",
+      "fx",
+      "fy",
+      "cx",
+      "cy",
+      "u",
+      "v"
+    ]
+  },
+  {
+    "id": "Bad.projection",
+    "kind": "projection",
+    "uses": [
+      "Jac.camera"
+    ],
+    "args": [
+      "X",
+      "Y",
+      "Z",
+      "fx",
+      "fy",
+      "cx",
+      "cy",
+      "v",
+      "u"
+    ]
+  },
+  {
+    "id": "Good.plane",
+    "kind": "plane",
+    "uses": [
+      "SLAM.plane"
+    ],
+    "args": [
+      "Px-qx",
+      "Py-qy",
+      "Pz-qz",
+      "nx",
+      "ny",
+      "nz",
+      "res"
+    ]
+  },
+  {
+    "id": "Bad.plane",
+    "kind": "plane",
+    "uses": [
+      "SLAM.plane"
+    ],
+    "args": [
+      "Px-qx",
+      "Py-qy",
+      "Pz-qz",
+      "nx",
+      "ny",
+      "nz",
+      "-res"
+    ]
+  },
+  {
+    "id": "Good.scale",
+    "kind": "scale",
+    "vars": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "params": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "assume": [
+      "Z>0"
+    ],
+    "f": [
+      "X/Z",
+      "Y/Z"
+    ]
+  },
+  {
+    "id": "Bad.scale",
+    "kind": "scale",
+    "vars": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "params": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "assume": [
+      "Z>0"
+    ],
+    "f": [
+      "X/Z",
+      "Y"
+    ]
+  },
+  {
+    "id": "Good.gain",
+    "kind": "gain",
+    "uses": [
+      "KF.gain"
+    ],
+    "args": [
+      "P",
+      "H",
+      "R",
+      "K"
+    ]
+  },
+  {
+    "id": "Bad.gain",
+    "kind": "gain",
+    "uses": [
+      "KF.gain"
+    ],
+    "args": [
+      "P",
+      "H",
+      "R",
+      "k"
+    ]
+  },
+  {
+    "id": "Good.schur",
+    "kind": "schur",
+    "uses": [
+      "Graph.schur"
+    ],
+    "H": [
+      [
+        "a"
+      ]
+    ],
+    "D": [
+      [
+        "d"
+      ]
+    ],
+    "B": [
+      [
+        "b"
+      ]
+    ],
+    "Dinv": [
+      [
+        "1/d"
+      ]
+    ],
+    "A": [
+      [
+        "S"
+      ]
+    ]
+  },
+  {
+    "id": "Bad.schur",
+    "kind": "schur",
+    "uses": [
+      "Graph.schur"
+    ],
+    "H": [
+      [
+        "a"
+      ]
+    ],
+    "D": [
+      [
+        "d"
+      ]
+    ],
+    "B": [
+      [
+        "b"
+      ]
+    ],
+    "Dinv": [
+      [
+        "1/d"
+      ]
+    ],
+    "A": [
+      [
+        "a"
+      ]
+    ]
+  },
+  {
+    "id": "Good.stationary",
+    "kind": "stationary",
+    "J": [
+      [
+        1
+      ],
+      [
+        1
+      ]
+    ],
+    "r": [
+      1,
+      -1
+    ]
+  },
+  {
+    "id": "Bad.stationary",
+    "kind": "stationary",
+    "J": [
+      [
+        1
+      ],
+      [
+        1
+      ]
+    ],
+    "r": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "Good.brake",
+    "kind": "brake",
+    "vars": [
+      "v",
+      "t",
+      "a"
+    ],
+    "assume": [
+      "v>=0",
+      "t>=0",
+      "a>0"
+    ],
+    "args": [
+      "v",
+      "t",
+      "a",
+      "v*t+v*v/(2*a)"
+    ]
+  },
+  {
+    "id": "Bad.brake",
+    "kind": "brake",
+    "vars": [
+      "v",
+      "t",
+      "a"
+    ],
+    "assume": [
+      "v>=0",
+      "t>=0",
+      "a>0"
+    ],
+    "args": [
+      "v",
+      "t",
+      "a",
+      "v*v/(2*a)"
+    ]
+  },
+  {
+    "id": "Good.distance",
+    "kind": "distance",
+    "f": [
+      3,
+      4
+    ],
+    "value": 5
+  },
+  {
+    "id": "Bad.distance",
+    "kind": "distance",
+    "f": [
+      3,
+      4
+    ],
+    "value": -5
+  },
+  {
+    "id": "Good.equality",
+    "kind": "equality",
+    "vars": [
+      "p",
+      "q"
+    ],
+    "f": [
+      "(p-q)**2"
+    ],
+    "z": [
+      "p*p-2*p*q+q*q"
+    ]
+  },
+  {
+    "id": "Bad.equality",
+    "kind": "equality",
+    "vars": [
+      "p",
+      "q"
+    ],
+    "f": [
+      "(p-q)**2"
+    ],
+    "z": [
+      "p*p+q*q"
+    ]
+  },
+  {
+    "id": "Good.lyapunov",
+    "kind": "lyapunov",
+    "vars": [
+      "x"
+    ],
+    "args": [
+      "x*x",
+      "x*x",
+      "x*x/4"
+    ]
+  },
+  {
+    "id": "Bad.lyapunov",
+    "kind": "lyapunov",
+    "vars": [
+      "x"
+    ],
+    "args": [
+      "x*x",
+      "x*x",
+      "x*x"
+    ]
+  },
+  {
+    "id": "Good.chain",
+    "kind": "chain",
+    "inner": [
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "outer": [
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        0
+      ]
+    ],
+    "A": [
+      [
+        1,
+        2
+      ],
+      [
+        -2,
+        -1
+      ]
+    ]
+  },
+  {
+    "id": "Bad.chain",
+    "kind": "chain",
+    "inner": [
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "outer": [
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        0
+      ]
+    ],
+    "A": [
+      [
+        -1,
+        2
+      ],
+      [
+        -2,
+        1
+      ]
+    ]
+  },
+  {
+    "id": "Good.mse",
+    "kind": "mse",
+    "f": [
+      1,
+      -2,
+      3
+    ],
+    "value": "14/3"
+  },
+  {
+    "id": "Bad.mse",
+    "kind": "mse",
+    "f": [
+      1,
+      -2,
+      3
+    ],
+    "value": 14
+  },
+  {
+    "id": "Good.cross",
+    "kind": "cross",
+    "uses": [
+      "SO3.cross"
+    ],
+    "args": [
+      "a1",
+      "a2",
+      "a3",
+      "b1",
+      "b2",
+      "b3",
+      "cx",
+      "cy",
+      "cz"
+    ]
+  },
+  {
+    "id": "Bad.cross",
+    "kind": "cross",
+    "uses": [
+      "SO3.cross"
+    ],
+    "args": [
+      "a1",
+      "a2",
+      "a3",
+      "b1",
+      "b2",
+      "b3",
+      "-cx",
+      "cy",
+      "cz"
+    ]
+  },
+  {
+    "id": "Good.coverage",
+    "kind": "coverage",
+    "vars": [
+      "t"
+    ],
+    "guards": [
+      "t<2",
+      "t>=2"
+    ]
+  },
+  {
+    "id": "Bad.coverage",
+    "kind": "coverage",
+    "vars": [
+      "t"
+    ],
+    "guards": [
+      "t<2",
+      "t>2"
+    ]
+  },
+  {
+    "id": "Good.exclusion",
+    "kind": "exclusion",
+    "vars": [
+      "t"
+    ],
+    "guards": [
+      "t<2",
+      "t>=2"
+    ]
+  },
+  {
+    "id": "Bad.exclusion",
+    "kind": "exclusion",
+    "vars": [
+      "t"
+    ],
+    "guards": [
+      "t<=2",
+      "t>=2"
+    ]
+  },
+  {
+    "id": "Good.partition",
+    "kind": "partition",
+    "vars": [
+      "x"
+    ],
+    "guards": [
+      "x<0",
+      "x==0",
+      "x>0"
+    ]
+  },
+  {
+    "id": "Bad.partition",
+    "kind": "partition",
+    "vars": [
+      "x"
+    ],
+    "guards": [
+      "x<=0",
+      "x==0",
+      "x>0"
+    ]
+  },
+  {
+    "id": "Good.implication",
+    "kind": "implication",
+    "vars": [
+      "x"
+    ],
+    "when": "x>2",
+    "must": "x>0"
+  },
+  {
+    "id": "Bad.implication",
+    "kind": "implication",
+    "vars": [
+      "x"
+    ],
+    "when": "x>2",
+    "must": "x>3"
+  },
+  {
+    "id": "Good.dwell",
+    "kind": "dwell",
+    "args": [
+      "0.1",
+      "0.5",
+      "0.4"
+    ]
+  },
+  {
+    "id": "Bad.dwell",
+    "kind": "dwell",
+    "args": [
+      "0.1",
+      "0.49",
+      "0.4"
+    ]
+  },
+  {
+    "id": "Good.freshness",
+    "kind": "freshness",
+    "args": [
+      "0.8",
+      1,
+      "0.2"
+    ]
+  },
+  {
+    "id": "Bad.freshness",
+    "kind": "freshness",
+    "args": [
+      "1.1",
+      1,
+      "0.2"
+    ]
+  },
+  {
+    "id": "Good.periodic",
+    "kind": "periodic",
+    "args": [
+      2,
+      "0.1",
+      "0.01",
+      "2.11"
+    ]
+  },
+  {
+    "id": "Bad.periodic",
+    "kind": "periodic",
+    "args": [
+      2,
+      "0.1",
+      "0.01",
+      2
+    ]
+  },
+  {
+    "id": "Good.balance",
+    "kind": "balance",
+    "args": [
+      100,
+      5,
+      30,
+      65
+    ]
+  },
+  {
+    "id": "Bad.balance",
+    "kind": "balance",
+    "args": [
+      100,
+      6,
+      30,
+      65
+    ]
+  },
+  {
+    "id": "Good.timeout",
+    "kind": "timeout",
+    "vars": [
+      "T",
+      "t"
+    ],
+    "args": [
+      "T",
+      "t"
+    ],
+    "trigger": "T>0 and t>=T"
+  },
+  {
+    "id": "Bad.timeout",
+    "kind": "timeout",
+    "vars": [
+      "T",
+      "t"
+    ],
+    "args": [
+      "T",
+      "t"
+    ],
+    "trigger": "t>=T"
+  },
+  {
+    "id": "Good.ordered",
+    "kind": "ordered",
+    "args": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "Bad.ordered",
+    "kind": "ordered",
+    "args": [
+      0,
+      2,
+      1
+    ]
+  }
+]

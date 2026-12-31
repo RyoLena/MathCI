@@ -1,0 +1,12 @@
+{
+  "format": "mathci/2",
+  "id": "B.cause",
+  "title": "靶点前移是这次向障碍侧反拉的原因",
+  "vars": [],
+  "assume": [],
+  "let": {},
+  "steps": [
+    "unresolved(\"缺同版本代码、代价图、靶点索引及轨迹分项评分\")"
+  ],
+  "note": ""
+}

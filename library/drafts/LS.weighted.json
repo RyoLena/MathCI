@@ -1,0 +1,32 @@
+{
+  "id": "LS.weighted",
+  "title": "加权最小二乘 · 对角权重下的梯度与曲率",
+  "uses": [
+    "LS.gradient"
+  ],
+  "note": "W 为非负对角权重。验证 ∇L=JᵀWr 和 hᵀHh=Σ wᵢ(Jᵢh)²。零权重可能丢失可辨识性。",
+  "vars": [
+    "w1",
+    "w2",
+    "w3",
+    "p1",
+    "p2"
+  ],
+  "assume": [
+    "w1>=0",
+    "w2>=0",
+    "w3>=0"
+  ],
+  "let": {
+    "weighted": "(w1*r1**2+w2*r2**2+w3*r3**2)/2",
+    "wg1": "diff(weighted,x1)",
+    "wg2": "diff(weighted,x2)",
+    "quad": "p1**2*diff(wg1,x1)+2*p1*p2*diff(wg1,x2)+p2**2*diff(wg2,x2)"
+  },
+  "claims": [
+    "wg1==w1*j11*r1+w2*j21*r2+w3*j31*r3",
+    "wg2==w1*j12*r1+w2*j22*r2+w3*j32*r3",
+    "quad==w1*(j11*p1+j12*p2)**2+w2*(j21*p1+j22*p2)**2+w3*(j31*p1+j32*p2)**2",
+    "w1==1 and w2==1 and w3==1 and weighted==loss or w1!=1 or w2!=1 or w3!=1"
+  ]
+}

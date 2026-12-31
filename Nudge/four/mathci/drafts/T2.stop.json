@@ -1,0 +1,12 @@
+{
+  "format": "mathci/2",
+  "id": "T2.stop",
+  "title": "失败后 MPPI 必能停稳",
+  "steps": [
+    "unresolved(\"缺制动轨迹、时延、可用距离及执行反馈\")"
+  ],
+  "vars": [],
+  "assume": [],
+  "let": {},
+  "note": ""
+}

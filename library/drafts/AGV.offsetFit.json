@@ -1,0 +1,29 @@
+{
+  "id": "AGV.offsetFit",
+  "title": "后轴偏移辨识 · 刚体侧向速度的最小二乘估计",
+  "note": "项目模型给出 vy=aω。以独立测得的横向速度 obs 为目标。验证单样本残差对 a 的梯度和曲率，以及累计目标的系数更新。LS.scalar 中 x 取 a，A、B、C 为已有观测的充分统计量。继承 A>0，需已有非零角速度的样本。这里求无约束估计，估计值为负时要复查模型和数据。",
+  "uses": [
+    "M2.rigid",
+    "LS.scalar"
+  ],
+  "vars": [
+    "obs"
+  ],
+  "let": {
+    "residual": "vy-obs",
+    "old": "(A*a*a-2*B*a+C)/2",
+    "nextA": "A+w*w",
+    "nextB": "B+w*obs",
+    "nextC": "C+obs*obs",
+    "combined": "(nextA*a*a-2*nextB*a+nextC)/2",
+    "nextEstimate": "nextB/nextA"
+  },
+  "claims": [
+    "diff(residual,a)==w",
+    "combined==old+residual**2/2",
+    "diff(combined,a)==nextA*a-nextB",
+    "diff(diff(combined,a),a)==nextA",
+    "nextA*nextEstimate==nextB",
+    "nextA>0"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "SE2.pose",
+  "title": "二维刚体变换 · 正变换与逆变换",
+  "note": "T_AB 把 B 坐标变到 A，pA=R_AB pB+t_AB。逆平移是 −Rᵀt。",
+  "uses": [
+    "SE2.rotate"
+  ],
+  "vars": [
+    "tx",
+    "ty"
+  ],
+  "let": {
+    "ax": "rx+tx",
+    "ay": "ry+ty",
+    "itx": "-c*tx-s*ty",
+    "ity": "s*tx-c*ty"
+  },
+  "claims": [
+    "c*ax+s*ay+itx==px",
+    "-s*ax+c*ay+ity==py"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "LS.expansion",
+  "title": "线性最小二乘 · 任意参数扰动下的精确损失增量",
+  "uses": [
+    "LS.gram"
+  ],
+  "note": "直接展开 L(x+h)−L(x)=gᵀh+‖Jh‖²/2，并核对残差与 Jh 的内积就是 gᵀh。与 LS.minimum 的正交分解配合使用。",
+  "assume": [],
+  "let": {
+    "newLoss": "((r1+d1)**2+(r2+d2)**2+(r3+d3)**2)/2"
+  },
+  "claims": [
+    "2*(newLoss-loss)==2*(g1*h1+g2*h2)+d1**2+d2**2+d3**2",
+    "r1*d1+r2*d2+r3*d3==g1*h1+g2*h2"
+  ]
+}

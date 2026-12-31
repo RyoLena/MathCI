@@ -1,0 +1,26 @@
+{
+  "id": "AGV.arc",
+  "title": "匀速圆弧 · 后轴位移与偏移点轨迹",
+  "note": "车体系初始航向为零，R 为有符号后轴半径，c、s 是实际转角增量的余弦和正弦。验证后轴与参考点绕同一瞬心走不同半径的圆。",
+  "vars": [
+    "R",
+    "c",
+    "s",
+    "a"
+  ],
+  "let": {
+    "rearX": "R*s",
+    "rearY": "R*(1-c)",
+    "baseX": "rearX+a*c",
+    "baseY": "rearY+a*s"
+  },
+  "assume": [
+    "c*c+s*s==1",
+    "R!=0"
+  ],
+  "claims": [
+    "rearX**2+(rearY-R)**2==R**2",
+    "baseX**2+(baseY-R)**2==R**2+a**2",
+    "(baseX-rearX)**2+(baseY-rearY)**2==a**2"
+  ]
+}

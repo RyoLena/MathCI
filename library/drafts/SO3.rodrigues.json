@@ -1,0 +1,25 @@
+{
+  "id": "SO3.rodrigues",
+  "title": "罗德里格斯旋转 · 轴向分量与长度守恒",
+  "note": "轴 a 长度为一，c=cosθ，s=sinθ。把向量 b 分成平行分量和垂直分量再构造旋转。",
+  "uses": [
+    "SO3.cross"
+  ],
+  "vars": [
+    "c",
+    "s"
+  ],
+  "let": {
+    "x": "c*b1+s*cx+(1-c)*ab*a1",
+    "y": "c*b2+s*cy+(1-c)*ab*a2",
+    "z": "c*b3+s*cz+(1-c)*ab*a3"
+  },
+  "assume": [
+    "aa==1",
+    "c*c+s*s==1"
+  ],
+  "claims": [
+    "a1*x+a2*y+a3*z==ab",
+    "x*x+y*y+z*z==bb"
+  ]
+}

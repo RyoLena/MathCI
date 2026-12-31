@@ -1,0 +1,30 @@
+{
+  "id": "SLAM.plane",
+  "title": "三维 ICP · 点到平面残差的雅可比矩阵",
+  "note": "目标法向 n 已归一化且对应点 q 固定。r=nᵀ(p′−q)。平移列为 nᵀ，旋转列为 (p×n)ᵀ。",
+  "uses": [
+    "SE3.increment"
+  ],
+  "vars": [
+    "nx",
+    "ny",
+    "nz",
+    "qx",
+    "qy",
+    "qz"
+  ],
+  "let": {
+    "res": "nx*(Px-qx)+ny*(Py-qy)+nz*(Pz-qz)"
+  },
+  "assume": [
+    "nx**2+ny**2+nz**2==1"
+  ],
+  "claims": [
+    "diff(res,dx)==nx",
+    "diff(res,dy)==ny",
+    "diff(res,dz)==nz",
+    "diff(res,wx)==Y*nz-Z*ny",
+    "diff(res,wy)==Z*nx-X*nz",
+    "diff(res,wz)==X*ny-Y*nx"
+  ]
+}

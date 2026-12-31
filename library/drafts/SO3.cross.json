@@ -1,0 +1,32 @@
+{
+  "id": "SO3.cross",
+  "title": "三维叉积 · 反对称、正交与双重叉积",
+  "note": "令 S=[a]×。验证 a×b 与 a、b 垂直，以及 S²b=a(aᵀb)−‖a‖²b。",
+  "vars": [
+    "a1",
+    "a2",
+    "a3",
+    "b1",
+    "b2",
+    "b3"
+  ],
+  "let": {
+    "cx": "a2*b3-a3*b2",
+    "cy": "a3*b1-a1*b3",
+    "cz": "a1*b2-a2*b1",
+    "ab": "a1*b1+a2*b2+a3*b3",
+    "aa": "a1**2+a2**2+a3**2",
+    "bb": "b1**2+b2**2+b3**2"
+  },
+  "claims": [
+    "cx==-(b2*a3-b3*a2)",
+    "cy==-(b3*a1-b1*a3)",
+    "cz==-(b1*a2-b2*a1)",
+    "cx*a1+cy*a2+cz*a3==0",
+    "cx*b1+cy*b2+cz*b3==0",
+    "a2*cz-a3*cy==a1*ab-aa*b1",
+    "a3*cx-a1*cz==a2*ab-aa*b2",
+    "a1*cy-a2*cx==a3*ab-aa*b3",
+    "cx**2+cy**2+cz**2==aa*bb-ab**2"
+  ]
+}

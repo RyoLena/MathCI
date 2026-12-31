@@ -1,0 +1,35 @@
+{
+  "format": "mathci/2",
+  "id": "Curve.identify",
+  "title": "直接比较曲率绝对峰值与二阶导绝对峰值",
+  "vars": [],
+  "assume": [],
+  "let": {
+    "L": "1",
+    "D": "-0.60",
+    "m": "-0.212556562"
+  },
+  "curves": {
+    "f": {
+      "arg": "s",
+      "degree": 5,
+      "interval": [
+        "0",
+        "L"
+      ],
+      "start": [
+        "0",
+        "m",
+        "0"
+      ],
+      "end": [
+        "D",
+        "0",
+        "0"
+      ]
+    }
+  },
+  "steps": [
+    "peak_abs(curvature(f))=peak_abs(derivative(f,2))"
+  ]
+}

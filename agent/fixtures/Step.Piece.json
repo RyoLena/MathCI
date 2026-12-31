@@ -1,0 +1,20 @@
+{
+  "format": "mathci/2",
+  "id": "Step.Piece",
+  "title": "分段曲率映射及幅值界",
+  "vars": [
+    "w",
+    "v"
+  ],
+  "assume": [],
+  "let": {
+    "R": "1.60",
+    "ref": "1",
+    "cap": "(1-0.00001)/R",
+    "out": "cases(abs(w)<0.000001,0,abs(v)<=0.01,clip(w/ref,-1,1)*cap,abs(v)>0.01,clip(w/v,-cap,cap))"
+  },
+  "steps": [
+    "abs(out)<=cap"
+  ],
+  "note": "按并列条件直译。幅值界是转写时给出的限幅含义。局部版省去章节外参数，只用于诊断。"
+}

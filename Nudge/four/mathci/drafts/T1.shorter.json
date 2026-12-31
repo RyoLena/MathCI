@@ -1,0 +1,36 @@
+{
+  "format": "mathci/2",
+  "id": "T1.shorter",
+  "title": "更短的曲线也满足 0.44 限值",
+  "steps": [
+    "0.44*L^2<5.78*D",
+    "approx(peak_abs(curvature(f)),0.42637,0.00001)"
+  ],
+  "vars": [],
+  "assume": [],
+  "let": {
+    "D": "0.65",
+    "L": "2.90"
+  },
+  "note": "",
+  "curves": {
+    "f": {
+      "arg": "s",
+      "interval": [
+        "0",
+        "L"
+      ],
+      "degree": 5,
+      "start": [
+        "0",
+        "0",
+        "0"
+      ],
+      "end": [
+        "D",
+        "0",
+        "0"
+      ]
+    }
+  }
+}

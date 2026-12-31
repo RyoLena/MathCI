@@ -1,0 +1,9 @@
+{
+  "format": "mathci/2",
+  "id": "Example.cancel",
+  "title": "消去公因子",
+  "vars": ["a", "b", "c"],
+  "assume": ["a*b = a*c"],
+  "let": {},
+  "steps": ["b = c"]
+}

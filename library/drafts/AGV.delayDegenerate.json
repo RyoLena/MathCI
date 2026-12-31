@@ -1,0 +1,22 @@
+{
+  "id": "AGV.delayDegenerate",
+  "title": "时延与固定偏差 · 单一速度时参数不可辨识",
+  "note": "同一速度 v 下，τ 增加 h，b 减少 vh 仍产生相同输出。这里给出一族不同参数，不需要数值试凑。",
+  "vars": [
+    "v",
+    "tau",
+    "bias",
+    "h"
+  ],
+  "let": {
+    "otherTau": "tau+h",
+    "otherBias": "bias-v*h"
+  },
+  "assume": [
+    "h!=0"
+  ],
+  "claims": [
+    "otherTau!=tau",
+    "v*otherTau+otherBias==v*tau+bias"
+  ]
+}

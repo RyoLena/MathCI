@@ -1,0 +1,25 @@
+{
+  "id": "LS.scalar",
+  "title": "一元最小二乘 · 充分统计量与唯一极小值",
+  "note": "目标 L=(A x²−2B x+C)/2。拟合 yᵢ≈x uᵢ 时 A=Σuᵢ²、B=Σuᵢyᵢ、C=Σyᵢ²。正 A 保证可唯一辨识。",
+  "vars": [
+    "A",
+    "B",
+    "C",
+    "x"
+  ],
+  "let": {
+    "cost": "(A*x*x-2*B*x+C)/2",
+    "estimate": "B/A",
+    "best": "(A*estimate**2-2*B*estimate+C)/2"
+  },
+  "assume": [
+    "A>0"
+  ],
+  "claims": [
+    "diff(cost,x)==A*x-B",
+    "A*estimate-B==0",
+    "cost-best==A*(x-estimate)**2/2",
+    "diff(diff(cost,x),x)>0"
+  ]
+}

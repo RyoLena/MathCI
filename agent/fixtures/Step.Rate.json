@@ -1,0 +1,27 @@
+{
+  "format": "mathci/2",
+  "id": "Step.Rate",
+  "title": "有限时间步的转角变化界",
+  "vars": [
+    "k0",
+    "target"
+  ],
+  "assume": [
+    "abs(k0)<=cap",
+    "abs(target)<=cap"
+  ],
+  "let": {
+    "L": "0.60",
+    "R": "1.60",
+    "dt": "0.05",
+    "rate": "54*pi()/180",
+    "cap": "(1-0.00001)/R",
+    "d": "(1+(L*k0)^2)/L*rate*dt",
+    "k1": "clip(k0+clip(target-k0,-d,d),-cap,cap)"
+  },
+  "steps": [
+    "abs(k1)<=cap",
+    "abs(atan(L*k1)-atan(L*k0)) <= rate*dt"
+  ],
+  "note": "按 20 Hz 取一个 0.05 s 步长进行条件核验。第二步是把严格舵角速率限制写成数学命题，原文未直接列此式。"
+}

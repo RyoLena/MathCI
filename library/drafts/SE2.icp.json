@@ -1,0 +1,26 @@
+{
+  "id": "SE2.icp",
+  "title": "二维 ICP · 点到线残差与左扰动雅可比矩阵",
+  "note": "关联点 (mx,my) 和单位法向 n 固定。残差为目标系点差在 n 上的投影，方向取预测减观测。",
+  "uses": [
+    "SE2.leftJac"
+  ],
+  "vars": [
+    "mx",
+    "my",
+    "nx",
+    "ny"
+  ],
+  "let": {
+    "res": "nx*(lx-mx)+ny*(ly-my)",
+    "jAngle": "-nx*ay+ny*ax"
+  },
+  "assume": [
+    "nx**2+ny**2==1"
+  ],
+  "claims": [
+    "diff(res,ex)==nx",
+    "diff(res,ey)==ny",
+    "diff(res,z)/2==jAngle"
+  ]
+}

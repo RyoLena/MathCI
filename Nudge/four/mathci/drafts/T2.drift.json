@@ -1,0 +1,18 @@
+{
+  "format": "mathci/2",
+  "id": "T2.drift",
+  "title": "障碍静止时跟踪误差仍可侵蚀余量",
+  "steps": [
+    "nominal>=0.10",
+    "actual>=0.10",
+    "actual=0.08"
+  ],
+  "vars": [],
+  "assume": [],
+  "let": {
+    "nominal": "0.11",
+    "toward": "0.03",
+    "actual": "nominal-toward"
+  },
+  "note": "固定直墙，实际车体向墙偏移 3 cm。区分原路径名义净空与实际车体净空。"
+}

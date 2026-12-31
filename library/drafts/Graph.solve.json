@@ -1,0 +1,19 @@
+{
+  "id": "Graph.solve",
+  "title": "图优化 · 舒尔补可逆时的完整解",
+  "note": "在 d 与舒尔补均非零的范围，检验回代结果同时满足原方程。",
+  "uses": [
+    "Graph.schur"
+  ],
+  "let": {
+    "xHat": "rhs/S",
+    "yHat": "(q-b*xHat)/d"
+  },
+  "assume": [
+    "S!=0"
+  ],
+  "claims": [
+    "a*xHat+b*yHat==p",
+    "b*xHat+d*yHat==q"
+  ]
+}

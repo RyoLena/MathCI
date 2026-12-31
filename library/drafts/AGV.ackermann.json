@@ -1,0 +1,23 @@
+{
+  "id": "AGV.ackermann",
+  "title": "阿克曼单轨 · 曲率和转向灵敏度",
+  "note": "无侧滑单轨模型。以 t=tanδ 为输入，前轮横向约束 Lω=vt。对 t 求导，不把它当作对实际转角 δ 求导。",
+  "vars": [
+    "L",
+    "v",
+    "t"
+  ],
+  "let": {
+    "k": "t/L",
+    "omega": "v*k"
+  },
+  "assume": [
+    "L>0"
+  ],
+  "claims": [
+    "L*omega==v*t",
+    "diff(omega,v)==k",
+    "diff(omega,t)==v/L",
+    "diff(k,L)==-t/L**2"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "format": "mathci/2",
+  "id": "T4.zero",
+  "title": "直行摆动归零",
+  "steps": [
+    "unresolved(\"缺闭环模型、测量指标与相同工况对照\")"
+  ],
+  "vars": [],
+  "assume": [],
+  "let": {},
+  "note": ""
+}

@@ -1,0 +1,24 @@
+{
+  "id": "LS.minimum",
+  "title": "线性最小二乘 · 正交残差给出全局最小值",
+  "note": "取 e=r(x)、u=Jh。由 LS.expansion 的内积恒等式和 LS.stationary 的一次项为零可得 e 与 u 正交。此处独立检查满足正交条件的任意 e、u 都有损失不减。",
+  "vars": [
+    "e1",
+    "e2",
+    "e3",
+    "u1",
+    "u2",
+    "u3"
+  ],
+  "assume": [
+    "e1*u1+e2*u2+e3*u3==0"
+  ],
+  "let": {
+    "before": "e1**2+e2**2+e3**2",
+    "after": "(e1+u1)**2+(e2+u2)**2+(e3+u3)**2"
+  },
+  "claims": [
+    "after-before==u1**2+u2**2+u3**2",
+    "after>=before"
+  ]
+}

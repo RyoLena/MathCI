@@ -1,0 +1,5602 @@
+[
+  {
+    "spec": {
+      "id": "Good.symmetric",
+      "kind": "symmetric",
+      "A": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.symmetric",
+      "title": "对称矩阵",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(2)==(2)",
+        "(1)==(1)",
+        "(1)==(1)",
+        "(2)==(2)"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "4 条结论的否定均不可满足",
+      "proved": [
+        "(2)==(2)",
+        "(1)==(1)",
+        "(1)==(1)",
+        "(2)==(2)"
+      ],
+      "assumptions": []
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.symmetric",
+      "kind": "symmetric",
+      "A": [
+        [
+          0,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.symmetric",
+      "title": "对称矩阵",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(0)==(0)",
+        "(1)==(-1)",
+        "(-1)==(1)",
+        "(0)==(0)"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(1)==(-1)",
+      "witness": {},
+      "proved": [
+        "(0)==(0)"
+      ],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.skew",
+      "kind": "skew",
+      "A": [
+        [
+          0,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.skew",
+      "title": "反对称矩阵",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(0)==(-(0))",
+        "(1)==(-(-1))",
+        "(-1)==(-(1))",
+        "(0)==(-(0))"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "4 条结论的否定均不可满足",
+      "proved": [
+        "(0)==(-(0))",
+        "(1)==(-(-1))",
+        "(-1)==(-(1))",
+        "(0)==(-(0))"
+      ],
+      "assumptions": []
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.skew",
+      "kind": "skew",
+      "A": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.skew",
+      "title": "反对称矩阵",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(2)==(-(2))",
+        "(1)==(-(1))",
+        "(1)==(-(1))",
+        "(2)==(-(2))"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(2)==(-(2))",
+      "witness": {},
+      "proved": [],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.pd",
+      "kind": "pd",
+      "A": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.pd",
+      "title": "严格正定",
+      "vars": [
+        "propAux0",
+        "propAux1"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(2)==(2)",
+        "(1)==(1)",
+        "(1)==(1)",
+        "(2)==(2)",
+        "((propAux0)*(propAux0)+(propAux1)*(propAux1))==0 or ((propAux0)*((2)*(propAux0)+(1)*(propAux1))+(propAux1)*((1)*(propAux0)+(2)*(propAux1)))>0"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "5 条结论的否定均不可满足",
+      "proved": [
+        "(2)==(2)",
+        "(1)==(1)",
+        "(1)==(1)",
+        "(2)==(2)",
+        "((propAux0)*(propAux0)+(propAux1)*(propAux1))==0 or ((propAux0)*((2)*(propAux0)+(1)*(propAux1))+(propAux1)*((1)*(propAux0)+(2)*(propAux1)))>0"
+      ],
+      "assumptions": []
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.pd",
+      "kind": "pd",
+      "A": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.pd",
+      "title": "严格正定",
+      "vars": [
+        "propAux0",
+        "propAux1"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(1)==(1)",
+        "(1)==(1)",
+        "(1)==(1)",
+        "(1)==(1)",
+        "((propAux0)*(propAux0)+(propAux1)*(propAux1))==0 or ((propAux0)*((1)*(propAux0)+(1)*(propAux1))+(propAux1)*((1)*(propAux0)+(1)*(propAux1)))>0"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "((propAux0)*(propAux0)+(propAux1)*(propAux1))==0 or ((propAux0)*((1)*(propAux0)+(1)*(propAux1))+(propAux1)*((1)*(propAux0)+(1)*(propAux1)))>0",
+      "witness": {
+        "propAux0": "-1",
+        "propAux1": "1"
+      },
+      "proved": [
+        "(1)==(1)",
+        "(1)==(1)",
+        "(1)==(1)",
+        "(1)==(1)"
+      ],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.psd",
+      "kind": "psd",
+      "A": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.psd",
+      "title": "半正定",
+      "vars": [
+        "propAux0",
+        "propAux1"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(1)==(1)",
+        "(1)==(1)",
+        "(1)==(1)",
+        "(1)==(1)",
+        "((propAux0)*((1)*(propAux0)+(1)*(propAux1))+(propAux1)*((1)*(propAux0)+(1)*(propAux1)))>=0"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "5 条结论的否定均不可满足",
+      "proved": [
+        "(1)==(1)",
+        "(1)==(1)",
+        "(1)==(1)",
+        "(1)==(1)",
+        "((propAux0)*((1)*(propAux0)+(1)*(propAux1))+(propAux1)*((1)*(propAux0)+(1)*(propAux1)))>=0"
+      ],
+      "assumptions": []
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.psd",
+      "kind": "psd",
+      "A": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.psd",
+      "title": "半正定",
+      "vars": [
+        "propAux0",
+        "propAux1"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(1)==(1)",
+        "(2)==(2)",
+        "(2)==(2)",
+        "(1)==(1)",
+        "((propAux0)*((1)*(propAux0)+(2)*(propAux1))+(propAux1)*((2)*(propAux0)+(1)*(propAux1)))>=0"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "((propAux0)*((1)*(propAux0)+(2)*(propAux1))+(propAux1)*((2)*(propAux0)+(1)*(propAux1)))>=0",
+      "witness": {
+        "propAux0": "-1",
+        "propAux1": "1"
+      },
+      "proved": [
+        "(1)==(1)",
+        "(2)==(2)",
+        "(2)==(2)",
+        "(1)==(1)"
+      ],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.orthogonal",
+      "kind": "orthogonal",
+      "uses": [
+        "SE2.rotate"
+      ],
+      "A": [
+        [
+          "c",
+          "-s"
+        ],
+        [
+          "s",
+          "c"
+        ]
+      ]
+    },
+    "parents": {
+      "SE2.rotate": {
+        "version": 1,
+        "fingerprint": "e63e02ea5fb4a94e17f2417c38a34a2ec71204041a2cfef00c1f34cd710e7e61"
+      }
+    },
+    "model": {
+      "id": "Good.orthogonal",
+      "title": "正交矩阵",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [
+        "SE2.rotate"
+      ],
+      "claims": [
+        "((c)*(c)+(s)*(s))==(1)",
+        "((c)*(-s)+(s)*(c))==(0)",
+        "((-s)*(c)+(c)*(s))==(0)",
+        "((-s)*(-s)+(c)*(c))==(1)"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "3 条结论的否定均不可满足",
+      "proved": [
+        "((c)*(-s)+(s)*(c))==(0)",
+        "((-s)*(c)+(c)*(s))==(0)",
+        "((-s)*(-s)+(c)*(c))==(1)"
+      ],
+      "assumptions": [
+        "c*c+s*s==1"
+      ],
+      "given": [
+        "((c)*(c)+(s)*(s))==(1)"
+      ]
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.orthogonal",
+      "kind": "orthogonal",
+      "uses": [
+        "SE2.rotate"
+      ],
+      "A": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "parents": {
+      "SE2.rotate": {
+        "version": 1,
+        "fingerprint": "e63e02ea5fb4a94e17f2417c38a34a2ec71204041a2cfef00c1f34cd710e7e61"
+      }
+    },
+    "model": {
+      "id": "Bad.orthogonal",
+      "title": "正交矩阵",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [
+        "SE2.rotate"
+      ],
+      "claims": [
+        "((1)*(1)+(0)*(0))==(1)",
+        "((1)*(1)+(0)*(1))==(0)",
+        "((1)*(1)+(1)*(0))==(0)",
+        "((1)*(1)+(1)*(1))==(1)"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "((1)*(1)+(0)*(1))==(0)",
+      "witness": {
+        "c": "0",
+        "s": "-1",
+        "px": "0",
+        "py": "0",
+        "rx": "0",
+        "ry": "0"
+      },
+      "proved": [
+        "((1)*(1)+(0)*(0))==(1)"
+      ],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.rotation",
+      "kind": "rotation",
+      "uses": [
+        "SE2.rotate"
+      ],
+      "A": [
+        [
+          "c",
+          "-s"
+        ],
+        [
+          "s",
+          "c"
+        ]
+      ]
+    },
+    "parents": {
+      "SE2.rotate": {
+        "version": 1,
+        "fingerprint": "e63e02ea5fb4a94e17f2417c38a34a2ec71204041a2cfef00c1f34cd710e7e61"
+      }
+    },
+    "model": {
+      "id": "Good.rotation",
+      "title": "旋转矩阵 SO(2)/SO(3)",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [
+        "SE2.rotate"
+      ],
+      "claims": [
+        "((c)*(c)+(s)*(s))==(1)",
+        "((c)*(-s)+(s)*(c))==(0)",
+        "((-s)*(c)+(c)*(s))==(0)",
+        "((-s)*(-s)+(c)*(c))==(1)",
+        "(1)*(c)*(c)+(-1)*(-s)*(s)==1"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "4 条结论的否定均不可满足",
+      "proved": [
+        "((c)*(-s)+(s)*(c))==(0)",
+        "((-s)*(c)+(c)*(s))==(0)",
+        "((-s)*(-s)+(c)*(c))==(1)",
+        "(1)*(c)*(c)+(-1)*(-s)*(s)==1"
+      ],
+      "assumptions": [
+        "c*c+s*s==1"
+      ],
+      "given": [
+        "((c)*(c)+(s)*(s))==(1)"
+      ]
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.rotation",
+      "kind": "rotation",
+      "uses": [
+        "SE2.rotate"
+      ],
+      "A": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ]
+    },
+    "parents": {
+      "SE2.rotate": {
+        "version": 1,
+        "fingerprint": "e63e02ea5fb4a94e17f2417c38a34a2ec71204041a2cfef00c1f34cd710e7e61"
+      }
+    },
+    "model": {
+      "id": "Bad.rotation",
+      "title": "旋转矩阵 SO(2)/SO(3)",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [
+        "SE2.rotate"
+      ],
+      "claims": [
+        "((1)*(1)+(0)*(0))==(1)",
+        "((1)*(0)+(0)*(-1))==(0)",
+        "((0)*(1)+(-1)*(0))==(0)",
+        "((0)*(0)+(-1)*(-1))==(1)",
+        "(1)*(1)*(-1)+(-1)*(0)*(0)==1"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(1)*(1)*(-1)+(-1)*(0)*(0)==1",
+      "witness": {
+        "c": "0",
+        "s": "-1",
+        "px": "0",
+        "py": "0",
+        "rx": "0",
+        "ry": "0"
+      },
+      "proved": [
+        "((1)*(1)+(0)*(0))==(1)",
+        "((1)*(0)+(0)*(-1))==(0)",
+        "((0)*(1)+(-1)*(0))==(0)",
+        "((0)*(0)+(-1)*(-1))==(1)"
+      ],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.rigid",
+      "kind": "rigid",
+      "uses": [
+        "SE2.pose"
+      ],
+      "A": [
+        [
+          "c",
+          "-s",
+          "tx"
+        ],
+        [
+          "s",
+          "c",
+          "ty"
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "parents": {
+      "SE2.pose": {
+        "version": 1,
+        "fingerprint": "7360556635fd01270dd84c1fb6a4ba783402a5e2282936d656ca6b1b0fc072a8"
+      },
+      "SE2.rotate": {
+        "version": 1,
+        "fingerprint": "e63e02ea5fb4a94e17f2417c38a34a2ec71204041a2cfef00c1f34cd710e7e61"
+      }
+    },
+    "model": {
+      "id": "Good.rigid",
+      "title": "齐次刚体变换 SE(2)/SE(3)",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [
+        "SE2.pose"
+      ],
+      "claims": [
+        "(0)==(0)",
+        "(0)==(0)",
+        "(1)==(1)",
+        "((c)*(c)+(s)*(s))==(1)",
+        "((c)*(-s)+(s)*(c))==(0)",
+        "((-s)*(c)+(c)*(s))==(0)",
+        "((-s)*(-s)+(c)*(c))==(1)",
+        "(1)*(c)*(c)+(-1)*(-s)*(s)==1"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "7 条结论的否定均不可满足",
+      "proved": [
+        "(0)==(0)",
+        "(0)==(0)",
+        "(1)==(1)",
+        "((c)*(-s)+(s)*(c))==(0)",
+        "((-s)*(c)+(c)*(s))==(0)",
+        "((-s)*(-s)+(c)*(c))==(1)",
+        "(1)*(c)*(c)+(-1)*(-s)*(s)==1"
+      ],
+      "assumptions": [
+        "c*c+s*s==1"
+      ],
+      "given": [
+        "((c)*(c)+(s)*(s))==(1)"
+      ]
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.rigid",
+      "kind": "rigid",
+      "uses": [
+        "SE2.pose"
+      ],
+      "A": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "parents": {
+      "SE2.pose": {
+        "version": 1,
+        "fingerprint": "7360556635fd01270dd84c1fb6a4ba783402a5e2282936d656ca6b1b0fc072a8"
+      },
+      "SE2.rotate": {
+        "version": 1,
+        "fingerprint": "e63e02ea5fb4a94e17f2417c38a34a2ec71204041a2cfef00c1f34cd710e7e61"
+      }
+    },
+    "model": {
+      "id": "Bad.rigid",
+      "title": "齐次刚体变换 SE(2)/SE(3)",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [
+        "SE2.pose"
+      ],
+      "claims": [
+        "(1)==(0)",
+        "(0)==(0)",
+        "(1)==(1)",
+        "((1)*(1)+(0)*(0))==(1)",
+        "((1)*(0)+(0)*(1))==(0)",
+        "((0)*(1)+(1)*(0))==(0)",
+        "((0)*(0)+(1)*(1))==(1)",
+        "(1)*(1)*(1)+(-1)*(0)*(0)==1"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(1)==(0)",
+      "witness": {
+        "c": "0",
+        "s": "-1",
+        "px": "0",
+        "py": "0",
+        "rx": "0",
+        "ry": "0",
+        "tx": "0",
+        "ty": "0",
+        "ax": "0",
+        "ay": "0",
+        "itx": "0",
+        "ity": "0"
+      },
+      "proved": [],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.inverse",
+      "kind": "inverse",
+      "uses": [
+        "SE2.rotate"
+      ],
+      "A": [
+        [
+          "c",
+          "-s"
+        ],
+        [
+          "s",
+          "c"
+        ]
+      ],
+      "B": [
+        [
+          "c",
+          "s"
+        ],
+        [
+          "-s",
+          "c"
+        ]
+      ]
+    },
+    "parents": {
+      "SE2.rotate": {
+        "version": 1,
+        "fingerprint": "e63e02ea5fb4a94e17f2417c38a34a2ec71204041a2cfef00c1f34cd710e7e61"
+      }
+    },
+    "model": {
+      "id": "Good.inverse",
+      "title": "矩阵互逆",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [
+        "SE2.rotate"
+      ],
+      "claims": [
+        "((c)*(c)+(-s)*(-s))==(1)",
+        "((c)*(s)+(-s)*(c))==(0)",
+        "((s)*(c)+(c)*(-s))==(0)",
+        "((s)*(s)+(c)*(c))==(1)",
+        "((c)*(c)+(s)*(s))==(1)",
+        "((c)*(-s)+(s)*(c))==(0)",
+        "((-s)*(c)+(c)*(s))==(0)",
+        "((-s)*(-s)+(c)*(c))==(1)"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "7 条结论的否定均不可满足",
+      "proved": [
+        "((c)*(c)+(-s)*(-s))==(1)",
+        "((c)*(s)+(-s)*(c))==(0)",
+        "((s)*(c)+(c)*(-s))==(0)",
+        "((s)*(s)+(c)*(c))==(1)",
+        "((c)*(-s)+(s)*(c))==(0)",
+        "((-s)*(c)+(c)*(s))==(0)",
+        "((-s)*(-s)+(c)*(c))==(1)"
+      ],
+      "assumptions": [
+        "c*c+s*s==1"
+      ],
+      "given": [
+        "((c)*(c)+(s)*(s))==(1)"
+      ]
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.inverse",
+      "kind": "inverse",
+      "uses": [
+        "SE2.rotate"
+      ],
+      "A": [
+        [
+          "c",
+          "-s"
+        ],
+        [
+          "s",
+          "c"
+        ]
+      ],
+      "B": [
+        [
+          "c",
+          "-s"
+        ],
+        [
+          "s",
+          "c"
+        ]
+      ]
+    },
+    "parents": {
+      "SE2.rotate": {
+        "version": 1,
+        "fingerprint": "e63e02ea5fb4a94e17f2417c38a34a2ec71204041a2cfef00c1f34cd710e7e61"
+      }
+    },
+    "model": {
+      "id": "Bad.inverse",
+      "title": "矩阵互逆",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [
+        "SE2.rotate"
+      ],
+      "claims": [
+        "((c)*(c)+(-s)*(s))==(1)",
+        "((c)*(-s)+(-s)*(c))==(0)",
+        "((s)*(c)+(c)*(s))==(0)",
+        "((s)*(-s)+(c)*(c))==(1)",
+        "((c)*(c)+(-s)*(s))==(1)",
+        "((c)*(-s)+(-s)*(c))==(0)",
+        "((s)*(c)+(c)*(s))==(0)",
+        "((s)*(-s)+(c)*(c))==(1)"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "((c)*(c)+(-s)*(s))==(1)",
+      "witness": {
+        "c": "0",
+        "s": "-1",
+        "px": "0",
+        "py": "0",
+        "rx": "0",
+        "ry": "0"
+      },
+      "proved": [],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.full_rank",
+      "kind": "full_rank",
+      "A": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.full_rank",
+      "title": "满列秩与线性可辨识性",
+      "vars": [
+        "propAux0",
+        "propAux1"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "((1)*(propAux0)+(2)*(propAux1))!=0 or ((1)*(propAux0)+(3)*(propAux1))!=0 or ((0)*(propAux0)+(0)*(propAux1))!=0 or ((propAux0)*(propAux0)+(propAux1)*(propAux1))==0"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "1 条结论的否定均不可满足",
+      "proved": [
+        "((1)*(propAux0)+(2)*(propAux1))!=0 or ((1)*(propAux0)+(3)*(propAux1))!=0 or ((0)*(propAux0)+(0)*(propAux1))!=0 or ((propAux0)*(propAux0)+(propAux1)*(propAux1))==0"
+      ],
+      "assumptions": []
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.full_rank",
+      "kind": "full_rank",
+      "A": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          6
+        ]
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.full_rank",
+      "title": "满列秩与线性可辨识性",
+      "vars": [
+        "propAux0",
+        "propAux1"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "((1)*(propAux0)+(2)*(propAux1))!=0 or ((2)*(propAux0)+(4)*(propAux1))!=0 or ((3)*(propAux0)+(6)*(propAux1))!=0 or ((propAux0)*(propAux0)+(propAux1)*(propAux1))==0"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "((1)*(propAux0)+(2)*(propAux1))!=0 or ((2)*(propAux0)+(4)*(propAux1))!=0 or ((3)*(propAux0)+(6)*(propAux1))!=0 or ((propAux0)*(propAux0)+(propAux1)*(propAux1))==0",
+      "witness": {
+        "propAux0": "2",
+        "propAux1": "-1"
+      },
+      "proved": [],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.null",
+      "kind": "null",
+      "A": [
+        [
+          1,
+          -1,
+          0
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "z": [
+        1,
+        1,
+        1
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.null",
+      "title": "给定零空间方向",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "((1)*(1)+(1)*(1)+(1)*(1))>0",
+        "(1)*(1)+(-1)*(1)+(0)*(1)==0",
+        "(0)*(1)+(1)*(1)+(-1)*(1)==0"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "3 条结论的否定均不可满足",
+      "proved": [
+        "((1)*(1)+(1)*(1)+(1)*(1))>0",
+        "(1)*(1)+(-1)*(1)+(0)*(1)==0",
+        "(0)*(1)+(1)*(1)+(-1)*(1)==0"
+      ],
+      "assumptions": []
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.null",
+      "kind": "null",
+      "A": [
+        [
+          1,
+          -1,
+          0
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "z": [
+        1,
+        0,
+        0
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.null",
+      "title": "给定零空间方向",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "((1)*(1)+(0)*(0)+(0)*(0))>0",
+        "(1)*(1)+(-1)*(0)+(0)*(0)==0",
+        "(0)*(1)+(1)*(0)+(-1)*(0)==0"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(1)*(1)+(-1)*(0)+(0)*(0)==0",
+      "witness": {},
+      "proved": [
+        "((1)*(1)+(0)*(0)+(0)*(0))>0"
+      ],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.covariance",
+      "kind": "covariance",
+      "F": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "P": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "Q": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "A": [
+        [
+          7,
+          3
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.covariance",
+      "title": "线性协方差传播 FPFᵀ+Q",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(7)==((((1)*(2)+(1)*(1))*(1)+((1)*(1)+(1)*(2))*(1))+(1))",
+        "(3)==((((1)*(2)+(1)*(1))*(0)+((1)*(1)+(1)*(2))*(1))+(0))",
+        "(3)==((((0)*(2)+(1)*(1))*(1)+((0)*(1)+(1)*(2))*(1))+(0))",
+        "(3)==((((0)*(2)+(1)*(1))*(0)+((0)*(1)+(1)*(2))*(1))+(1))"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "4 条结论的否定均不可满足",
+      "proved": [
+        "(7)==((((1)*(2)+(1)*(1))*(1)+((1)*(1)+(1)*(2))*(1))+(1))",
+        "(3)==((((1)*(2)+(1)*(1))*(0)+((1)*(1)+(1)*(2))*(1))+(0))",
+        "(3)==((((0)*(2)+(1)*(1))*(1)+((0)*(1)+(1)*(2))*(1))+(0))",
+        "(3)==((((0)*(2)+(1)*(1))*(0)+((0)*(1)+(1)*(2))*(1))+(1))"
+      ],
+      "assumptions": []
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.covariance",
+      "kind": "covariance",
+      "F": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "P": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "Q": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "A": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.covariance",
+      "title": "线性协方差传播 FPFᵀ+Q",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(2)==((((1)*(2)+(1)*(1))*(1)+((1)*(1)+(1)*(2))*(1))+(1))",
+        "(1)==((((1)*(2)+(1)*(1))*(0)+((1)*(1)+(1)*(2))*(1))+(0))",
+        "(1)==((((0)*(2)+(1)*(1))*(1)+((0)*(1)+(1)*(2))*(1))+(0))",
+        "(2)==((((0)*(2)+(1)*(1))*(0)+((0)*(1)+(1)*(2))*(1))+(1))"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(2)==((((1)*(2)+(1)*(1))*(1)+((1)*(1)+(1)*(2))*(1))+(1))",
+      "witness": {},
+      "proved": [],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.joseph",
+      "kind": "joseph",
+      "P": [
+        [
+          2
+        ]
+      ],
+      "K": [
+        [
+          "1/2"
+        ]
+      ],
+      "H": [
+        [
+          1
+        ]
+      ],
+      "R": [
+        [
+          1
+        ]
+      ],
+      "A": [
+        [
+          "3/4"
+        ]
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.joseph",
+      "title": "Joseph 协方差更新",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(3/4)==(((((1)-((1/2)*(1)))*(2))*((1)-((1/2)*(1))))+(((1/2)*(1))*(1/2)))"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "1 条结论的否定均不可满足",
+      "proved": [
+        "(3/4)==(((((1)-((1/2)*(1)))*(2))*((1)-((1/2)*(1))))+(((1/2)*(1))*(1/2)))"
+      ],
+      "assumptions": []
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.joseph",
+      "kind": "joseph",
+      "P": [
+        [
+          2
+        ]
+      ],
+      "K": [
+        [
+          "1/2"
+        ]
+      ],
+      "H": [
+        [
+          1
+        ]
+      ],
+      "R": [
+        [
+          1
+        ]
+      ],
+      "A": [
+        [
+          1
+        ]
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.joseph",
+      "title": "Joseph 协方差更新",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(1)==(((((1)-((1/2)*(1)))*(2))*((1)-((1/2)*(1))))+(((1/2)*(1))*(1/2)))"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(1)==(((((1)-((1/2)*(1)))*(2))*((1)-((1/2)*(1))))+(((1/2)*(1))*(1/2)))",
+      "witness": {},
+      "proved": [],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.normal",
+      "kind": "normal",
+      "J": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "A": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.normal",
+      "title": "高斯牛顿矩阵 JᵀJ",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(2)==((1)*(1)+(1)*(1)+(0)*(0))",
+        "(1)==((1)*(1)+(1)*(0)+(0)*(1))",
+        "(1)==((1)*(1)+(0)*(1)+(1)*(0))",
+        "(2)==((1)*(1)+(0)*(0)+(1)*(1))"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "4 条结论的否定均不可满足",
+      "proved": [
+        "(2)==((1)*(1)+(1)*(1)+(0)*(0))",
+        "(1)==((1)*(1)+(1)*(0)+(0)*(1))",
+        "(1)==((1)*(1)+(0)*(1)+(1)*(0))",
+        "(2)==((1)*(1)+(0)*(0)+(1)*(1))"
+      ],
+      "assumptions": []
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.normal",
+      "kind": "normal",
+      "J": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "A": [
+        [
+          0,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.normal",
+      "title": "高斯牛顿矩阵 JᵀJ",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(0)==((1)*(1)+(1)*(1)+(0)*(0))",
+        "(1)==((1)*(1)+(1)*(0)+(0)*(1))",
+        "(-1)==((1)*(1)+(0)*(1)+(1)*(0))",
+        "(0)==((1)*(1)+(0)*(0)+(1)*(1))"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(0)==((1)*(1)+(1)*(1)+(0)*(0))",
+      "witness": {},
+      "proved": [],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.jacobian",
+      "kind": "jacobian",
+      "uses": [
+        "Jac.camera"
+      ],
+      "wrt": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "f": [
+        "u",
+        "v"
+      ],
+      "A": [
+        [
+          "fx/Z",
+          0,
+          "-fx*X/Z**2"
+        ],
+        [
+          0,
+          "fy/Z",
+          "-fy*Y/Z**2"
+        ]
+      ]
+    },
+    "parents": {
+      "Jac.camera": {
+        "version": 1,
+        "fingerprint": "e14e16a2e37e7910027d4daf6e051b59b7ba2c5fc0f233e07371bfe7db503dc8"
+      },
+      "R3.norm": {
+        "version": 1,
+        "fingerprint": "d48bf85e990b53558579015a79bc2291bb1eb2ea5b566ff9f642016c0ab7fea1"
+      }
+    },
+    "model": {
+      "id": "Good.jacobian",
+      "title": "雅可比与梯度",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [
+        "Jac.camera"
+      ],
+      "claims": [
+        "(fx/Z)==(diff((u),X))",
+        "(0)==(diff((u),Y))",
+        "(-fx*X/Z**2)==(diff((u),Z))",
+        "(0)==(diff((v),X))",
+        "(fy/Z)==(diff((v),Y))",
+        "(-fy*Y/Z**2)==(diff((v),Z))"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "6 条结论的否定均不可满足",
+      "proved": [
+        "(fx/Z)==(diff((u),X))",
+        "(0)==(diff((u),Y))",
+        "(-fx*X/Z**2)==(diff((u),Z))",
+        "(0)==(diff((v),X))",
+        "(fy/Z)==(diff((v),Y))",
+        "(-fy*Y/Z**2)==(diff((v),Z))"
+      ],
+      "assumptions": [
+        "Z>0",
+        "fx>0",
+        "fy>0"
+      ]
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.jacobian",
+      "kind": "jacobian",
+      "uses": [
+        "Jac.camera"
+      ],
+      "wrt": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "f": [
+        "u",
+        "v"
+      ],
+      "A": [
+        [
+          "fx/Z",
+          0,
+          "fx*X/Z**2"
+        ],
+        [
+          0,
+          "fy/Z",
+          "-fy*Y/Z**2"
+        ]
+      ]
+    },
+    "parents": {
+      "Jac.camera": {
+        "version": 1,
+        "fingerprint": "e14e16a2e37e7910027d4daf6e051b59b7ba2c5fc0f233e07371bfe7db503dc8"
+      },
+      "R3.norm": {
+        "version": 1,
+        "fingerprint": "d48bf85e990b53558579015a79bc2291bb1eb2ea5b566ff9f642016c0ab7fea1"
+      }
+    },
+    "model": {
+      "id": "Bad.jacobian",
+      "title": "雅可比与梯度",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [
+        "Jac.camera"
+      ],
+      "claims": [
+        "(fx/Z)==(diff((u),X))",
+        "(0)==(diff((u),Y))",
+        "(fx*X/Z**2)==(diff((u),Z))",
+        "(0)==(diff((v),X))",
+        "(fy/Z)==(diff((v),Y))",
+        "(-fy*Y/Z**2)==(diff((v),Z))"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(fx*X/Z**2)==(diff((u),Z))",
+      "witness": {
+        "X": "-1",
+        "Y": "0",
+        "Z": "1",
+        "dist2": "2",
+        "fx": "1",
+        "fy": "1",
+        "cx": "0",
+        "cy": "0",
+        "u": "-1",
+        "v": "0",
+        "ux": "1",
+        "uy": "0",
+        "uz": "1",
+        "vx": "0",
+        "vy": "1",
+        "vz": "0"
+      },
+      "proved": [
+        "(fx/Z)==(diff((u),X))",
+        "(0)==(diff((u),Y))"
+      ],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.hessian",
+      "kind": "hessian",
+      "vars": [
+        "x",
+        "y"
+      ],
+      "wrt": [
+        "x",
+        "y"
+      ],
+      "f": [
+        "x*x+x*y+y*y"
+      ],
+      "A": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.hessian",
+      "title": "海森矩阵",
+      "vars": [
+        "x",
+        "y"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(2)==(diff(diff((x*x+x*y+y*y),x),x))",
+        "(1)==(diff(diff((x*x+x*y+y*y),x),y))",
+        "(1)==(diff(diff((x*x+x*y+y*y),y),x))",
+        "(2)==(diff(diff((x*x+x*y+y*y),y),y))"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "4 条结论的否定均不可满足",
+      "proved": [
+        "(2)==(diff(diff((x*x+x*y+y*y),x),x))",
+        "(1)==(diff(diff((x*x+x*y+y*y),x),y))",
+        "(1)==(diff(diff((x*x+x*y+y*y),y),x))",
+        "(2)==(diff(diff((x*x+x*y+y*y),y),y))"
+      ],
+      "assumptions": []
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.hessian",
+      "kind": "hessian",
+      "vars": [
+        "x",
+        "y"
+      ],
+      "wrt": [
+        "x",
+        "y"
+      ],
+      "f": [
+        "x*x+x*y+y*y"
+      ],
+      "A": [
+        [
+          0,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.hessian",
+      "title": "海森矩阵",
+      "vars": [
+        "x",
+        "y"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(0)==(diff(diff((x*x+x*y+y*y),x),x))",
+        "(1)==(diff(diff((x*x+x*y+y*y),x),y))",
+        "(-1)==(diff(diff((x*x+x*y+y*y),y),x))",
+        "(0)==(diff(diff((x*x+x*y+y*y),y),y))"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(0)==(diff(diff((x*x+x*y+y*y),x),x))",
+      "witness": {
+        "x": "0",
+        "y": "0"
+      },
+      "proved": [],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.convex",
+      "kind": "convex",
+      "vars": [
+        "x",
+        "y"
+      ],
+      "wrt": [
+        "x",
+        "y"
+      ],
+      "f": [
+        "(x-y)**2"
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.convex",
+      "title": "海森矩阵半正定",
+      "vars": [
+        "x",
+        "y",
+        "propAux0",
+        "propAux1"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(diff(diff(((x-y)**2),x),x))==(diff(diff(((x-y)**2),x),x))",
+        "(diff(diff(((x-y)**2),x),y))==(diff(diff(((x-y)**2),y),x))",
+        "(diff(diff(((x-y)**2),y),x))==(diff(diff(((x-y)**2),x),y))",
+        "(diff(diff(((x-y)**2),y),y))==(diff(diff(((x-y)**2),y),y))",
+        "((propAux0)*((diff(diff(((x-y)**2),x),x))*(propAux0)+(diff(diff(((x-y)**2),x),y))*(propAux1))+(propAux1)*((diff(diff(((x-y)**2),y),x))*(propAux0)+(diff(diff(((x-y)**2),y),y))*(propAux1)))>=0"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "5 条结论的否定均不可满足",
+      "proved": [
+        "(diff(diff(((x-y)**2),x),x))==(diff(diff(((x-y)**2),x),x))",
+        "(diff(diff(((x-y)**2),x),y))==(diff(diff(((x-y)**2),y),x))",
+        "(diff(diff(((x-y)**2),y),x))==(diff(diff(((x-y)**2),x),y))",
+        "(diff(diff(((x-y)**2),y),y))==(diff(diff(((x-y)**2),y),y))",
+        "((propAux0)*((diff(diff(((x-y)**2),x),x))*(propAux0)+(diff(diff(((x-y)**2),x),y))*(propAux1))+(propAux1)*((diff(diff(((x-y)**2),y),x))*(propAux0)+(diff(diff(((x-y)**2),y),y))*(propAux1)))>=0"
+      ],
+      "assumptions": []
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.convex",
+      "kind": "convex",
+      "vars": [
+        "x",
+        "y"
+      ],
+      "wrt": [
+        "x",
+        "y"
+      ],
+      "f": [
+        "x*x-y*y"
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.convex",
+      "title": "海森矩阵半正定",
+      "vars": [
+        "x",
+        "y",
+        "propAux0",
+        "propAux1"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(diff(diff((x*x-y*y),x),x))==(diff(diff((x*x-y*y),x),x))",
+        "(diff(diff((x*x-y*y),x),y))==(diff(diff((x*x-y*y),y),x))",
+        "(diff(diff((x*x-y*y),y),x))==(diff(diff((x*x-y*y),x),y))",
+        "(diff(diff((x*x-y*y),y),y))==(diff(diff((x*x-y*y),y),y))",
+        "((propAux0)*((diff(diff((x*x-y*y),x),x))*(propAux0)+(diff(diff((x*x-y*y),x),y))*(propAux1))+(propAux1)*((diff(diff((x*x-y*y),y),x))*(propAux0)+(diff(diff((x*x-y*y),y),y))*(propAux1)))>=0"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "((propAux0)*((diff(diff((x*x-y*y),x),x))*(propAux0)+(diff(diff((x*x-y*y),x),y))*(propAux1))+(propAux1)*((diff(diff((x*x-y*y),y),x))*(propAux0)+(diff(diff((x*x-y*y),y),y))*(propAux1)))>=0",
+      "witness": {
+        "x": "0",
+        "y": "0",
+        "propAux0": "0",
+        "propAux1": "-1"
+      },
+      "proved": [
+        "(diff(diff((x*x-y*y),x),x))==(diff(diff((x*x-y*y),x),x))",
+        "(diff(diff((x*x-y*y),x),y))==(diff(diff((x*x-y*y),y),x))",
+        "(diff(diff((x*x-y*y),y),x))==(diff(diff((x*x-y*y),x),y))",
+        "(diff(diff((x*x-y*y),y),y))==(diff(diff((x*x-y*y),y),y))"
+      ],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.taylor",
+      "kind": "taylor",
+      "vars": [
+        "x"
+      ],
+      "wrt": [
+        "x"
+      ],
+      "f": [
+        "1/(1+x)-(1-x+x**2)"
+      ],
+      "at": 0,
+      "order": 3
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.taylor",
+      "title": "指定点的余项阶数",
+      "vars": [
+        "x"
+      ],
+      "let": {},
+      "assume": [
+        "x==(0)"
+      ],
+      "uses": [],
+      "claims": [
+        "(1/(1+x)-(1-x+x**2))==0",
+        "(diff((1/(1+x)-(1-x+x**2)),x))==0",
+        "(diff((diff((1/(1+x)-(1-x+x**2)),x)),x))==0"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "3 条结论的否定均不可满足",
+      "proved": [
+        "(1/(1+x)-(1-x+x**2))==0",
+        "(diff((1/(1+x)-(1-x+x**2)),x))==0",
+        "(diff((diff((1/(1+x)-(1-x+x**2)),x)),x))==0"
+      ],
+      "assumptions": [
+        "x==(0)"
+      ]
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.taylor",
+      "kind": "taylor",
+      "vars": [
+        "x"
+      ],
+      "wrt": [
+        "x"
+      ],
+      "f": [
+        "1/(1+x)-(1-x+x**2)"
+      ],
+      "at": 0,
+      "order": 4
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.taylor",
+      "title": "指定点的余项阶数",
+      "vars": [
+        "x"
+      ],
+      "let": {},
+      "assume": [
+        "x==(0)"
+      ],
+      "uses": [],
+      "claims": [
+        "(1/(1+x)-(1-x+x**2))==0",
+        "(diff((1/(1+x)-(1-x+x**2)),x))==0",
+        "(diff((diff((1/(1+x)-(1-x+x**2)),x)),x))==0",
+        "(diff((diff((diff((1/(1+x)-(1-x+x**2)),x)),x)),x))==0"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(diff((diff((diff((1/(1+x)-(1-x+x**2)),x)),x)),x))==0",
+      "witness": {
+        "x": "0"
+      },
+      "proved": [
+        "(1/(1+x)-(1-x+x**2))==0",
+        "(diff((1/(1+x)-(1-x+x**2)),x))==0",
+        "(diff((diff((1/(1+x)-(1-x+x**2)),x)),x))==0"
+      ],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.monotone",
+      "kind": "monotone",
+      "vars": [
+        "x"
+      ],
+      "wrt": [
+        "x"
+      ],
+      "f": [
+        "x**3"
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.monotone",
+      "title": "非负一阶导数",
+      "vars": [
+        "x"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "diff((x**3),x)>=0"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "1 条结论的否定均不可满足",
+      "proved": [
+        "diff((x**3),x)>=0"
+      ],
+      "assumptions": []
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.monotone",
+      "kind": "monotone",
+      "vars": [
+        "x"
+      ],
+      "wrt": [
+        "x"
+      ],
+      "f": [
+        "x**2"
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.monotone",
+      "title": "非负一阶导数",
+      "vars": [
+        "x"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "diff((x**2),x)>=0"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "diff((x**2),x)>=0",
+      "witness": {
+        "x": "-1"
+      },
+      "proved": [],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.domain",
+      "kind": "domain",
+      "vars": [
+        "v",
+        "w"
+      ],
+      "assume": [
+        "v!=0"
+      ],
+      "f": [
+        "w/v"
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.domain",
+      "title": "实数定义域",
+      "vars": [
+        "v",
+        "w"
+      ],
+      "let": {},
+      "assume": [
+        "v!=0"
+      ],
+      "uses": [],
+      "claims": [
+        "(w/v)==(w/v)"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "1 条结论的否定均不可满足",
+      "proved": [
+        "(w/v)==(w/v)"
+      ],
+      "assumptions": [
+        "v!=0"
+      ]
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.domain",
+      "kind": "domain",
+      "vars": [
+        "v",
+        "w"
+      ],
+      "assume": [],
+      "f": [
+        "w/v"
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.domain",
+      "title": "实数定义域",
+      "vars": [
+        "v",
+        "w"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(w/v)==(w/v)"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "定义域不完整或限幅区间无效：v",
+      "witness": {
+        "v": "0",
+        "w": "0"
+      },
+      "reason": "domain",
+      "claim": "(w/v)==(w/v)",
+      "proved": []
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.range",
+      "kind": "range",
+      "vars": [
+        "v"
+      ],
+      "f": [
+        "clip(v,-1,1)"
+      ],
+      "lo": -1,
+      "hi": 1
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.range",
+      "title": "值域上下界",
+      "vars": [
+        "v"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(-1)<=(clip(v,-1,1))<=(1)"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "1 条结论的否定均不可满足",
+      "proved": [
+        "(-1)<=(clip(v,-1,1))<=(1)"
+      ],
+      "assumptions": []
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.range",
+      "kind": "range",
+      "vars": [
+        "v"
+      ],
+      "f": [
+        "clip(v,-1,1)"
+      ],
+      "lo": -1,
+      "hi": "0.9"
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.range",
+      "title": "值域上下界",
+      "vars": [
+        "v"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(-1)<=(clip(v,-1,1))<=(0.9)"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(-1)<=(clip(v,-1,1))<=(0.9)",
+      "witness": {
+        "v": "2"
+      },
+      "proved": [],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.nonnegative",
+      "kind": "nonnegative",
+      "uses": [
+        "LS.gradient"
+      ],
+      "f": [
+        "loss"
+      ]
+    },
+    "parents": {
+      "Jac.affine": {
+        "version": 1,
+        "fingerprint": "55b7b1d795bf579c720afdc7a025c60b532019feed097b5868f00e7347804f71"
+      },
+      "LS.gradient": {
+        "version": 1,
+        "fingerprint": "1b6bc5249ce7e6d38a3527fd2bdc099b8ced58270e60037fb3f8b4a1873e5035"
+      }
+    },
+    "model": {
+      "id": "Good.nonnegative",
+      "title": "非负性",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [
+        "LS.gradient"
+      ],
+      "claims": [
+        "(loss)>=0"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "1 条结论的否定均不可满足",
+      "proved": [
+        "(loss)>=0"
+      ],
+      "assumptions": []
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.nonnegative",
+      "kind": "nonnegative",
+      "uses": [
+        "LS.gradient"
+      ],
+      "f": [
+        "-loss"
+      ]
+    },
+    "parents": {
+      "Jac.affine": {
+        "version": 1,
+        "fingerprint": "55b7b1d795bf579c720afdc7a025c60b532019feed097b5868f00e7347804f71"
+      },
+      "LS.gradient": {
+        "version": 1,
+        "fingerprint": "1b6bc5249ce7e6d38a3527fd2bdc099b8ced58270e60037fb3f8b4a1873e5035"
+      }
+    },
+    "model": {
+      "id": "Bad.nonnegative",
+      "title": "非负性",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [
+        "LS.gradient"
+      ],
+      "claims": [
+        "(-loss)>=0"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(-loss)>=0",
+      "witness": {
+        "a11": "0",
+        "a12": "0",
+        "a21": "0",
+        "a22": "0",
+        "a31": "0",
+        "a32": "0",
+        "b1": "0",
+        "b2": "0",
+        "b3": "1",
+        "x1": "0",
+        "x2": "0",
+        "r1": "0",
+        "j11": "0",
+        "j12": "0",
+        "r2": "0",
+        "j21": "0",
+        "j22": "0",
+        "r3": "-1",
+        "j31": "0",
+        "j32": "0",
+        "loss": "1/2",
+        "g1": "0",
+        "g2": "0",
+        "H11": "0",
+        "H12": "0",
+        "H22": "0",
+        "t1": "0",
+        "t2": "0"
+      },
+      "proved": [],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.bounded_rate",
+      "kind": "bounded_rate",
+      "vars": [
+        "x",
+        "u"
+      ],
+      "args": [
+        "x",
+        "clip(u,x-0.1,x+0.1)",
+        1,
+        "0.1"
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.bounded_rate",
+      "title": "离散变化率界",
+      "vars": [
+        "x",
+        "u"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(0.1)>0",
+        "(1)>=0",
+        "abs((clip(u,x-0.1,x+0.1))-(x))<=(1)*(0.1)"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "3 条结论的否定均不可满足",
+      "proved": [
+        "(0.1)>0",
+        "(1)>=0",
+        "abs((clip(u,x-0.1,x+0.1))-(x))<=(1)*(0.1)"
+      ],
+      "assumptions": []
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.bounded_rate",
+      "kind": "bounded_rate",
+      "vars": [
+        "x",
+        "u"
+      ],
+      "args": [
+        "x",
+        "u",
+        1,
+        "0.1"
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.bounded_rate",
+      "title": "离散变化率界",
+      "vars": [
+        "x",
+        "u"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(0.1)>0",
+        "(1)>=0",
+        "abs((u)-(x))<=(1)*(0.1)"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "abs((u)-(x))<=(1)*(0.1)",
+      "witness": {
+        "x": "-2",
+        "u": "0"
+      },
+      "proved": [
+        "(0.1)>0",
+        "(1)>=0"
+      ],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.invariant",
+      "kind": "invariant",
+      "vars": [
+        "x"
+      ],
+      "state": [
+        "x"
+      ],
+      "lo": -1,
+      "hi": 1,
+      "f": [
+        "x/2"
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.invariant",
+      "title": "一步后仍在区间内",
+      "vars": [
+        "x"
+      ],
+      "let": {},
+      "assume": [
+        "(-1)<=(x)<=(1)"
+      ],
+      "uses": [],
+      "claims": [
+        "(-1)<=(x/2)<=(1)"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "1 条结论的否定均不可满足",
+      "proved": [
+        "(-1)<=(x/2)<=(1)"
+      ],
+      "assumptions": [
+        "(-1)<=(x)<=(1)"
+      ]
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.invariant",
+      "kind": "invariant",
+      "vars": [
+        "x"
+      ],
+      "state": [
+        "x"
+      ],
+      "lo": -1,
+      "hi": 1,
+      "f": [
+        "2*x"
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.invariant",
+      "title": "一步后仍在区间内",
+      "vars": [
+        "x"
+      ],
+      "let": {},
+      "assume": [
+        "(-1)<=(x)<=(1)"
+      ],
+      "uses": [],
+      "claims": [
+        "(-1)<=(2*x)<=(1)"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(-1)<=(2*x)<=(1)",
+      "witness": {
+        "x": "3/4"
+      },
+      "proved": [],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.contraction",
+      "kind": "contraction",
+      "vars": [
+        "x"
+      ],
+      "args": [
+        "x",
+        "-x/2"
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.contraction",
+      "title": "相对原点严格收缩",
+      "vars": [
+        "x"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(x)!=0 or (-x/2)==0",
+        "(x)==0 or abs((-x/2))<abs((x))"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "2 条结论的否定均不可满足",
+      "proved": [
+        "(x)!=0 or (-x/2)==0",
+        "(x)==0 or abs((-x/2))<abs((x))"
+      ],
+      "assumptions": []
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.contraction",
+      "kind": "contraction",
+      "vars": [
+        "x"
+      ],
+      "args": [
+        "x",
+        "-x"
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.contraction",
+      "title": "相对原点严格收缩",
+      "vars": [
+        "x"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(x)!=0 or (-x)==0",
+        "(x)==0 or abs((-x))<abs((x))"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(x)==0 or abs((-x))<abs((x))",
+      "witness": {
+        "x": "-1"
+      },
+      "proved": [
+        "(x)!=0 or (-x)==0"
+      ],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.injective",
+      "kind": "injective",
+      "vars": [
+        "a",
+        "b",
+        "v",
+        "w"
+      ],
+      "params": [
+        "a",
+        "b"
+      ],
+      "f": [
+        "a*v+b",
+        "a*w+b"
+      ],
+      "assume": [
+        "v!=w"
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.injective",
+      "title": "参数反演唯一性",
+      "vars": [
+        "a",
+        "b",
+        "v",
+        "w",
+        "propAux0",
+        "propAux1"
+      ],
+      "let": {},
+      "assume": [
+        "v!=w",
+        "v!=w"
+      ],
+      "uses": [],
+      "claims": [
+        "(a*v+b)!=(propAux0*v+propAux1) or (a*w+b)!=(propAux0*w+propAux1) or (a==propAux0 and b==propAux1)"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "1 条结论的否定均不可满足",
+      "proved": [
+        "(a*v+b)!=(propAux0*v+propAux1) or (a*w+b)!=(propAux0*w+propAux1) or (a==propAux0 and b==propAux1)"
+      ],
+      "assumptions": [
+        "v!=w",
+        "v!=w"
+      ]
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.injective",
+      "kind": "injective",
+      "vars": [
+        "a",
+        "b",
+        "v",
+        "w"
+      ],
+      "params": [
+        "a",
+        "b"
+      ],
+      "f": [
+        "a*v+b",
+        "a*w+b"
+      ],
+      "assume": []
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.injective",
+      "title": "参数反演唯一性",
+      "vars": [
+        "a",
+        "b",
+        "v",
+        "w",
+        "propAux0",
+        "propAux1"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(a*v+b)!=(propAux0*v+propAux1) or (a*w+b)!=(propAux0*w+propAux1) or (a==propAux0 and b==propAux1)"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(a*v+b)!=(propAux0*v+propAux1) or (a*w+b)!=(propAux0*w+propAux1) or (a==propAux0 and b==propAux1)",
+      "witness": {
+        "a": "0",
+        "b": "0",
+        "v": "0",
+        "w": "0",
+        "propAux0": "-1",
+        "propAux1": "0"
+      },
+      "proved": [],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.unit",
+      "kind": "unit",
+      "vars": [
+        "t"
+      ],
+      "f": [
+        "(1-t*t)/(1+t*t)",
+        "2*t/(1+t*t)"
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.unit",
+      "title": "单位向量或单位四元数",
+      "vars": [
+        "t"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "((1-t*t)/(1+t*t))*((1-t*t)/(1+t*t))+(2*t/(1+t*t))*(2*t/(1+t*t))==1"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "1 条结论的否定均不可满足",
+      "proved": [
+        "((1-t*t)/(1+t*t))*((1-t*t)/(1+t*t))+(2*t/(1+t*t))*(2*t/(1+t*t))==1"
+      ],
+      "assumptions": []
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.unit",
+      "kind": "unit",
+      "vars": [
+        "t"
+      ],
+      "f": [
+        1,
+        0,
+        1
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.unit",
+      "title": "单位向量或单位四元数",
+      "vars": [
+        "t"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(1)*(1)+(0)*(0)+(1)*(1)==1"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(1)*(1)+(0)*(0)+(1)*(1)==1",
+      "witness": {
+        "t": "0"
+      },
+      "proved": [],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.norm",
+      "kind": "norm",
+      "uses": [
+        "SE2.rotate"
+      ],
+      "f": [
+        "rx",
+        "ry"
+      ],
+      "z": [
+        "px",
+        "py"
+      ]
+    },
+    "parents": {
+      "SE2.rotate": {
+        "version": 1,
+        "fingerprint": "e63e02ea5fb4a94e17f2417c38a34a2ec71204041a2cfef00c1f34cd710e7e61"
+      }
+    },
+    "model": {
+      "id": "Good.norm",
+      "title": "模长守恒",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [
+        "SE2.rotate"
+      ],
+      "claims": [
+        "(rx)*(rx)+(ry)*(ry)==(px)*(px)+(py)*(py)"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "1 条结论的否定均不可满足",
+      "proved": [
+        "(rx)*(rx)+(ry)*(ry)==(px)*(px)+(py)*(py)"
+      ],
+      "assumptions": [
+        "c*c+s*s==1"
+      ]
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.norm",
+      "kind": "norm",
+      "uses": [
+        "SE2.rotate"
+      ],
+      "f": [
+        "rx",
+        "ry+1"
+      ],
+      "z": [
+        "px",
+        "py"
+      ]
+    },
+    "parents": {
+      "SE2.rotate": {
+        "version": 1,
+        "fingerprint": "e63e02ea5fb4a94e17f2417c38a34a2ec71204041a2cfef00c1f34cd710e7e61"
+      }
+    },
+    "model": {
+      "id": "Bad.norm",
+      "title": "模长守恒",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [
+        "SE2.rotate"
+      ],
+      "claims": [
+        "(rx)*(rx)+(ry+1)*(ry+1)==(px)*(px)+(py)*(py)"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(rx)*(rx)+(ry+1)*(ry+1)==(px)*(px)+(py)*(py)",
+      "witness": {
+        "c": "-1",
+        "s": "0",
+        "px": "0",
+        "py": "0",
+        "rx": "0",
+        "ry": "0"
+      },
+      "proved": [],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.simplex",
+      "kind": "simplex",
+      "vars": [
+        "p"
+      ],
+      "assume": [
+        "0<=p<=1"
+      ],
+      "f": [
+        "p",
+        "1-p"
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.simplex",
+      "title": "归一化非负权重",
+      "vars": [
+        "p"
+      ],
+      "let": {},
+      "assume": [
+        "0<=p<=1"
+      ],
+      "uses": [],
+      "claims": [
+        "(p)>=0",
+        "(1-p)>=0",
+        "(p)+(1-p)==1"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "3 条结论的否定均不可满足",
+      "proved": [
+        "(p)>=0",
+        "(1-p)>=0",
+        "(p)+(1-p)==1"
+      ],
+      "assumptions": [
+        "0<=p<=1"
+      ]
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.simplex",
+      "kind": "simplex",
+      "vars": [
+        "p"
+      ],
+      "assume": [
+        "0<=p<=1"
+      ],
+      "f": [
+        "p",
+        "p"
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.simplex",
+      "title": "归一化非负权重",
+      "vars": [
+        "p"
+      ],
+      "let": {},
+      "assume": [
+        "0<=p<=1"
+      ],
+      "uses": [],
+      "claims": [
+        "(p)>=0",
+        "(p)>=0",
+        "(p)+(p)==1"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(p)+(p)==1",
+      "witness": {
+        "p": "0"
+      },
+      "proved": [
+        "(p)>=0",
+        "(p)>=0"
+      ],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.ess",
+      "kind": "ess",
+      "f": [
+        "1/4",
+        "3/4"
+      ],
+      "value": "8/5"
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.ess",
+      "title": "有效样本量公式与界",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(1/4)>=0",
+        "(3/4)>=0",
+        "(1/4)+(3/4)==1",
+        "(8/5)*((1/4)*(1/4)+(3/4)*(3/4))==1",
+        "1<=(8/5)<=2"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "5 条结论的否定均不可满足",
+      "proved": [
+        "(1/4)>=0",
+        "(3/4)>=0",
+        "(1/4)+(3/4)==1",
+        "(8/5)*((1/4)*(1/4)+(3/4)*(3/4))==1",
+        "1<=(8/5)<=2"
+      ],
+      "assumptions": []
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.ess",
+      "kind": "ess",
+      "f": [
+        "1/4",
+        "3/4"
+      ],
+      "value": 2
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.ess",
+      "title": "有效样本量公式与界",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(1/4)>=0",
+        "(3/4)>=0",
+        "(1/4)+(3/4)==1",
+        "(2)*((1/4)*(1/4)+(3/4)*(3/4))==1",
+        "1<=(2)<=2"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(2)*((1/4)*(1/4)+(3/4)*(3/4))==1",
+      "witness": {},
+      "proved": [
+        "(1/4)>=0",
+        "(3/4)>=0",
+        "(1/4)+(3/4)==1"
+      ],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.twist",
+      "kind": "twist",
+      "uses": [
+        "AGV.twist"
+      ],
+      "args": [
+        "vx",
+        "vy",
+        "a",
+        "b",
+        "w",
+        "refX",
+        "refY"
+      ]
+    },
+    "parents": {
+      "AGV.twist": {
+        "version": 1,
+        "fingerprint": "0e0eb3474cceb4208395b7bea14e0470afdb270d5d67707480a7cac7342082dc"
+      }
+    },
+    "model": {
+      "id": "Good.twist",
+      "title": "平面刚体偏移速度",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [
+        "AGV.twist"
+      ],
+      "claims": [
+        "(refX)==(vx)-(b)*(w)",
+        "(refY)==(vy)+(a)*(w)"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "2 条结论的否定均不可满足",
+      "proved": [
+        "(refX)==(vx)-(b)*(w)",
+        "(refY)==(vy)+(a)*(w)"
+      ],
+      "assumptions": []
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.twist",
+      "kind": "twist",
+      "uses": [
+        "AGV.twist"
+      ],
+      "args": [
+        "vx",
+        "vy",
+        "a",
+        "b",
+        "w",
+        "refX",
+        "vy-a*w"
+      ]
+    },
+    "parents": {
+      "AGV.twist": {
+        "version": 1,
+        "fingerprint": "0e0eb3474cceb4208395b7bea14e0470afdb270d5d67707480a7cac7342082dc"
+      }
+    },
+    "model": {
+      "id": "Bad.twist",
+      "title": "平面刚体偏移速度",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [
+        "AGV.twist"
+      ],
+      "claims": [
+        "(refX)==(vx)-(b)*(w)",
+        "(vy-a*w)==(vy)+(a)*(w)"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(vy-a*w)==(vy)+(a)*(w)",
+      "witness": {
+        "vx": "0",
+        "vy": "0",
+        "a": "1",
+        "b": "0",
+        "w": "1",
+        "refX": "0",
+        "refY": "1"
+      },
+      "proved": [
+        "(refX)==(vx)-(b)*(w)"
+      ],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.diff_drive",
+      "kind": "diff_drive",
+      "uses": [
+        "AGV.diffDrive"
+      ],
+      "args": [
+        "left",
+        "right",
+        "track",
+        "forward",
+        "omega"
+      ]
+    },
+    "parents": {
+      "AGV.diffDrive": {
+        "version": 1,
+        "fingerprint": "e30e39e6d6305ff5fce97fd00bbe86eefd1d3fe8dc1bae79b28ca37b0916cd4e"
+      }
+    },
+    "model": {
+      "id": "Good.diff_drive",
+      "title": "差速底盘轮速一致性",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [
+        "AGV.diffDrive"
+      ],
+      "claims": [
+        "(track)>0",
+        "2*(forward)==(left)+(right)",
+        "(track)*(omega)==(right)-(left)"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "2 条结论的否定均不可满足",
+      "proved": [
+        "2*(forward)==(left)+(right)",
+        "(track)*(omega)==(right)-(left)"
+      ],
+      "assumptions": [
+        "track>0"
+      ],
+      "given": [
+        "(track)>0"
+      ]
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.diff_drive",
+      "kind": "diff_drive",
+      "uses": [
+        "AGV.diffDrive"
+      ],
+      "args": [
+        "right",
+        "left",
+        "track",
+        "forward",
+        "omega"
+      ]
+    },
+    "parents": {
+      "AGV.diffDrive": {
+        "version": 1,
+        "fingerprint": "e30e39e6d6305ff5fce97fd00bbe86eefd1d3fe8dc1bae79b28ca37b0916cd4e"
+      }
+    },
+    "model": {
+      "id": "Bad.diff_drive",
+      "title": "差速底盘轮速一致性",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [
+        "AGV.diffDrive"
+      ],
+      "claims": [
+        "(track)>0",
+        "2*(forward)==(right)+(left)",
+        "(track)*(omega)==(left)-(right)"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(track)*(omega)==(left)-(right)",
+      "witness": {
+        "left": "1",
+        "right": "0",
+        "track": "1",
+        "forward": "1/2",
+        "omega": "-1"
+      },
+      "proved": [
+        "2*(forward)==(right)+(left)"
+      ],
+      "reason": "counterexample",
+      "given": [
+        "(track)>0"
+      ]
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.ackermann",
+      "kind": "ackermann",
+      "uses": [
+        "AGV.ackermann"
+      ],
+      "args": [
+        "v",
+        "omega",
+        "L",
+        "t"
+      ]
+    },
+    "parents": {
+      "AGV.ackermann": {
+        "version": 1,
+        "fingerprint": "fc8a8ea1a7728ae2b5a2ca53db0bd23a97a822b8287f5b7a2391167655a29a01"
+      }
+    },
+    "model": {
+      "id": "Good.ackermann",
+      "title": "单轨无侧滑约束",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [
+        "AGV.ackermann"
+      ],
+      "claims": [
+        "(L)>0",
+        "(L)*(omega)==(v)*(t)"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "1 条结论的否定均不可满足",
+      "proved": [
+        "(L)*(omega)==(v)*(t)"
+      ],
+      "assumptions": [
+        "L>0"
+      ],
+      "given": [
+        "(L)>0"
+      ]
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.ackermann",
+      "kind": "ackermann",
+      "uses": [
+        "AGV.ackermann"
+      ],
+      "args": [
+        "v",
+        "-omega",
+        "L",
+        "t"
+      ]
+    },
+    "parents": {
+      "AGV.ackermann": {
+        "version": 1,
+        "fingerprint": "fc8a8ea1a7728ae2b5a2ca53db0bd23a97a822b8287f5b7a2391167655a29a01"
+      }
+    },
+    "model": {
+      "id": "Bad.ackermann",
+      "title": "单轨无侧滑约束",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [
+        "AGV.ackermann"
+      ],
+      "claims": [
+        "(L)>0",
+        "(L)*(-omega)==(v)*(t)"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(L)*(-omega)==(v)*(t)",
+      "witness": {
+        "L": "1",
+        "v": "-1",
+        "t": "-1",
+        "k": "-1",
+        "omega": "1"
+      },
+      "proved": [],
+      "reason": "counterexample",
+      "given": [
+        "(L)>0"
+      ]
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.curvature",
+      "kind": "curvature",
+      "vars": [
+        "v",
+        "w"
+      ],
+      "args": [
+        "v",
+        "clip(w,-abs(v)/2,abs(v)/2)",
+        2
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.curvature",
+      "title": "最小转弯半径约束",
+      "vars": [
+        "v",
+        "w"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(2)>0",
+        "(2)*abs((clip(w,-abs(v)/2,abs(v)/2)))<=abs((v))"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "2 条结论的否定均不可满足",
+      "proved": [
+        "(2)>0",
+        "(2)*abs((clip(w,-abs(v)/2,abs(v)/2)))<=abs((v))"
+      ],
+      "assumptions": []
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.curvature",
+      "kind": "curvature",
+      "vars": [
+        "v",
+        "w"
+      ],
+      "args": [
+        "v",
+        "w",
+        2
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.curvature",
+      "title": "最小转弯半径约束",
+      "vars": [
+        "v",
+        "w"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(2)>0",
+        "(2)*abs((w))<=abs((v))"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(2)*abs((w))<=abs((v))",
+      "witness": {
+        "v": "0",
+        "w": "-1"
+      },
+      "proved": [
+        "(2)>0"
+      ],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.euler",
+      "kind": "euler",
+      "uses": [
+        "SE2.rotate"
+      ],
+      "vars": [
+        "v",
+        "w",
+        "a"
+      ],
+      "args": [
+        "v",
+        "w",
+        "a",
+        "c",
+        "s",
+        1,
+        "v*c-a*w*s",
+        "v*s+a*w*c",
+        "w"
+      ]
+    },
+    "parents": {
+      "SE2.rotate": {
+        "version": 1,
+        "fingerprint": "e63e02ea5fb4a94e17f2417c38a34a2ec71204041a2cfef00c1f34cd710e7e61"
+      }
+    },
+    "model": {
+      "id": "Good.euler",
+      "title": "平面刚体步首欧拉积分",
+      "vars": [
+        "v",
+        "w",
+        "a"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [
+        "SE2.rotate"
+      ],
+      "claims": [
+        "(1)>0",
+        "(c)**2+(s)**2==1",
+        "(v*c-a*w*s)==((v)*(c)-(a)*(w)*(s))*(1)",
+        "(v*s+a*w*c)==((v)*(s)+(a)*(w)*(c))*(1)",
+        "(w)==(w)*(1)"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "4 条结论的否定均不可满足",
+      "proved": [
+        "(1)>0",
+        "(v*c-a*w*s)==((v)*(c)-(a)*(w)*(s))*(1)",
+        "(v*s+a*w*c)==((v)*(s)+(a)*(w)*(c))*(1)",
+        "(w)==(w)*(1)"
+      ],
+      "assumptions": [
+        "c*c+s*s==1"
+      ],
+      "given": [
+        "(c)**2+(s)**2==1"
+      ]
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.euler",
+      "kind": "euler",
+      "uses": [
+        "SE2.rotate"
+      ],
+      "vars": [
+        "v",
+        "w",
+        "a"
+      ],
+      "args": [
+        "v",
+        "w",
+        "a",
+        "c",
+        "s",
+        1,
+        "v*c",
+        "v*s",
+        "w"
+      ]
+    },
+    "parents": {
+      "SE2.rotate": {
+        "version": 1,
+        "fingerprint": "e63e02ea5fb4a94e17f2417c38a34a2ec71204041a2cfef00c1f34cd710e7e61"
+      }
+    },
+    "model": {
+      "id": "Bad.euler",
+      "title": "平面刚体步首欧拉积分",
+      "vars": [
+        "v",
+        "w",
+        "a"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [
+        "SE2.rotate"
+      ],
+      "claims": [
+        "(1)>0",
+        "(c)**2+(s)**2==1",
+        "(v*c)==((v)*(c)-(a)*(w)*(s))*(1)",
+        "(v*s)==((v)*(s)+(a)*(w)*(c))*(1)",
+        "(w)==(w)*(1)"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(v*c)==((v)*(c)-(a)*(w)*(s))*(1)",
+      "witness": {
+        "c": "0",
+        "s": "-1",
+        "px": "0",
+        "py": "0",
+        "rx": "0",
+        "ry": "0",
+        "v": "0",
+        "w": "1",
+        "a": "1"
+      },
+      "proved": [
+        "(1)>0"
+      ],
+      "reason": "counterexample",
+      "given": [
+        "(c)**2+(s)**2==1"
+      ]
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.projection",
+      "kind": "projection",
+      "uses": [
+        "Jac.camera"
+      ],
+      "args": [
+        "X",
+        "Y",
+        "Z",
+        "fx",
+        "fy",
+        "cx",
+        "cy",
+        "u",
+        "v"
+      ]
+    },
+    "parents": {
+      "Jac.camera": {
+        "version": 1,
+        "fingerprint": "e14e16a2e37e7910027d4daf6e051b59b7ba2c5fc0f233e07371bfe7db503dc8"
+      },
+      "R3.norm": {
+        "version": 1,
+        "fingerprint": "d48bf85e990b53558579015a79bc2291bb1eb2ea5b566ff9f642016c0ab7fea1"
+      }
+    },
+    "model": {
+      "id": "Good.projection",
+      "title": "针孔重投影",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [
+        "Jac.camera"
+      ],
+      "claims": [
+        "(Z)>0",
+        "(fx)>0",
+        "(fy)>0",
+        "((u)-(cx))*(Z)==(fx)*(X)",
+        "((v)-(cy))*(Z)==(fy)*(Y)"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "2 条结论的否定均不可满足",
+      "proved": [
+        "((u)-(cx))*(Z)==(fx)*(X)",
+        "((v)-(cy))*(Z)==(fy)*(Y)"
+      ],
+      "assumptions": [
+        "Z>0",
+        "fx>0",
+        "fy>0"
+      ],
+      "given": [
+        "(Z)>0",
+        "(fx)>0",
+        "(fy)>0"
+      ]
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.projection",
+      "kind": "projection",
+      "uses": [
+        "Jac.camera"
+      ],
+      "args": [
+        "X",
+        "Y",
+        "Z",
+        "fx",
+        "fy",
+        "cx",
+        "cy",
+        "v",
+        "u"
+      ]
+    },
+    "parents": {
+      "Jac.camera": {
+        "version": 1,
+        "fingerprint": "e14e16a2e37e7910027d4daf6e051b59b7ba2c5fc0f233e07371bfe7db503dc8"
+      },
+      "R3.norm": {
+        "version": 1,
+        "fingerprint": "d48bf85e990b53558579015a79bc2291bb1eb2ea5b566ff9f642016c0ab7fea1"
+      }
+    },
+    "model": {
+      "id": "Bad.projection",
+      "title": "针孔重投影",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [
+        "Jac.camera"
+      ],
+      "claims": [
+        "(Z)>0",
+        "(fx)>0",
+        "(fy)>0",
+        "((v)-(cx))*(Z)==(fx)*(X)",
+        "((u)-(cy))*(Z)==(fy)*(Y)"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "((v)-(cx))*(Z)==(fx)*(X)",
+      "witness": {
+        "X": "-1",
+        "Y": "0",
+        "Z": "1",
+        "dist2": "2",
+        "fx": "1",
+        "fy": "1",
+        "cx": "0",
+        "cy": "0",
+        "u": "-1",
+        "v": "0",
+        "ux": "1",
+        "uy": "0",
+        "uz": "1",
+        "vx": "0",
+        "vy": "1",
+        "vz": "0"
+      },
+      "proved": [],
+      "reason": "counterexample",
+      "given": [
+        "(Z)>0",
+        "(fx)>0",
+        "(fy)>0"
+      ]
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.plane",
+      "kind": "plane",
+      "uses": [
+        "SLAM.plane"
+      ],
+      "args": [
+        "Px-qx",
+        "Py-qy",
+        "Pz-qz",
+        "nx",
+        "ny",
+        "nz",
+        "res"
+      ]
+    },
+    "parents": {
+      "R3.norm": {
+        "version": 1,
+        "fingerprint": "d48bf85e990b53558579015a79bc2291bb1eb2ea5b566ff9f642016c0ab7fea1"
+      },
+      "SE3.increment": {
+        "version": 1,
+        "fingerprint": "789f745b38e0ce2252f16d6de93fa1157fa11992c3fbefbb930f68f881e50f60"
+      },
+      "SLAM.plane": {
+        "version": 1,
+        "fingerprint": "64d6ccd788f41f3c190d5b2bfc710daa18362e8f9c3b50925f50f08abb6c2364"
+      }
+    },
+    "model": {
+      "id": "Good.plane",
+      "title": "点到平面残差",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [
+        "SLAM.plane"
+      ],
+      "claims": [
+        "(nx)**2+(ny)**2+(nz)**2==1",
+        "(res)==(Px-qx)*(nx)+(Py-qy)*(ny)+(Pz-qz)*(nz)"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "1 条结论的否定均不可满足",
+      "proved": [
+        "(res)==(Px-qx)*(nx)+(Py-qy)*(ny)+(Pz-qz)*(nz)"
+      ],
+      "assumptions": [
+        "nx**2+ny**2+nz**2==1"
+      ],
+      "given": [
+        "(nx)**2+(ny)**2+(nz)**2==1"
+      ]
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.plane",
+      "kind": "plane",
+      "uses": [
+        "SLAM.plane"
+      ],
+      "args": [
+        "Px-qx",
+        "Py-qy",
+        "Pz-qz",
+        "nx",
+        "ny",
+        "nz",
+        "-res"
+      ]
+    },
+    "parents": {
+      "R3.norm": {
+        "version": 1,
+        "fingerprint": "d48bf85e990b53558579015a79bc2291bb1eb2ea5b566ff9f642016c0ab7fea1"
+      },
+      "SE3.increment": {
+        "version": 1,
+        "fingerprint": "789f745b38e0ce2252f16d6de93fa1157fa11992c3fbefbb930f68f881e50f60"
+      },
+      "SLAM.plane": {
+        "version": 1,
+        "fingerprint": "64d6ccd788f41f3c190d5b2bfc710daa18362e8f9c3b50925f50f08abb6c2364"
+      }
+    },
+    "model": {
+      "id": "Bad.plane",
+      "title": "点到平面残差",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [
+        "SLAM.plane"
+      ],
+      "claims": [
+        "(nx)**2+(ny)**2+(nz)**2==1",
+        "(-res)==(Px-qx)*(nx)+(Py-qy)*(ny)+(Pz-qz)*(nz)"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(-res)==(Px-qx)*(nx)+(Py-qy)*(ny)+(Pz-qz)*(nz)",
+      "witness": {
+        "X": "0",
+        "Y": "0",
+        "Z": "0",
+        "dist2": "0",
+        "dx": "0",
+        "dy": "-1",
+        "dz": "0",
+        "wx": "0",
+        "wy": "0",
+        "wz": "0",
+        "Px": "0",
+        "Py": "-1",
+        "Pz": "0",
+        "nx": "0",
+        "ny": "-1",
+        "nz": "0",
+        "qx": "0",
+        "qy": "0",
+        "qz": "0",
+        "res": "1"
+      },
+      "proved": [],
+      "reason": "counterexample",
+      "given": [
+        "(nx)**2+(ny)**2+(nz)**2==1"
+      ]
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.scale",
+      "kind": "scale",
+      "vars": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "params": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "assume": [
+        "Z>0"
+      ],
+      "f": [
+        "X/Z",
+        "Y/Z"
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.scale",
+      "title": "投影正尺度不变性",
+      "vars": [
+        "X",
+        "Y",
+        "Z",
+        "propAuxScale"
+      ],
+      "let": {},
+      "assume": [
+        "Z>0",
+        "propAuxScale>0"
+      ],
+      "uses": [],
+      "claims": [
+        "((propAuxScale*X)/(propAuxScale*Z))==(X/Z)",
+        "((propAuxScale*Y)/(propAuxScale*Z))==(Y/Z)"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "2 条结论的否定均不可满足",
+      "proved": [
+        "((propAuxScale*X)/(propAuxScale*Z))==(X/Z)",
+        "((propAuxScale*Y)/(propAuxScale*Z))==(Y/Z)"
+      ],
+      "assumptions": [
+        "Z>0",
+        "propAuxScale>0"
+      ]
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.scale",
+      "kind": "scale",
+      "vars": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "params": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "assume": [
+        "Z>0"
+      ],
+      "f": [
+        "X/Z",
+        "Y"
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.scale",
+      "title": "投影正尺度不变性",
+      "vars": [
+        "X",
+        "Y",
+        "Z",
+        "propAuxScale"
+      ],
+      "let": {},
+      "assume": [
+        "Z>0",
+        "propAuxScale>0"
+      ],
+      "uses": [],
+      "claims": [
+        "((propAuxScale*X)/(propAuxScale*Z))==(X/Z)",
+        "((propAuxScale*Y))==(Y)"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "((propAuxScale*Y))==(Y)",
+      "witness": {
+        "X": "0",
+        "Y": "-1",
+        "Z": "1",
+        "propAuxScale": "1/2"
+      },
+      "proved": [
+        "((propAuxScale*X)/(propAuxScale*Z))==(X/Z)"
+      ],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.gain",
+      "kind": "gain",
+      "uses": [
+        "KF.gain"
+      ],
+      "args": [
+        "P",
+        "H",
+        "R",
+        "K"
+      ]
+    },
+    "parents": {
+      "KF.gain": {
+        "version": 1,
+        "fingerprint": "c5ade55ce9a860f394dc02a14a7b60c78523b2839bd183ad971d192cd1e09345"
+      }
+    },
+    "model": {
+      "id": "Good.gain",
+      "title": "标量卡尔曼增益",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [
+        "KF.gain"
+      ],
+      "claims": [
+        "(P)>=0",
+        "(R)>0",
+        "(K)*((H)*(H)*(P)+(R))==(P)*(H)"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "1 条结论的否定均不可满足",
+      "proved": [
+        "(K)*((H)*(H)*(P)+(R))==(P)*(H)"
+      ],
+      "assumptions": [
+        "P>=0",
+        "R>0"
+      ],
+      "given": [
+        "(P)>=0",
+        "(R)>0"
+      ]
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.gain",
+      "kind": "gain",
+      "uses": [
+        "KF.gain"
+      ],
+      "args": [
+        "P",
+        "H",
+        "R",
+        "k"
+      ]
+    },
+    "parents": {
+      "KF.gain": {
+        "version": 1,
+        "fingerprint": "c5ade55ce9a860f394dc02a14a7b60c78523b2839bd183ad971d192cd1e09345"
+      }
+    },
+    "model": {
+      "id": "Bad.gain",
+      "title": "标量卡尔曼增益",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [
+        "KF.gain"
+      ],
+      "claims": [
+        "(P)>=0",
+        "(R)>0",
+        "(k)*((H)*(H)*(P)+(R))==(P)*(H)"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(k)*((H)*(H)*(P)+(R))==(P)*(H)",
+      "witness": {
+        "P": "0",
+        "R": "1",
+        "H": "0",
+        "k": "-1",
+        "S": "1",
+        "K": "0",
+        "loss": "1",
+        "opt": "0"
+      },
+      "proved": [],
+      "reason": "counterexample",
+      "given": [
+        "(P)>=0",
+        "(R)>0"
+      ]
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.schur",
+      "kind": "schur",
+      "uses": [
+        "Graph.schur"
+      ],
+      "H": [
+        [
+          "a"
+        ]
+      ],
+      "D": [
+        [
+          "d"
+        ]
+      ],
+      "B": [
+        [
+          "b"
+        ]
+      ],
+      "Dinv": [
+        [
+          "1/d"
+        ]
+      ],
+      "A": [
+        [
+          "S"
+        ]
+      ]
+    },
+    "parents": {
+      "Graph.schur": {
+        "version": 1,
+        "fingerprint": "183db238fe2fe26283f8624ddd681bed58a4d3bc51522f8d3c6374b44fc21360"
+      }
+    },
+    "model": {
+      "id": "Good.schur",
+      "title": "分块消元",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [
+        "Graph.schur"
+      ],
+      "claims": [
+        "((d)*(1/d))==(1)",
+        "(S)==((a)-(((b)*(1/d))*(b)))"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "2 条结论的否定均不可满足",
+      "proved": [
+        "((d)*(1/d))==(1)",
+        "(S)==((a)-(((b)*(1/d))*(b)))"
+      ],
+      "assumptions": [
+        "d!=0"
+      ]
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.schur",
+      "kind": "schur",
+      "uses": [
+        "Graph.schur"
+      ],
+      "H": [
+        [
+          "a"
+        ]
+      ],
+      "D": [
+        [
+          "d"
+        ]
+      ],
+      "B": [
+        [
+          "b"
+        ]
+      ],
+      "Dinv": [
+        [
+          "1/d"
+        ]
+      ],
+      "A": [
+        [
+          "a"
+        ]
+      ]
+    },
+    "parents": {
+      "Graph.schur": {
+        "version": 1,
+        "fingerprint": "183db238fe2fe26283f8624ddd681bed58a4d3bc51522f8d3c6374b44fc21360"
+      }
+    },
+    "model": {
+      "id": "Bad.schur",
+      "title": "分块消元",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [
+        "Graph.schur"
+      ],
+      "claims": [
+        "((d)*(1/d))==(1)",
+        "(a)==((a)-(((b)*(1/d))*(b)))"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(a)==((a)-(((b)*(1/d))*(b)))",
+      "witness": {
+        "a": "0",
+        "b": "1",
+        "d": "-1",
+        "p": "0",
+        "q": "0",
+        "x": "0",
+        "y": "0",
+        "S": "1",
+        "rhs": "0",
+        "r1": "0",
+        "r2": "0",
+        "yBack": "0"
+      },
+      "proved": [
+        "((d)*(1/d))==(1)"
+      ],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.stationary",
+      "kind": "stationary",
+      "J": [
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "r": [
+        1,
+        -1
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.stationary",
+      "title": "正规方程 Jᵀr=0",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(1)*(1)+(1)*(-1)==0"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "1 条结论的否定均不可满足",
+      "proved": [
+        "(1)*(1)+(1)*(-1)==0"
+      ],
+      "assumptions": []
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.stationary",
+      "kind": "stationary",
+      "J": [
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "r": [
+        1,
+        1
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.stationary",
+      "title": "正规方程 Jᵀr=0",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(1)*(1)+(1)*(1)==0"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(1)*(1)+(1)*(1)==0",
+      "witness": {},
+      "proved": [],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.brake",
+      "kind": "brake",
+      "vars": [
+        "v",
+        "t",
+        "a"
+      ],
+      "assume": [
+        "v>=0",
+        "t>=0",
+        "a>0"
+      ],
+      "args": [
+        "v",
+        "t",
+        "a",
+        "v*t+v*v/(2*a)"
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.brake",
+      "title": "匀减速与纯延迟停车距离",
+      "vars": [
+        "v",
+        "t",
+        "a"
+      ],
+      "let": {},
+      "assume": [
+        "v>=0",
+        "t>=0",
+        "a>0"
+      ],
+      "uses": [],
+      "claims": [
+        "(v)>=0",
+        "(t)>=0",
+        "(a)>0",
+        "2*(a)*((v*t+v*v/(2*a))-(v)*(t))>=(v)**2"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "1 条结论的否定均不可满足",
+      "proved": [
+        "2*(a)*((v*t+v*v/(2*a))-(v)*(t))>=(v)**2"
+      ],
+      "assumptions": [
+        "v>=0",
+        "t>=0",
+        "a>0"
+      ],
+      "given": [
+        "(v)>=0",
+        "(t)>=0",
+        "(a)>0"
+      ]
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.brake",
+      "kind": "brake",
+      "vars": [
+        "v",
+        "t",
+        "a"
+      ],
+      "assume": [
+        "v>=0",
+        "t>=0",
+        "a>0"
+      ],
+      "args": [
+        "v",
+        "t",
+        "a",
+        "v*v/(2*a)"
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.brake",
+      "title": "匀减速与纯延迟停车距离",
+      "vars": [
+        "v",
+        "t",
+        "a"
+      ],
+      "let": {},
+      "assume": [
+        "v>=0",
+        "t>=0",
+        "a>0"
+      ],
+      "uses": [],
+      "claims": [
+        "(v)>=0",
+        "(t)>=0",
+        "(a)>0",
+        "2*(a)*((v*v/(2*a))-(v)*(t))>=(v)**2"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "2*(a)*((v*v/(2*a))-(v)*(t))>=(v)**2",
+      "witness": {
+        "v": "1",
+        "t": "1",
+        "a": "1"
+      },
+      "proved": [],
+      "reason": "counterexample",
+      "given": [
+        "(v)>=0",
+        "(t)>=0",
+        "(a)>0"
+      ]
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.distance",
+      "kind": "distance",
+      "f": [
+        3,
+        4
+      ],
+      "value": 5
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.distance",
+      "title": "欧氏距离平方",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(5)>=0",
+        "(5)**2==(3)*(3)+(4)*(4)"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "2 条结论的否定均不可满足",
+      "proved": [
+        "(5)>=0",
+        "(5)**2==(3)*(3)+(4)*(4)"
+      ],
+      "assumptions": []
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.distance",
+      "kind": "distance",
+      "f": [
+        3,
+        4
+      ],
+      "value": -5
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.distance",
+      "title": "欧氏距离平方",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(-5)>=0",
+        "(-5)**2==(3)*(3)+(4)*(4)"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(-5)>=0",
+      "witness": {},
+      "proved": [],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.equality",
+      "kind": "equality",
+      "vars": [
+        "p",
+        "q"
+      ],
+      "f": [
+        "(p-q)**2"
+      ],
+      "z": [
+        "p*p-2*p*q+q*q"
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.equality",
+      "title": "表达式一致性",
+      "vars": [
+        "p",
+        "q"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "((p-q)**2)==(p*p-2*p*q+q*q)"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "1 条结论的否定均不可满足",
+      "proved": [
+        "((p-q)**2)==(p*p-2*p*q+q*q)"
+      ],
+      "assumptions": []
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.equality",
+      "kind": "equality",
+      "vars": [
+        "p",
+        "q"
+      ],
+      "f": [
+        "(p-q)**2"
+      ],
+      "z": [
+        "p*p+q*q"
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.equality",
+      "title": "表达式一致性",
+      "vars": [
+        "p",
+        "q"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "((p-q)**2)==(p*p+q*q)"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "((p-q)**2)==(p*p+q*q)",
+      "witness": {
+        "p": "-1",
+        "q": "-1"
+      },
+      "proved": [],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.lyapunov",
+      "kind": "lyapunov",
+      "vars": [
+        "x"
+      ],
+      "args": [
+        "x*x",
+        "x*x",
+        "x*x/4"
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.lyapunov",
+      "title": "离散李雅普诺夫函数严格下降",
+      "vars": [
+        "x"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(x*x)>=0",
+        "(x*x)!=0 or ((x*x)==0 and (x*x/4)==0)",
+        "(x*x)==0 or (0<=(x*x/4) and (x*x/4)<(x*x))"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "3 条结论的否定均不可满足",
+      "proved": [
+        "(x*x)>=0",
+        "(x*x)!=0 or ((x*x)==0 and (x*x/4)==0)",
+        "(x*x)==0 or (0<=(x*x/4) and (x*x/4)<(x*x))"
+      ],
+      "assumptions": []
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.lyapunov",
+      "kind": "lyapunov",
+      "vars": [
+        "x"
+      ],
+      "args": [
+        "x*x",
+        "x*x",
+        "x*x"
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.lyapunov",
+      "title": "离散李雅普诺夫函数严格下降",
+      "vars": [
+        "x"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(x*x)>=0",
+        "(x*x)!=0 or ((x*x)==0 and (x*x)==0)",
+        "(x*x)==0 or (0<=(x*x) and (x*x)<(x*x))"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(x*x)==0 or (0<=(x*x) and (x*x)<(x*x))",
+      "witness": {
+        "x": "-1"
+      },
+      "proved": [
+        "(x*x)>=0",
+        "(x*x)!=0 or ((x*x)==0 and (x*x)==0)"
+      ],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.chain",
+      "kind": "chain",
+      "inner": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "outer": [
+        [
+          0,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "A": [
+        [
+          1,
+          2
+        ],
+        [
+          -2,
+          -1
+        ]
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.chain",
+      "title": "矩阵链式法则",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(1)==((0)*(2)+(1)*(1))",
+        "(2)==((0)*(1)+(1)*(2))",
+        "(-2)==((-1)*(2)+(0)*(1))",
+        "(-1)==((-1)*(1)+(0)*(2))"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "4 条结论的否定均不可满足",
+      "proved": [
+        "(1)==((0)*(2)+(1)*(1))",
+        "(2)==((0)*(1)+(1)*(2))",
+        "(-2)==((-1)*(2)+(0)*(1))",
+        "(-1)==((-1)*(1)+(0)*(2))"
+      ],
+      "assumptions": []
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.chain",
+      "kind": "chain",
+      "inner": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "outer": [
+        [
+          0,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "A": [
+        [
+          -1,
+          2
+        ],
+        [
+          -2,
+          1
+        ]
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.chain",
+      "title": "矩阵链式法则",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(-1)==((0)*(2)+(1)*(1))",
+        "(2)==((0)*(1)+(1)*(2))",
+        "(-2)==((-1)*(2)+(0)*(1))",
+        "(1)==((-1)*(1)+(0)*(2))"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(-1)==((0)*(2)+(1)*(1))",
+      "witness": {},
+      "proved": [],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.mse",
+      "kind": "mse",
+      "f": [
+        1,
+        -2,
+        3
+      ],
+      "value": "14/3"
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.mse",
+      "title": "均方误差",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(14/3)*3==(1)*(1)+(-2)*(-2)+(3)*(3)"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "1 条结论的否定均不可满足",
+      "proved": [
+        "(14/3)*3==(1)*(1)+(-2)*(-2)+(3)*(3)"
+      ],
+      "assumptions": []
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.mse",
+      "kind": "mse",
+      "f": [
+        1,
+        -2,
+        3
+      ],
+      "value": 14
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.mse",
+      "title": "均方误差",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(14)*3==(1)*(1)+(-2)*(-2)+(3)*(3)"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(14)*3==(1)*(1)+(-2)*(-2)+(3)*(3)",
+      "witness": {},
+      "proved": [],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.cross",
+      "kind": "cross",
+      "uses": [
+        "SO3.cross"
+      ],
+      "args": [
+        "a1",
+        "a2",
+        "a3",
+        "b1",
+        "b2",
+        "b3",
+        "cx",
+        "cy",
+        "cz"
+      ]
+    },
+    "parents": {
+      "SO3.cross": {
+        "version": 1,
+        "fingerprint": "87b78f7ef586eb7da89f2618366b49efeb1da11563ce3972c45fc581f18d0260"
+      }
+    },
+    "model": {
+      "id": "Good.cross",
+      "title": "三维向量叉积",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [
+        "SO3.cross"
+      ],
+      "claims": [
+        "(cx)==(a2)*(b3)-(a3)*(b2)",
+        "(cy)==(a3)*(b1)-(a1)*(b3)",
+        "(cz)==(a1)*(b2)-(a2)*(b1)"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "3 条结论的否定均不可满足",
+      "proved": [
+        "(cx)==(a2)*(b3)-(a3)*(b2)",
+        "(cy)==(a3)*(b1)-(a1)*(b3)",
+        "(cz)==(a1)*(b2)-(a2)*(b1)"
+      ],
+      "assumptions": []
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.cross",
+      "kind": "cross",
+      "uses": [
+        "SO3.cross"
+      ],
+      "args": [
+        "a1",
+        "a2",
+        "a3",
+        "b1",
+        "b2",
+        "b3",
+        "-cx",
+        "cy",
+        "cz"
+      ]
+    },
+    "parents": {
+      "SO3.cross": {
+        "version": 1,
+        "fingerprint": "87b78f7ef586eb7da89f2618366b49efeb1da11563ce3972c45fc581f18d0260"
+      }
+    },
+    "model": {
+      "id": "Bad.cross",
+      "title": "三维向量叉积",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [
+        "SO3.cross"
+      ],
+      "claims": [
+        "(-cx)==(a2)*(b3)-(a3)*(b2)",
+        "(cy)==(a3)*(b1)-(a1)*(b3)",
+        "(cz)==(a1)*(b2)-(a2)*(b1)"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(-cx)==(a2)*(b3)-(a3)*(b2)",
+      "witness": {
+        "a1": "0",
+        "a2": "-1/2",
+        "a3": "0",
+        "b1": "0",
+        "b2": "1",
+        "b3": "1",
+        "cx": "-1/2",
+        "cy": "0",
+        "cz": "0",
+        "ab": "-1/2",
+        "aa": "1/4",
+        "bb": "2"
+      },
+      "proved": [],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.coverage",
+      "kind": "coverage",
+      "vars": [
+        "t"
+      ],
+      "guards": [
+        "t<2",
+        "t>=2"
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.coverage",
+      "title": "守卫完备性",
+      "vars": [
+        "t"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(t<2) or (t>=2)"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "1 条结论的否定均不可满足",
+      "proved": [
+        "(t<2) or (t>=2)"
+      ],
+      "assumptions": []
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.coverage",
+      "kind": "coverage",
+      "vars": [
+        "t"
+      ],
+      "guards": [
+        "t<2",
+        "t>2"
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.coverage",
+      "title": "守卫完备性",
+      "vars": [
+        "t"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(t<2) or (t>2)"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(t<2) or (t>2)",
+      "witness": {
+        "t": "2"
+      },
+      "proved": [],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.exclusion",
+      "kind": "exclusion",
+      "vars": [
+        "t"
+      ],
+      "guards": [
+        "t<2",
+        "t>=2"
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.exclusion",
+      "title": "守卫互斥性",
+      "vars": [
+        "t"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "not ((t>=2) and (t<2))"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "1 条结论的否定均不可满足",
+      "proved": [
+        "not ((t>=2) and (t<2))"
+      ],
+      "assumptions": []
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.exclusion",
+      "kind": "exclusion",
+      "vars": [
+        "t"
+      ],
+      "guards": [
+        "t<=2",
+        "t>=2"
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.exclusion",
+      "title": "守卫互斥性",
+      "vars": [
+        "t"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "not ((t>=2) and (t<=2))"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "not ((t>=2) and (t<=2))",
+      "witness": {
+        "t": "2"
+      },
+      "proved": [],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.partition",
+      "kind": "partition",
+      "vars": [
+        "x"
+      ],
+      "guards": [
+        "x<0",
+        "x==0",
+        "x>0"
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.partition",
+      "title": "守卫互斥且完备",
+      "vars": [
+        "x"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(x<0) or (x==0) or (x>0)",
+        "not ((x==0) and (x<0))",
+        "not ((x>0) and (x<0))",
+        "not ((x>0) and (x==0))"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "4 条结论的否定均不可满足",
+      "proved": [
+        "(x<0) or (x==0) or (x>0)",
+        "not ((x==0) and (x<0))",
+        "not ((x>0) and (x<0))",
+        "not ((x>0) and (x==0))"
+      ],
+      "assumptions": []
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.partition",
+      "kind": "partition",
+      "vars": [
+        "x"
+      ],
+      "guards": [
+        "x<=0",
+        "x==0",
+        "x>0"
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.partition",
+      "title": "守卫互斥且完备",
+      "vars": [
+        "x"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(x<=0) or (x==0) or (x>0)",
+        "not ((x==0) and (x<=0))",
+        "not ((x>0) and (x<=0))",
+        "not ((x>0) and (x==0))"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "not ((x==0) and (x<=0))",
+      "witness": {
+        "x": "0"
+      },
+      "proved": [
+        "(x<=0) or (x==0) or (x>0)"
+      ],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.implication",
+      "kind": "implication",
+      "vars": [
+        "x"
+      ],
+      "when": "x>2",
+      "must": "x>0"
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.implication",
+      "title": "转移前置条件蕴含",
+      "vars": [
+        "x"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "not (x>2) or (x>0)"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "1 条结论的否定均不可满足",
+      "proved": [
+        "not (x>2) or (x>0)"
+      ],
+      "assumptions": []
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.implication",
+      "kind": "implication",
+      "vars": [
+        "x"
+      ],
+      "when": "x>2",
+      "must": "x>3"
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.implication",
+      "title": "转移前置条件蕴含",
+      "vars": [
+        "x"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "not (x>2) or (x>3)"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "not (x>2) or (x>3)",
+      "witness": {
+        "x": "5/2"
+      },
+      "proved": [],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.dwell",
+      "kind": "dwell",
+      "args": [
+        "0.1",
+        "0.5",
+        "0.4"
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.dwell",
+      "title": "持续时间下界",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(0.4)>=0",
+        "(0.5)-(0.1)>=(0.4)"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "2 条结论的否定均不可满足",
+      "proved": [
+        "(0.4)>=0",
+        "(0.5)-(0.1)>=(0.4)"
+      ],
+      "assumptions": []
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.dwell",
+      "kind": "dwell",
+      "args": [
+        "0.1",
+        "0.49",
+        "0.4"
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.dwell",
+      "title": "持续时间下界",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(0.4)>=0",
+        "(0.49)-(0.1)>=(0.4)"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(0.49)-(0.1)>=(0.4)",
+      "witness": {},
+      "proved": [
+        "(0.4)>=0"
+      ],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.freshness",
+      "kind": "freshness",
+      "args": [
+        "0.8",
+        1,
+        "0.2"
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.freshness",
+      "title": "观测新鲜度",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(0.2)>=0",
+        "0<=(1)-(0.8)<=(0.2)"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "2 条结论的否定均不可满足",
+      "proved": [
+        "(0.2)>=0",
+        "0<=(1)-(0.8)<=(0.2)"
+      ],
+      "assumptions": []
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.freshness",
+      "kind": "freshness",
+      "args": [
+        "1.1",
+        1,
+        "0.2"
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.freshness",
+      "title": "观测新鲜度",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(0.2)>=0",
+        "0<=(1)-(1.1)<=(0.2)"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "0<=(1)-(1.1)<=(0.2)",
+      "witness": {},
+      "proved": [
+        "(0.2)>=0"
+      ],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.periodic",
+      "kind": "periodic",
+      "args": [
+        2,
+        "0.1",
+        "0.01",
+        "2.11"
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.periodic",
+      "title": "周期轮询最坏相位响应上界",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(2)>0",
+        "(0.1)>=0",
+        "(0.01)>=0",
+        "(2)+(0.1)+(0.01)<=(2.11)"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "4 条结论的否定均不可满足",
+      "proved": [
+        "(2)>0",
+        "(0.1)>=0",
+        "(0.01)>=0",
+        "(2)+(0.1)+(0.01)<=(2.11)"
+      ],
+      "assumptions": []
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.periodic",
+      "kind": "periodic",
+      "args": [
+        2,
+        "0.1",
+        "0.01",
+        2
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.periodic",
+      "title": "周期轮询最坏相位响应上界",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(2)>0",
+        "(0.1)>=0",
+        "(0.01)>=0",
+        "(2)+(0.1)+(0.01)<=(2)"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(2)+(0.1)+(0.01)<=(2)",
+      "witness": {},
+      "proved": [
+        "(2)>0",
+        "(0.1)>=0",
+        "(0.01)>=0"
+      ],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.balance",
+      "kind": "balance",
+      "args": [
+        100,
+        5,
+        30,
+        65
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.balance",
+      "title": "非负计数守恒",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(100)>=0",
+        "(5)>=0",
+        "(30)>=0",
+        "(65)>=0",
+        "(100)==(5)+(30)+(65)"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "5 条结论的否定均不可满足",
+      "proved": [
+        "(100)>=0",
+        "(5)>=0",
+        "(30)>=0",
+        "(65)>=0",
+        "(100)==(5)+(30)+(65)"
+      ],
+      "assumptions": []
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.balance",
+      "kind": "balance",
+      "args": [
+        100,
+        6,
+        30,
+        65
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.balance",
+      "title": "非负计数守恒",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(100)>=0",
+        "(6)>=0",
+        "(30)>=0",
+        "(65)>=0",
+        "(100)==(6)+(30)+(65)"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(100)==(6)+(30)+(65)",
+      "witness": {},
+      "proved": [
+        "(100)>=0",
+        "(6)>=0",
+        "(30)>=0",
+        "(65)>=0"
+      ],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.timeout",
+      "kind": "timeout",
+      "vars": [
+        "T",
+        "t"
+      ],
+      "args": [
+        "T",
+        "t"
+      ],
+      "trigger": "T>0 and t>=T"
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.timeout",
+      "title": "非正超时停用与正超时边界",
+      "vars": [
+        "T",
+        "t"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "not (T>0 and t>=T) or ((T)>0 and (t)>=(T))",
+        "not ((T)>0 and (t)>=(T)) or (T>0 and t>=T)"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "2 条结论的否定均不可满足",
+      "proved": [
+        "not (T>0 and t>=T) or ((T)>0 and (t)>=(T))",
+        "not ((T)>0 and (t)>=(T)) or (T>0 and t>=T)"
+      ],
+      "assumptions": []
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.timeout",
+      "kind": "timeout",
+      "vars": [
+        "T",
+        "t"
+      ],
+      "args": [
+        "T",
+        "t"
+      ],
+      "trigger": "t>=T"
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.timeout",
+      "title": "非正超时停用与正超时边界",
+      "vars": [
+        "T",
+        "t"
+      ],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "not (t>=T) or ((T)>0 and (t)>=(T))",
+        "not ((T)>0 and (t)>=(T)) or (t>=T)"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "not (t>=T) or ((T)>0 and (t)>=(T))",
+      "witness": {
+        "T": "0",
+        "t": "0"
+      },
+      "proved": [],
+      "reason": "counterexample"
+    }
+  },
+  {
+    "spec": {
+      "id": "Good.ordered",
+      "kind": "ordered",
+      "args": [
+        0,
+        1,
+        2
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Good.ordered",
+      "title": "事件时间有序",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(0)<=(1)",
+        "(1)<=(2)"
+      ]
+    },
+    "proof": {
+      "status": "VERIFIED",
+      "message": "2 条结论的否定均不可满足",
+      "proved": [
+        "(0)<=(1)",
+        "(1)<=(2)"
+      ],
+      "assumptions": []
+    }
+  },
+  {
+    "spec": {
+      "id": "Bad.ordered",
+      "kind": "ordered",
+      "args": [
+        0,
+        2,
+        1
+      ]
+    },
+    "parents": {},
+    "model": {
+      "id": "Bad.ordered",
+      "title": "事件时间有序",
+      "vars": [],
+      "let": {},
+      "assume": [],
+      "uses": [],
+      "claims": [
+        "(0)<=(2)",
+        "(2)<=(1)"
+      ]
+    },
+    "proof": {
+      "status": "FAILED",
+      "message": "存在满足前提且使结论为假的输入",
+      "claim": "(2)<=(1)",
+      "witness": {},
+      "proved": [
+        "(0)<=(2)"
+      ],
+      "reason": "counterexample"
+    }
+  }
+]

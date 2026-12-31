@@ -1,0 +1,24 @@
+{
+  "id": "AGV.ackWheels",
+  "title": "阿克曼双前轮 · 内外轮转角关系",
+  "note": "前轮中心两侧距纵轴均为 halfTrack。瞬时转动中心在后轴线上。R 为有符号后轴转弯半径，两个前轮共用瞬心。",
+  "vars": [
+    "R",
+    "L",
+    "halfTrack"
+  ],
+  "let": {
+    "tanLeft": "L/(R-halfTrack)",
+    "tanRight": "L/(R+halfTrack)"
+  },
+  "assume": [
+    "halfTrack>0",
+    "L>0",
+    "abs(R)>halfTrack"
+  ],
+  "claims": [
+    "(R-halfTrack)*tanLeft==L",
+    "(R+halfTrack)*tanRight==L",
+    "1/tanRight-1/tanLeft==2*halfTrack/L"
+  ]
+}

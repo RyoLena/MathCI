@@ -1,0 +1,19 @@
+{
+  "format": "mathci/2",
+  "id": "B.bare",
+  "title": "改用裸车半宽的净空上界",
+  "vars": [
+    "d",
+    "gap"
+  ],
+  "assume": [
+    "0<=d<=0.415",
+    "0<=gap<=max(0,d-0.370)"
+  ],
+  "let": {},
+  "steps": [
+    "gap<=0.045",
+    "gap<0.10"
+  ],
+  "note": ""
+}

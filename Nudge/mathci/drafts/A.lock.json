@@ -1,0 +1,21 @@
+{
+  "format": "mathci/2",
+  "id": "A.lock",
+  "title": "小于 2 m 就一定取到下限吗",
+  "vars": [
+    "s",
+    "r"
+  ],
+  "assume": [
+    "0<=s<2",
+    "r>0.85"
+  ],
+  "let": {
+    "h": "max(0.85,min(s-0.55,r))"
+  },
+  "steps": [
+    "h=0.85",
+    "implies(s=1.8 and r=2,h=1.25)"
+  ],
+  "note": ""
+}

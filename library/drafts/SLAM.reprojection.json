@@ -1,0 +1,53 @@
+{
+  "id": "SLAM.reprojection",
+  "title": "视觉 SLAM · 左扰动重投影的 2×6 雅可比矩阵",
+  "note": "从无畸变针孔投影对相机系点施加左扰动。误差约定为预测像素减观测像素。在零扰动处求导，依次对应平移 x、y、z 和旋转 x、y、z。同时逐项核对投影雅可比与点增量矩阵的乘积。",
+  "uses": [
+    "SE3.increment",
+    "Jac.camera"
+  ],
+  "vars": [
+    "u0",
+    "v0"
+  ],
+  "let": {
+    "eu": "fx*Px/Pz+cx-u0",
+    "ev": "fy*Py/Pz+cy-v0"
+  },
+  "assume": [
+    "dx==0",
+    "dy==0",
+    "dz==0",
+    "wx==0",
+    "wy==0",
+    "wz==0"
+  ],
+  "claims": [
+    "eu==u-u0",
+    "ev==v-v0",
+    "diff(eu,dx)==fx/Z",
+    "diff(eu,dy)==0",
+    "diff(eu,dz)==-fx*X/Z**2",
+    "diff(eu,wx)==-fx*X*Y/Z**2",
+    "diff(eu,wy)==fx*(1+X**2/Z**2)",
+    "diff(eu,wz)==-fx*Y/Z",
+    "diff(ev,dx)==0",
+    "diff(ev,dy)==fy/Z",
+    "diff(ev,dz)==-fy*Y/Z**2",
+    "diff(ev,wx)==-fy*(1+Y**2/Z**2)",
+    "diff(ev,wy)==fy*X*Y/Z**2",
+    "diff(ev,wz)==fy*X/Z",
+    "diff(eu,dx)==ux*diff(Px,dx)+uy*diff(Py,dx)+uz*diff(Pz,dx)",
+    "diff(eu,dy)==ux*diff(Px,dy)+uy*diff(Py,dy)+uz*diff(Pz,dy)",
+    "diff(eu,dz)==ux*diff(Px,dz)+uy*diff(Py,dz)+uz*diff(Pz,dz)",
+    "diff(eu,wx)==ux*diff(Px,wx)+uy*diff(Py,wx)+uz*diff(Pz,wx)",
+    "diff(eu,wy)==ux*diff(Px,wy)+uy*diff(Py,wy)+uz*diff(Pz,wy)",
+    "diff(eu,wz)==ux*diff(Px,wz)+uy*diff(Py,wz)+uz*diff(Pz,wz)",
+    "diff(ev,dx)==vx*diff(Px,dx)+vy*diff(Py,dx)+vz*diff(Pz,dx)",
+    "diff(ev,dy)==vx*diff(Px,dy)+vy*diff(Py,dy)+vz*diff(Pz,dy)",
+    "diff(ev,dz)==vx*diff(Px,dz)+vy*diff(Py,dz)+vz*diff(Pz,dz)",
+    "diff(ev,wx)==vx*diff(Px,wx)+vy*diff(Py,wx)+vz*diff(Pz,wx)",
+    "diff(ev,wy)==vx*diff(Px,wy)+vy*diff(Py,wy)+vz*diff(Pz,wy)",
+    "diff(ev,wz)==vx*diff(Px,wz)+vy*diff(Py,wz)+vz*diff(Pz,wz)"
+  ]
+}

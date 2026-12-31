@@ -1,0 +1,24 @@
+{
+  "format": "mathci/2",
+  "id": "A.ramp",
+  "title": "过渡段下限的精确触发条件",
+  "vars": [
+    "s",
+    "r"
+  ],
+  "assume": [
+    "s>=0",
+    "r>=0"
+  ],
+  "let": {
+    "h": "max(0.85,min(s-0.55,r))"
+  },
+  "steps": [
+    "implies(r>0.85, (h>0.85 or s<=1.40) and (s>1.40 or h=0.85))",
+    "implies(r<=0.85,h=0.85)",
+    "implies(s=1.60,0.85<=h<=1.05)",
+    "implies(s=2.20 and r>=1.65,h=1.65)",
+    "implies(s=3.5 and r>=2.95,h=2.95)"
+  ],
+  "note": "s 是障碍物前缘距离，r 是 req_ramp。"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "SO3.quaternion",
+  "title": "四元数 · Hamilton 乘积模长与逆",
+  "note": "实部在前，q=(u,a)，p=(v,b)。乘积模长的平方等于模长平方的乘积。非零 q 的逆是共轭除以模长平方；单位四元数时逆就是共轭。",
+  "uses": [
+    "SO3.cross"
+  ],
+  "vars": [
+    "u",
+    "v"
+  ],
+  "let": {
+    "real": "u*v-ab",
+    "i": "u*b1+v*a1+cx",
+    "j": "u*b2+v*a2+cy",
+    "k": "u*b3+v*a3+cz",
+    "norm2": "u*u+aa"
+  },
+  "assume": [
+    "norm2>0"
+  ],
+  "claims": [
+    "real**2+i**2+j**2+k**2==norm2*(v*v+bb)",
+    "u*(u/norm2)+aa/norm2==1",
+    "u*(-a1/norm2)+(u/norm2)*a1+a2*(-a3/norm2)-a3*(-a2/norm2)==0",
+    "u*(-a2/norm2)+(u/norm2)*a2+a3*(-a1/norm2)-a1*(-a3/norm2)==0",
+    "u*(-a3/norm2)+(u/norm2)*a3+a1*(-a2/norm2)-a2*(-a1/norm2)==0"
+  ]
+}

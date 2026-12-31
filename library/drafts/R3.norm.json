@@ -1,0 +1,20 @@
+{
+  "id": "R3.norm",
+  "title": "三维点 · 距离平方与梯度",
+  "note": "以当前坐标系原点为参考，X、Y、Z 采用相同长度单位。检查半平方距离的梯度，以及零距离的条件。",
+  "vars": [
+    "X",
+    "Y",
+    "Z"
+  ],
+  "let": {
+    "dist2": "X**2+Y**2+Z**2"
+  },
+  "claims": [
+    "diff(dist2/2,X)==X",
+    "diff(dist2/2,Y)==Y",
+    "diff(dist2/2,Z)==Z",
+    "dist2>=0",
+    "dist2!=0 or (X==0 and Y==0 and Z==0)"
+  ]
+}

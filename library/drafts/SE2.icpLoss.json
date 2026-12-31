@@ -1,0 +1,20 @@
+{
+  "id": "SE2.icpLoss",
+  "title": "二维 ICP · 点到线最小二乘梯度",
+  "note": "承接左扰动残差，验证单对应点的梯度等于 Jᵀr。固定法向和关联，不覆盖重匹配。",
+  "uses": [
+    "SE2.icp"
+  ],
+  "let": {
+    "loss": "res**2/2"
+  },
+  "assume": [
+    "ex==0",
+    "ey==0"
+  ],
+  "claims": [
+    "diff(loss,ex)==nx*res",
+    "diff(loss,ey)==ny*res",
+    "diff(loss,z)/2==jAngle*res"
+  ]
+}

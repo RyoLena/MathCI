@@ -1,0 +1,27 @@
+{
+  "id": "AGV.offsetJac",
+  "title": "Nav2 · 后轴偏移模型对速度输入的雅可比矩阵",
+  "note": "引用项目刚体方程。c、s 表示固定航向，输入为车体纵向速度 v 和角速度 w，输出为地图系速度。",
+  "uses": [
+    "M2.rigid"
+  ],
+  "vars": [
+    "dv",
+    "dw"
+  ],
+  "let": {
+    "jxv": "diff(dx,v)",
+    "jxw": "diff(dx,w)",
+    "jyv": "diff(dy,v)",
+    "jyw": "diff(dy,w)"
+  },
+  "claims": [
+    "jxv==c",
+    "jxw==-a*s",
+    "jyv==s",
+    "jyw==a*c",
+    "jxv*jyw-jxw*jyv==a",
+    "(v+dv)*c-a*(w+dw)*s-dx==jxv*dv+jxw*dw",
+    "(v+dv)*s+a*(w+dw)*c-dy==jyv*dv+jyw*dw"
+  ]
+}

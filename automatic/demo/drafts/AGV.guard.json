@@ -1,0 +1,8 @@
+{
+  "id": "AGV.guard",
+  "title": "控制分支",
+  "derivation": [
+    "guard_hold = v <= 0",
+    "guard_drive = v >= 0"
+  ]
+}

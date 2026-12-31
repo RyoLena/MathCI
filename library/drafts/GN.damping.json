@@ -1,0 +1,25 @@
+{
+  "id": "GN.damping",
+  "title": "阻尼最小二乘 · 正阻尼使单测距近似系统可逆",
+  "note": "采用 H+λI 且 λ>0。验证阻尼后的行列式和精确解。可逆只保证本次线性子问题可解。",
+  "uses": [
+    "GN.range"
+  ],
+  "vars": [
+    "lam"
+  ],
+  "let": {
+    "den": "lam+jx**2+jy**2",
+    "stepX": "-r*jx/den",
+    "stepY": "-r*jy/den"
+  },
+  "assume": [
+    "lam>0"
+  ],
+  "claims": [
+    "(h11+lam)*(h22+lam)-h12**2==lam*den",
+    "den>0",
+    "(h11+lam)*stepX+h12*stepY==-gx",
+    "h12*stepX+(h22+lam)*stepY==-gy"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "Series",
+  "title": "局部展开",
+  "derivation": [
+    "1/(1+x) = 1-x+x^2 + O(x^4)"
+  ],
+  "assume": [
+    "x > -1"
+  ]
+}

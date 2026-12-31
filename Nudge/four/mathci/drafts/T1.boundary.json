@@ -1,0 +1,31 @@
+{
+  "format": "mathci/2",
+  "id": "T1.boundary",
+  "title": "任意初始斜率的六项边界条件",
+  "steps": [
+    "y=y0+D*f+L*m*g",
+    "implies(u=0,y=y0 and p=m and q=0)",
+    "implies(u=1,y=y0+D and p=0 and q=0)",
+    "q*L^2=D*diff(diff(f,u),u)+m*L*diff(diff(g,u),u)"
+  ],
+  "vars": [
+    "y0",
+    "m",
+    "D",
+    "L",
+    "u"
+  ],
+  "assume": [
+    "L>0",
+    "0<=u<=1"
+  ],
+  "let": {
+    "f": "10*u^3-15*u^4+6*u^5",
+    "g": "u-6*u^3+8*u^4-3*u^5",
+    "c": "m*L",
+    "y": "y0+c*u+(10*D-6*c)*u^3+(-15*D+8*c)*u^4+(6*D-3*c)*u^5",
+    "p": "diff(y,u)/L",
+    "q": "diff(p,u)/L"
+  },
+  "note": ""
+}

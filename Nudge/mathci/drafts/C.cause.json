@@ -1,0 +1,12 @@
+{
+  "format": "mathci/2",
+  "id": "C.cause",
+  "title": "角减速上限放宽导致直线摇摆",
+  "vars": [],
+  "assume": [],
+  "let": {},
+  "steps": [
+    "unresolved(\"缺闭环模型和保持其余参数不变的对照数据\")"
+  ],
+  "note": ""
+}

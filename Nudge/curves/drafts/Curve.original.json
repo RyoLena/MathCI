@@ -1,0 +1,35 @@
+{
+  "format": "mathci/2",
+  "id": "Curve.original",
+  "title": "只提交完整边界与原估算式",
+  "vars": [],
+  "assume": [],
+  "let": {
+    "L": "1",
+    "D": "-0.60",
+    "m": "-0.212556562"
+  },
+  "curves": {
+    "f": {
+      "arg": "s",
+      "degree": 5,
+      "interval": [
+        "0",
+        "L"
+      ],
+      "start": [
+        "0",
+        "m",
+        "0"
+      ],
+      "end": [
+        "D",
+        "0",
+        "0"
+      ]
+    }
+  },
+  "steps": [
+    "approx(peak_abs(curvature(f)),5.774*abs(D)/L^2,0.005)"
+  ]
+}

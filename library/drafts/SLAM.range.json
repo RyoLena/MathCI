@@ -1,0 +1,32 @@
+{
+  "id": "SLAM.range",
+  "title": "测距定位 · 平方距离残差的梯度与 Hessian",
+  "note": "已知二维地标 (mx,my)，测距值 d。这里使用平方距离减 d² 作为残差，直接对原始距离建模要换公式。",
+  "vars": [
+    "x",
+    "y",
+    "mx",
+    "my",
+    "d"
+  ],
+  "let": {
+    "r": "(x-mx)**2+(y-my)**2-d**2",
+    "jx": "diff(r,x)",
+    "jy": "diff(r,y)",
+    "loss": "r**2/2",
+    "gx": "diff(loss,x)",
+    "gy": "diff(loss,y)"
+  },
+  "assume": [
+    "d>=0"
+  ],
+  "claims": [
+    "jx==2*(x-mx)",
+    "jy==2*(y-my)",
+    "gx==r*jx",
+    "gy==r*jy",
+    "diff(gx,x)==jx**2+2*r",
+    "diff(gx,y)==jx*jy",
+    "diff(gy,y)==jy**2+2*r"
+  ]
+}

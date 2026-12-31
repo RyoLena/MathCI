@@ -1,0 +1,28 @@
+{
+  "id": "SE2.compose",
+  "title": "二维刚体变换 · 位姿复合",
+  "note": "在已有 T_AB 的外侧再左乘 T_WA。验证 R_WB=R_WA R_AB 及 t_WB=R_WA t_AB+t_WA。",
+  "uses": [
+    "SE2.pose"
+  ],
+  "vars": [
+    "c2",
+    "s2",
+    "tx2",
+    "ty2"
+  ],
+  "let": {
+    "cc": "c2*c-s2*s",
+    "ss": "s2*c+c2*s",
+    "wx": "c2*tx-s2*ty+tx2",
+    "wy": "s2*tx+c2*ty+ty2"
+  },
+  "assume": [
+    "c2*c2+s2*s2==1"
+  ],
+  "claims": [
+    "cc**2+ss**2==1",
+    "c2*ax-s2*ay+tx2==cc*px-ss*py+wx",
+    "s2*ax+c2*ay+ty2==ss*px+cc*py+wy"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "SE2.rotate",
+  "title": "二维旋转 · 正交、行列式和长度不变",
+  "note": "逆时针主动旋转，c=cosθ，s=sinθ。平面向量按列表示。约束 c²+s²=1 保证 RᵀR=I。",
+  "vars": [
+    "c",
+    "s",
+    "px",
+    "py"
+  ],
+  "let": {
+    "rx": "c*px-s*py",
+    "ry": "s*px+c*py"
+  },
+  "assume": [
+    "c*c+s*s==1"
+  ],
+  "claims": [
+    "c*rx+s*ry==px",
+    "-s*rx+c*ry==py",
+    "rx**2+ry**2==px**2+py**2",
+    "c*(-s)+s*c==0",
+    "c*c-(-s)*s==1"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "Graph.schur",
+  "title": "图优化 · 消元与舒尔补正规方程",
+  "note": "二元对称系统 [a b; b d] [x y]ᵀ=[p q]ᵀ。消去 y，保留 x。先核对残差恒等式，d 非零即可，不预设整个系统可逆。",
+  "vars": [
+    "a",
+    "b",
+    "d",
+    "p",
+    "q",
+    "x",
+    "y"
+  ],
+  "let": {
+    "S": "a-b**2/d",
+    "rhs": "p-b*q/d",
+    "r1": "a*x+b*y-p",
+    "r2": "b*x+d*y-q",
+    "yBack": "(q-b*x)/d"
+  },
+  "assume": [
+    "d!=0"
+  ],
+  "claims": [
+    "S*x-rhs==r1-(b/d)*r2",
+    "b*x+d*yBack==q",
+    "a*x+b*yBack-p==S*x-rhs"
+  ]
+}

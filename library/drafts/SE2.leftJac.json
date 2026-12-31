@@ -1,0 +1,30 @@
+{
+  "id": "SE2.leftJac",
+  "title": "二维左扰动 · 点变换的雅可比矩阵",
+  "note": "扰动在目标系左乘，平移增量按目标系分量定义，z=tan(Δθ/2)。在 z=0 时 dz/dΔθ=1/2。角度导数为 (−ay,ax)。",
+  "uses": [
+    "SE2.pose"
+  ],
+  "vars": [
+    "z",
+    "ex",
+    "ey"
+  ],
+  "let": {
+    "cosZ": "(1-z*z)/(1+z*z)",
+    "sinZ": "2*z/(1+z*z)",
+    "lx": "cosZ*ax-sinZ*ay+ex",
+    "ly": "sinZ*ax+cosZ*ay+ey"
+  },
+  "assume": [
+    "z==0"
+  ],
+  "claims": [
+    "diff(lx,ex)==1",
+    "diff(lx,ey)==0",
+    "diff(ly,ex)==0",
+    "diff(ly,ey)==1",
+    "diff(lx,z)/2==-ay",
+    "diff(ly,z)/2==ax"
+  ]
+}

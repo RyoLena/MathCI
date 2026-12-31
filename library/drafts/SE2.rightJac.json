@@ -1,0 +1,32 @@
+{
+  "id": "SE2.rightJac",
+  "title": "二维右扰动 · 点变换的雅可比矩阵",
+  "note": "扰动在源坐标系右乘，平移增量使用源系分量。与左扰动比较，角度列只包含旋转后的点。",
+  "uses": [
+    "SE2.pose"
+  ],
+  "vars": [
+    "z",
+    "ex",
+    "ey"
+  ],
+  "let": {
+    "cosZ": "(1-z*z)/(1+z*z)",
+    "sinZ": "2*z/(1+z*z)",
+    "bx": "cosZ*px-sinZ*py+ex",
+    "by": "sinZ*px+cosZ*py+ey",
+    "qx": "c*bx-s*by+tx",
+    "qy": "s*bx+c*by+ty"
+  },
+  "assume": [
+    "z==0"
+  ],
+  "claims": [
+    "diff(qx,ex)==c",
+    "diff(qx,ey)==-s",
+    "diff(qy,ex)==s",
+    "diff(qy,ey)==c",
+    "diff(qx,z)/2==-ry",
+    "diff(qy,z)/2==rx"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "Jac.camera",
+  "title": "雅可比矩阵 · 针孔相机投影对三维点的偏导",
+  "note": "相机坐标 (X,Y,Z)，Z>0；焦距 fx、fy 和主点 cx、cy 使用像素单位。无畸变、无斜切。先求投影的 2×3 雅可比，再检查沿视线的尺度变化属于其零空间。",
+  "vars": [
+    "fx",
+    "fy",
+    "cx",
+    "cy"
+  ],
+  "assume": [
+    "Z>0",
+    "fx>0",
+    "fy>0"
+  ],
+  "let": {
+    "u": "fx*X/Z+cx",
+    "v": "fy*Y/Z+cy",
+    "ux": "diff(u,X)",
+    "uy": "diff(u,Y)",
+    "uz": "diff(u,Z)",
+    "vx": "diff(v,X)",
+    "vy": "diff(v,Y)",
+    "vz": "diff(v,Z)"
+  },
+  "claims": [
+    "ux==fx/Z",
+    "uy==0",
+    "uz==-fx*X/Z**2",
+    "vx==0",
+    "vy==fy/Z",
+    "vz==-fy*Y/Z**2",
+    "ux*X+uy*Y+uz*Z==0",
+    "vx*X+vy*Y+vz*Z==0"
+  ],
+  "uses": [
+    "R3.norm"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "format": "mathci/2",
+  "id": "T2.merge",
+  "title": "复用和释放按并列条件解释时可能重叠",
+  "steps": [
+    "not (safe=1 and free=1 and back=1)"
+  ],
+  "vars": [
+    "safe",
+    "free",
+    "back"
+  ],
+  "assume": [
+    "safe=0 or safe=1",
+    "free=0 or free=1",
+    "back=0 or back=1"
+  ],
+  "let": {},
+  "note": "有锁存时复用条件为 safe，释放条件为 free 且 back。需要声明优先级。"
+}

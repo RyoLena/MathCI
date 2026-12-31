@@ -1,0 +1,23 @@
+{
+  "id": "AGV.twist",
+  "title": "平面刚体 · 任意参考点的速度与逆变换",
+  "note": "平面刚体同一车体系，参考点从原点沿车头偏移 a、向左偏移 b，逆时针角速度为正。叉积给出 (−bω,aω)。",
+  "vars": [
+    "vx",
+    "vy",
+    "a",
+    "b",
+    "w"
+  ],
+  "let": {
+    "refX": "vx-b*w",
+    "refY": "vy+a*w"
+  },
+  "claims": [
+    "refX+b*w==vx",
+    "refY-a*w==vy",
+    "(refX-vx)*a+(refY-vy)*b==0",
+    "diff(refX,w)==-b",
+    "diff(refY,w)==a"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "KF.innovation",
+  "title": "创新检验 · 标量归一化创新平方的单位不变性",
+  "note": "将测量、观测系数、标准差以相同比例改变单位。创新平方除以创新方差的值保持不变。未作概率分布假设。",
+  "uses": [
+    "KF.information"
+  ],
+  "vars": [
+    "scale"
+  ],
+  "let": {
+    "innov": "z-H*mu",
+    "nis": "innov**2/S",
+    "scaledS": "(scale*H)**2*P+scale**2*R"
+  },
+  "assume": [
+    "scale>0"
+  ],
+  "claims": [
+    "scaledS==scale**2*S",
+    "nis==(scale*z-scale*H*mu)**2/scaledS",
+    "nis>=0"
+  ]
+}

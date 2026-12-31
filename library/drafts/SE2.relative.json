@@ -1,0 +1,32 @@
+{
+  "id": "SE2.relative",
+  "title": "二维相对位姿 · 里程计边的预测",
+  "note": "节点 i 和 j 在同一地图系下。将 j 的平移和方向表达在 i 系，再变回地图坐标，验证 Tᵢ⁻¹Tⱼ。",
+  "vars": [
+    "ci",
+    "si",
+    "xi",
+    "yi",
+    "cj",
+    "sj",
+    "xj",
+    "yj"
+  ],
+  "let": {
+    "relx": "ci*(xj-xi)+si*(yj-yi)",
+    "rely": "-si*(xj-xi)+ci*(yj-yi)",
+    "relc": "ci*cj+si*sj",
+    "rels": "ci*sj-si*cj"
+  },
+  "assume": [
+    "ci**2+si**2==1",
+    "cj**2+sj**2==1"
+  ],
+  "claims": [
+    "ci*relx-si*rely+xi==xj",
+    "si*relx+ci*rely+yi==yj",
+    "ci*relc-si*rels==cj",
+    "si*relc+ci*rels==sj",
+    "relc**2+rels**2==1"
+  ]
+}

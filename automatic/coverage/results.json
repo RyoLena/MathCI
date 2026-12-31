@@ -1,0 +1,4124 @@
+[
+  {
+    "target": "symmetric",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "A=[[1,2],[2,3]]"
+      ]
+    },
+    "overall": "UNKNOWN",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "symmetric",
+        "title": "对称矩阵",
+        "why": "方阵与转置是否一致",
+        "required": false,
+        "statement": "A=[[1,2],[2,3]]",
+        "claims": [
+          "(1)==(1)",
+          "(2)==(2)",
+          "(2)==(2)",
+          "(3)==(3)"
+        ],
+        "status": "VERIFIED",
+        "message": "4 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "symmetric",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "A=[[1,2],[0,3]]"
+      ]
+    },
+    "overall": "UNKNOWN",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "symmetric",
+        "title": "对称矩阵",
+        "why": "方阵与转置是否一致",
+        "required": false,
+        "statement": "A=[[1,2],[0,3]]",
+        "claims": [
+          "(1)==(1)",
+          "(2)==(0)",
+          "(0)==(2)",
+          "(3)==(3)"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "(2)==(0)",
+        "witness": {
+          "A_1_1": "1",
+          "A_1_2": "2",
+          "A_2_1": "0",
+          "A_2_2": "3"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "skew",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "hat=[[0,-1],[1,0]]"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "skew",
+        "title": "反对称矩阵",
+        "why": "叉乘矩阵应反对称",
+        "required": true,
+        "statement": "hat=[[0,-1],[1,0]]",
+        "claims": [
+          "(0)==(-(0))",
+          "(-(1))==(-(1))",
+          "(1)==(-(-(1)))",
+          "(0)==(-(0))"
+        ],
+        "status": "VERIFIED",
+        "message": "4 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "skew",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "hat=[[0,1],[1,0]]"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "skew",
+        "title": "反对称矩阵",
+        "why": "叉乘矩阵应反对称",
+        "required": true,
+        "statement": "hat=[[0,1],[1,0]]",
+        "claims": [
+          "(0)==(-(0))",
+          "(1)==(-(1))",
+          "(1)==(-(1))",
+          "(0)==(-(0))"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "(1)==(-(1))",
+        "witness": {
+          "hat_1_1": "0",
+          "hat_1_2": "1",
+          "hat_2_1": "1",
+          "hat_2_2": "0"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "pd",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "P=[[1,0],[0,2]]"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "pd",
+        "title": "严格正定",
+        "why": "协方差是否额外满足严格正定",
+        "required": false,
+        "statement": "P=[[1,0],[0,2]]",
+        "claims": [
+          "(1)==(1)",
+          "(0)==(0)",
+          "(0)==(0)",
+          "(2)==(2)",
+          "((propAux0)*(propAux0)+(propAux1)*(propAux1))==0 or ((propAux0)*((1)*(propAux0)+(0)*(propAux1))+(propAux1)*((0)*(propAux0)+(2)*(propAux1)))>0"
+        ],
+        "status": "VERIFIED",
+        "message": "5 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "pd",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "P=[[1,0],[0,0]]"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "pd",
+        "title": "严格正定",
+        "why": "协方差是否额外满足严格正定",
+        "required": false,
+        "statement": "P=[[1,0],[0,0]]",
+        "claims": [
+          "(1)==(1)",
+          "(0)==(0)",
+          "(0)==(0)",
+          "(0)==(0)",
+          "((propAux0)*(propAux0)+(propAux1)*(propAux1))==0 or ((propAux0)*((1)*(propAux0)+(0)*(propAux1))+(propAux1)*((0)*(propAux0)+(0)*(propAux1)))>0"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "((propAux0)*(propAux0)+(propAux1)*(propAux1))==0 or ((propAux0)*((1)*(propAux0)+(0)*(propAux1))+(propAux1)*((0)*(propAux0)+(0)*(propAux1)))>0",
+        "witness": {
+          "P_1_1": "1",
+          "P_1_2": "0",
+          "P_2_1": "0",
+          "P_2_2": "0",
+          "propAux0": "0",
+          "propAux1": "-1"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "psd",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "P=[[1,0],[0,0]]"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "psd",
+        "title": "半正定",
+        "why": "协方差矩阵应对称、半正定",
+        "required": true,
+        "statement": "P=[[1,0],[0,0]]",
+        "claims": [
+          "(1)==(1)",
+          "(0)==(0)",
+          "(0)==(0)",
+          "(0)==(0)",
+          "((propAux0)*((1)*(propAux0)+(0)*(propAux1))+(propAux1)*((0)*(propAux0)+(0)*(propAux1)))>=0"
+        ],
+        "status": "VERIFIED",
+        "message": "5 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "psd",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "P=[[1,0],[0,-1]]"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "psd",
+        "title": "半正定",
+        "why": "协方差矩阵应对称、半正定",
+        "required": true,
+        "statement": "P=[[1,0],[0,-1]]",
+        "claims": [
+          "(1)==(1)",
+          "(0)==(0)",
+          "(0)==(0)",
+          "(-(1))==(-(1))",
+          "((propAux0)*((1)*(propAux0)+(0)*(propAux1))+(propAux1)*((0)*(propAux0)+(-(1))*(propAux1)))>=0"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "((propAux0)*((1)*(propAux0)+(0)*(propAux1))+(propAux1)*((0)*(propAux0)+(-(1))*(propAux1)))>=0",
+        "witness": {
+          "P_1_1": "1",
+          "P_1_2": "0",
+          "P_2_1": "0",
+          "P_2_2": "-1",
+          "propAux0": "0",
+          "propAux1": "-1"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "orthogonal",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "A=[[0,1],[1,0]]"
+      ]
+    },
+    "overall": "UNKNOWN",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "orthogonal",
+        "title": "正交矩阵",
+        "why": "方阵列向量是否构成标准正交组",
+        "required": false,
+        "statement": "A=[[0,1],[1,0]]",
+        "claims": [
+          "((0)*(0)+(1)*(1))==(1)",
+          "((0)*(1)+(1)*(0))==(0)",
+          "((1)*(0)+(0)*(1))==(0)",
+          "((1)*(1)+(0)*(0))==(1)"
+        ],
+        "status": "VERIFIED",
+        "message": "4 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "orthogonal",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "A=[[0,2],[1,0]]"
+      ]
+    },
+    "overall": "UNKNOWN",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "orthogonal",
+        "title": "正交矩阵",
+        "why": "方阵列向量是否构成标准正交组",
+        "required": false,
+        "statement": "A=[[0,2],[1,0]]",
+        "claims": [
+          "((0)*(0)+(1)*(1))==(1)",
+          "((0)*(2)+(1)*(0))==(0)",
+          "((2)*(0)+(0)*(1))==(0)",
+          "((2)*(2)+(0)*(0))==(1)"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "((2)*(2)+(0)*(0))==(1)",
+        "witness": {
+          "A_1_1": "0",
+          "A_1_2": "2",
+          "A_2_1": "1",
+          "A_2_2": "0"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "rotation",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "R=[[0,-1],[1,0]]"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "rotation",
+        "title": "旋转矩阵 SO(2)/SO(3)",
+        "why": "旋转矩阵应正交且行列式为 +1",
+        "required": true,
+        "statement": "R=[[0,-1],[1,0]]",
+        "claims": [
+          "((0)*(0)+(1)*(1))==(1)",
+          "((0)*(-(1))+(1)*(0))==(0)",
+          "((-(1))*(0)+(0)*(1))==(0)",
+          "((-(1))*(-(1))+(0)*(0))==(1)",
+          "(1)*(0)*(0)+(-1)*(-(1))*(1)==1"
+        ],
+        "status": "VERIFIED",
+        "message": "5 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "rotation",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "R=[[0,1],[1,0]]"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "rotation",
+        "title": "旋转矩阵 SO(2)/SO(3)",
+        "why": "旋转矩阵应正交且行列式为 +1",
+        "required": true,
+        "statement": "R=[[0,1],[1,0]]",
+        "claims": [
+          "((0)*(0)+(1)*(1))==(1)",
+          "((0)*(1)+(1)*(0))==(0)",
+          "((1)*(0)+(0)*(1))==(0)",
+          "((1)*(1)+(0)*(0))==(1)",
+          "(1)*(0)*(0)+(-1)*(1)*(1)==1"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "(1)*(0)*(0)+(-1)*(1)*(1)==1",
+        "witness": {
+          "R_1_1": "0",
+          "R_1_2": "1",
+          "R_2_1": "1",
+          "R_2_2": "0"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "rigid",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "T=[[1,0,x],[0,1,y],[0,0,1]]"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "rigid",
+        "title": "齐次刚体变换 SE(2)/SE(3)",
+        "why": "齐次刚体变换应有正确末行及合法旋转块",
+        "required": true,
+        "statement": "T=[[1,0,x],[0,1,y],[0,0,1]]",
+        "claims": [
+          "(0)==(0)",
+          "(0)==(0)",
+          "(1)==(1)",
+          "((1)*(1)+(0)*(0))==(1)",
+          "((1)*(0)+(0)*(1))==(0)",
+          "((0)*(1)+(1)*(0))==(0)",
+          "((0)*(0)+(1)*(1))==(1)",
+          "(1)*(1)*(1)+(-1)*(0)*(0)==1"
+        ],
+        "status": "VERIFIED",
+        "message": "8 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "rigid",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "T=[[1,0,x],[0,1,y],[0,1,1]]"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "rigid",
+        "title": "齐次刚体变换 SE(2)/SE(3)",
+        "why": "齐次刚体变换应有正确末行及合法旋转块",
+        "required": true,
+        "statement": "T=[[1,0,x],[0,1,y],[0,1,1]]",
+        "claims": [
+          "(0)==(0)",
+          "(1)==(0)",
+          "(1)==(1)",
+          "((1)*(1)+(0)*(0))==(1)",
+          "((1)*(0)+(0)*(1))==(0)",
+          "((0)*(1)+(1)*(0))==(0)",
+          "((0)*(0)+(1)*(1))==(1)",
+          "(1)*(1)*(1)+(-1)*(0)*(0)==1"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "(1)==(0)",
+        "witness": {
+          "x": "0",
+          "y": "0",
+          "T_1_1": "1",
+          "T_1_2": "0",
+          "T_1_3": "0",
+          "T_2_1": "0",
+          "T_2_2": "1",
+          "T_2_3": "0",
+          "T_3_1": "0",
+          "T_3_2": "1",
+          "T_3_3": "1"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "inverse",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "A=[[2]]",
+        "A_inv=[[0.5]]"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "inverse",
+        "title": "矩阵互逆",
+        "why": "逆矩阵应满足两侧乘积均为单位阵",
+        "required": true,
+        "statement": "A_inv=[[0.5]]",
+        "claims": [
+          "((A_1_1)*(0.5))==(1)",
+          "((0.5)*(A_1_1))==(1)"
+        ],
+        "status": "VERIFIED",
+        "message": "2 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "inverse",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "A=[[2]]",
+        "A_inv=[[2]]"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "inverse",
+        "title": "矩阵互逆",
+        "why": "逆矩阵应满足两侧乘积均为单位阵",
+        "required": true,
+        "statement": "A_inv=[[2]]",
+        "claims": [
+          "((A_1_1)*(2))==(1)",
+          "((2)*(A_1_1))==(1)"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "((A_1_1)*(2))==(1)",
+        "witness": {
+          "A_1_1": "2",
+          "A_inv_1_1": "2"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "full_rank",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "h(x,y)=[x,y]"
+      ]
+    },
+    "overall": "UNKNOWN",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "full_rank",
+        "title": "满列秩与线性可辨识性",
+        "why": "参数到输出的雅可比是否处处满列秩",
+        "required": false,
+        "statement": "h(x,y)=[x,y]",
+        "claims": [
+          "((diff((x),x))*(propAux0)+(diff((x),y))*(propAux1))!=0 or ((diff((y),x))*(propAux0)+(diff((y),y))*(propAux1))!=0 or ((propAux0)*(propAux0)+(propAux1)*(propAux1))==0"
+        ],
+        "status": "VERIFIED",
+        "message": "1 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "full_rank",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "h(x,y)=[x,x]"
+      ]
+    },
+    "overall": "UNKNOWN",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "full_rank",
+        "title": "满列秩与线性可辨识性",
+        "why": "参数到输出的雅可比是否处处满列秩",
+        "required": false,
+        "statement": "h(x,y)=[x,x]",
+        "claims": [
+          "((diff((x),x))*(propAux0)+(diff((x),y))*(propAux1))!=0 or ((diff((x),x))*(propAux0)+(diff((x),y))*(propAux1))!=0 or ((propAux0)*(propAux0)+(propAux1)*(propAux1))==0"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "((diff((x),x))*(propAux0)+(diff((x),y))*(propAux1))!=0 or ((diff((x),x))*(propAux0)+(diff((x),y))*(propAux1))!=0 or ((propAux0)*(propAux0)+(propAux1)*(propAux1))==0",
+        "witness": {
+          "x": "0",
+          "y": "0",
+          "h_1": "0",
+          "h_2": "0",
+          "propAux0": "0",
+          "propAux1": "-1"
+        },
+        "reason": "counterexample",
+        "detail": "存在满足前提且使结论为假的输入。反例输入 x=0, y=0"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "null",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "A=[[1,-1]]",
+        "null_vector=[1,1]"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "null",
+        "title": "给定零空间方向",
+        "why": "检查候选不可观方向非零且被矩阵映为零",
+        "required": true,
+        "statement": "A=[[1,-1]]；null_vector=[1,1]",
+        "claims": [
+          "((null_vector_1)*(null_vector_1)+(null_vector_2)*(null_vector_2))>0",
+          "(1)*(null_vector_1)+(-(1))*(null_vector_2)==0"
+        ],
+        "status": "VERIFIED",
+        "message": "2 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "null",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "A=[[1,-1]]",
+        "null_vector=[0,0]"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "null",
+        "title": "给定零空间方向",
+        "why": "检查候选不可观方向非零且被矩阵映为零",
+        "required": true,
+        "statement": "A=[[1,-1]]；null_vector=[0,0]",
+        "claims": [
+          "((null_vector_1)*(null_vector_1)+(null_vector_2)*(null_vector_2))>0",
+          "(1)*(null_vector_1)+(-(1))*(null_vector_2)==0"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "((null_vector_1)*(null_vector_1)+(null_vector_2)*(null_vector_2))>0",
+        "witness": {
+          "A_1_1": "1",
+          "A_1_2": "-1",
+          "null_vector_1": "0",
+          "null_vector_2": "0"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "covariance",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "P=[[2]]",
+        "F=[[2]]",
+        "Q=[[1]]",
+        "P_next=F@P@F.T+Q"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "covariance",
+        "title": "线性协方差传播 FPFᵀ+Q",
+        "why": "线性预测的协方差传播，假设过程噪声不相关",
+        "required": true,
+        "statement": "P_next=F@P@F.T+Q",
+        "claims": [
+          "((((F_1_1)*(P_1_1))*(F_1_1))+(Q_1_1))==((((F_1_1)*(P_1_1))*(F_1_1))+(Q_1_1))"
+        ],
+        "status": "VERIFIED",
+        "message": "1 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "covariance",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "P=[[2]]",
+        "F=[[2]]",
+        "Q=[[1]]",
+        "P_next=F@P@F.T"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "covariance",
+        "title": "线性协方差传播 FPFᵀ+Q",
+        "why": "线性预测的协方差传播，假设过程噪声不相关",
+        "required": true,
+        "statement": "P_next=F@P@F.T",
+        "claims": [
+          "(((F_1_1)*(P_1_1))*(F_1_1))==((((F_1_1)*(P_1_1))*(F_1_1))+(Q_1_1))"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "(((F_1_1)*(P_1_1))*(F_1_1))==((((F_1_1)*(P_1_1))*(F_1_1))+(Q_1_1))",
+        "witness": {
+          "P_1_1": "2",
+          "F_1_1": "2",
+          "Q_1_1": "1",
+          "P_next_1_1": "8"
+        },
+        "reason": "counterexample",
+        "detail": "等式左边为 8，右边为 9"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "joseph",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "P=[[1]]",
+        "H=[[1]]",
+        "R=[[1]]",
+        "K=[[0.5]]",
+        "P_post=[[0.5]]"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "joseph",
+        "title": "Joseph 协方差更新",
+        "why": "线性观测更新，与 Joseph 形式对照",
+        "required": true,
+        "statement": "P_post=[[0.5]]",
+        "claims": [
+          "(0.5)==(((((1)-((K_1_1)*(H_1_1)))*(P_1_1))*((1)-((K_1_1)*(H_1_1))))+(((K_1_1)*(R_1_1))*(K_1_1)))"
+        ],
+        "status": "VERIFIED",
+        "message": "1 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "joseph",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "P=[[1]]",
+        "H=[[1]]",
+        "R=[[1]]",
+        "K=[[0.5]]",
+        "P_post=[[0.25]]"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "joseph",
+        "title": "Joseph 协方差更新",
+        "why": "线性观测更新，与 Joseph 形式对照",
+        "required": true,
+        "statement": "P_post=[[0.25]]",
+        "claims": [
+          "(0.25)==(((((1)-((K_1_1)*(H_1_1)))*(P_1_1))*((1)-((K_1_1)*(H_1_1))))+(((K_1_1)*(R_1_1))*(K_1_1)))"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "(0.25)==(((((1)-((K_1_1)*(H_1_1)))*(P_1_1))*((1)-((K_1_1)*(H_1_1))))+(((K_1_1)*(R_1_1))*(K_1_1)))",
+        "witness": {
+          "P_1_1": "1",
+          "H_1_1": "1",
+          "R_1_1": "1",
+          "K_1_1": "1/2",
+          "P_post_1_1": "1/4"
+        },
+        "reason": "counterexample",
+        "detail": "等式左边为 1/4，右边为 1/2"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "normal",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "r(x)=[x,2*x]",
+        "J=[[1],[2]]",
+        "H=[[5]]"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "normal",
+        "title": "高斯牛顿矩阵 JᵀJ",
+        "why": "残差模型的高斯牛顿近似 JᵀJ，区别于精确二阶导",
+        "required": true,
+        "statement": "H=[[5]]",
+        "claims": [
+          "(5)==((diff((x),x))*(diff((x),x))+(diff(((2)*(x)),x))*(diff(((2)*(x)),x)))"
+        ],
+        "status": "VERIFIED",
+        "message": "1 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "normal",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "r(x)=[x,2*x]",
+        "J=[[1],[2]]",
+        "H=[[4]]"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "normal",
+        "title": "高斯牛顿矩阵 JᵀJ",
+        "why": "残差模型的高斯牛顿近似 JᵀJ，区别于精确二阶导",
+        "required": true,
+        "statement": "H=[[4]]",
+        "claims": [
+          "(4)==((diff((x),x))*(diff((x),x))+(diff(((2)*(x)),x))*(diff(((2)*(x)),x)))"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "(4)==((diff((x),x))*(diff((x),x))+(diff(((2)*(x)),x))*(diff(((2)*(x)),x)))",
+        "witness": {
+          "x": "0",
+          "r_1": "0",
+          "r_2": "0",
+          "J_1_1": "1",
+          "J_2_1": "2",
+          "H_1_1": "4"
+        },
+        "reason": "counterexample",
+        "detail": "等式左边为 4，右边为 5"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "jacobian",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "r(x)=x*x",
+        "J=[[2*x]]"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "jacobian",
+        "title": "雅可比与梯度",
+        "why": "对 r 按参数声明顺序逐分量求导并核对",
+        "required": true,
+        "statement": "J=[[2*x]]",
+        "claims": [
+          "((2)*(x))==(diff(((x)*(x)),x))"
+        ],
+        "status": "VERIFIED",
+        "message": "1 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "jacobian",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "r(x)=x*x",
+        "J=[[-2*x]]"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "jacobian",
+        "title": "雅可比与梯度",
+        "why": "对 r 按参数声明顺序逐分量求导并核对",
+        "required": true,
+        "statement": "J=[[-2*x]]",
+        "claims": [
+          "((-(2))*(x))==(diff(((x)*(x)),x))"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "((-(2))*(x))==(diff(((x)*(x)),x))",
+        "witness": {
+          "x": "1",
+          "r": "1",
+          "J_1_1": "-2"
+        },
+        "reason": "counterexample",
+        "detail": "提交分量为 -2，独立求导为 2"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "hessian",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "cost(x)=x*x",
+        "H=[[2]]"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "hessian",
+        "title": "海森矩阵",
+        "why": "对标量目标自动求二阶导数",
+        "required": true,
+        "statement": "H=[[2]]",
+        "claims": [
+          "(2)==(diff(diff(((x)*(x)),x),x))"
+        ],
+        "status": "VERIFIED",
+        "message": "1 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "hessian",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "cost(x)=x*x",
+        "H=[[1]]"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "hessian",
+        "title": "海森矩阵",
+        "why": "对标量目标自动求二阶导数",
+        "required": true,
+        "statement": "H=[[1]]",
+        "claims": [
+          "(1)==(diff(diff(((x)*(x)),x),x))"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "(1)==(diff(diff(((x)*(x)),x),x))",
+        "witness": {
+          "x": "0",
+          "cost": "0",
+          "H_1_1": "1"
+        },
+        "reason": "counterexample",
+        "detail": "等式左边为 1，右边为 2"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "convex",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "g(x)=x*x"
+      ]
+    },
+    "overall": "UNKNOWN",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "convex",
+        "title": "海森矩阵半正定",
+        "why": "目标函数的海森矩阵是否半正定",
+        "required": false,
+        "statement": "g(x)=x*x",
+        "claims": [
+          "(diff(diff(((x)*(x)),x),x))==(diff(diff(((x)*(x)),x),x))",
+          "((propAux0)*((diff(diff(((x)*(x)),x),x))*(propAux0)))>=0"
+        ],
+        "status": "VERIFIED",
+        "message": "2 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "convex",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "g(x)=-x*x"
+      ]
+    },
+    "overall": "UNKNOWN",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "convex",
+        "title": "海森矩阵半正定",
+        "why": "目标函数的海森矩阵是否半正定",
+        "required": false,
+        "statement": "g(x)=-x*x",
+        "claims": [
+          "(diff(diff(((-(x))*(x)),x),x))==(diff(diff(((-(x))*(x)),x),x))",
+          "((propAux0)*((diff(diff(((-(x))*(x)),x),x))*(propAux0)))>=0"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "((propAux0)*((diff(diff(((-(x))*(x)),x),x))*(propAux0)))>=0",
+        "witness": {
+          "x": "0",
+          "g": "0",
+          "propAux0": "1"
+        },
+        "reason": "counterexample",
+        "detail": "存在满足前提且使结论为假的输入。反例输入 x=0"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "taylor",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "假设 x>-1",
+        "1/(1+x)=1-x+O(x^2)"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "taylor",
+        "title": "指定点的余项阶数",
+        "why": "从大 O 余项提取阶数，逐项检查零点导数",
+        "required": true,
+        "statement": "1/(1+x)=1-x+O(x^2)",
+        "claims": [
+          "(((1)/((1)+(x)))-((1)-(x)))==0",
+          "(diff((((1)/((1)+(x)))-((1)-(x))),x))==0"
+        ],
+        "status": "VERIFIED",
+        "message": "2 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "taylor",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "假设 x>-1",
+        "1/(1+x)=1-x+O(x^3)"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "taylor",
+        "title": "指定点的余项阶数",
+        "why": "从大 O 余项提取阶数，逐项检查零点导数",
+        "required": true,
+        "statement": "1/(1+x)=1-x+O(x^3)",
+        "claims": [
+          "(((1)/((1)+(x)))-((1)-(x)))==0",
+          "(diff((((1)/((1)+(x)))-((1)-(x))),x))==0",
+          "(diff((diff((((1)/((1)+(x)))-((1)-(x))),x)),x))==0"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "(diff((diff((((1)/((1)+(x)))-((1)-(x))),x)),x))==0",
+        "witness": {
+          "x": "0"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "monotone",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "g(x)=x^3"
+      ]
+    },
+    "overall": "UNKNOWN",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "monotone",
+        "title": "非负一阶导数",
+        "why": "标量函数的一阶导数是否非负",
+        "required": false,
+        "statement": "g(x)=x^3",
+        "claims": [
+          "diff(((x)**(3)),x)>=0"
+        ],
+        "status": "VERIFIED",
+        "message": "1 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "monotone",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "g(x)=x^2"
+      ]
+    },
+    "overall": "UNKNOWN",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "monotone",
+        "title": "非负一阶导数",
+        "why": "标量函数的一阶导数是否非负",
+        "required": false,
+        "statement": "g(x)=x^2",
+        "claims": [
+          "diff(((x)**(2)),x)>=0"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "diff(((x)**(2)),x)>=0",
+        "witness": {
+          "x": "-1",
+          "g": "1"
+        },
+        "reason": "counterexample",
+        "detail": "存在满足前提且使结论为假的输入。反例输入 x=-1"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "domain",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "z=1/(x*x+1)"
+      ]
+    },
+    "overall": "UNKNOWN",
+    "checks": [
+      {
+        "level": "L1",
+        "kind": "domain",
+        "title": "实数定义域",
+        "why": "检查输入域和定义是否合法",
+        "required": true,
+        "statement": "前提和定义",
+        "claims": [],
+        "status": "VERIFIED",
+        "message": "在给定前提下有可行输入，定义的分母和限幅区间有效"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "domain",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "z=1/x"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L1",
+        "kind": "domain",
+        "title": "实数定义域",
+        "why": "检查输入域和定义是否合法",
+        "required": true,
+        "statement": "前提和定义",
+        "claims": [],
+        "status": "FAILED",
+        "message": "定义域不完整或限幅区间无效：x",
+        "witness": {
+          "x": "0",
+          "z": "0"
+        },
+        "reason": "domain",
+        "condition": "x != 0",
+        "detail": "定义域不完整或限幅区间无效：x。需要满足 x != 0"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "range",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "u_min=-1",
+        "u_max=1",
+        "u=clip(y,-1,1)"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "range",
+        "title": "值域上下界",
+        "why": "由同名上下界检查输出范围",
+        "required": true,
+        "statement": "u=clip(y,-1,1)",
+        "claims": [
+          "(u_min)<=(u)<=(u_max)"
+        ],
+        "status": "VERIFIED",
+        "message": "1 条结论的否定均不可满足"
+      },
+      {
+        "level": "L2",
+        "kind": "range",
+        "title": "值域上下界",
+        "why": "从限幅表达式提取输出范围",
+        "required": true,
+        "statement": "u=clip(y,-1,1)",
+        "claims": [
+          "(-(1))<=(u)<=(1)"
+        ],
+        "status": "VERIFIED",
+        "message": "1 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "range",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "u_min=-1",
+        "u_max=1",
+        "u=clip(y,-1,2)"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "range",
+        "title": "值域上下界",
+        "why": "由同名上下界检查输出范围",
+        "required": true,
+        "statement": "u=clip(y,-1,2)",
+        "claims": [
+          "(u_min)<=(u)<=(u_max)"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "(u_min)<=(u)<=(u_max)",
+        "witness": {
+          "y": "3",
+          "u_min": "-1",
+          "u_max": "1",
+          "u": "2"
+        },
+        "reason": "counterexample"
+      },
+      {
+        "level": "L2",
+        "kind": "range",
+        "title": "值域上下界",
+        "why": "从限幅表达式提取输出范围",
+        "required": true,
+        "statement": "u=clip(y,-1,2)",
+        "claims": [
+          "(-(1))<=(u)<=(2)"
+        ],
+        "status": "VERIFIED",
+        "message": "1 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "nonnegative",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "variance=x*x"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "nonnegative",
+        "title": "非负性",
+        "why": "方差、误差平方或距离的非负性",
+        "required": true,
+        "statement": "variance=x*x",
+        "claims": [
+          "((x)*(x))>=0"
+        ],
+        "status": "VERIFIED",
+        "message": "1 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "nonnegative",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "variance=x"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "nonnegative",
+        "title": "非负性",
+        "why": "方差、误差平方或距离的非负性",
+        "required": true,
+        "statement": "variance=x",
+        "claims": [
+          "(x)>=0"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "(x)>=0",
+        "witness": {
+          "x": "-1",
+          "variance": "-1"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "bounded_rate",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "dt=1",
+        "rate_max=2",
+        "x_next=x+2"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "bounded_rate",
+        "title": "离散变化率界",
+        "why": "比较离散更新与标称双向变化率界，需核实加减速是否相同",
+        "required": true,
+        "statement": "x_next=x+2",
+        "claims": [
+          "(dt)>0",
+          "(rate_max)>=0",
+          "abs((x_next)-(x))<=(rate_max)*(dt)"
+        ],
+        "status": "VERIFIED",
+        "message": "3 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "bounded_rate",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "dt=1",
+        "rate_max=2",
+        "x_next=x+3"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "bounded_rate",
+        "title": "离散变化率界",
+        "why": "比较离散更新与标称双向变化率界，需核实加减速是否相同",
+        "required": true,
+        "statement": "x_next=x+3",
+        "claims": [
+          "(dt)>0",
+          "(rate_max)>=0",
+          "abs((x_next)-(x))<=(rate_max)*(dt)"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "abs((x_next)-(x))<=(rate_max)*(dt)",
+        "witness": {
+          "x": "0",
+          "dt": "1",
+          "rate_max": "2",
+          "x_next": "3"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "invariant",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "假设 -1<=x<=1",
+        "x_next=x/2"
+      ]
+    },
+    "overall": "UNKNOWN",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "invariant",
+        "title": "一步后仍在区间内",
+        "why": "根据输入区间检查递推后是否越界",
+        "required": false,
+        "statement": "x_next=x/2",
+        "claims": [
+          "(-1)<=(x_next)<=(1)"
+        ],
+        "status": "VERIFIED",
+        "message": "1 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "invariant",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "假设 -1<=x<=1",
+        "x_next=2*x"
+      ]
+    },
+    "overall": "UNKNOWN",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "invariant",
+        "title": "一步后仍在区间内",
+        "why": "根据输入区间检查递推后是否越界",
+        "required": false,
+        "statement": "x_next=2*x",
+        "claims": [
+          "(-1)<=(x_next)<=(1)"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "(-1)<=(x_next)<=(1)",
+        "witness": {
+          "x": "3/4",
+          "x_next": "3/2"
+        },
+        "reason": "counterexample",
+        "detail": "存在满足前提且使结论为假的输入。反例输入 x=3/4"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "contraction",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "e_next=e/2"
+      ]
+    },
+    "overall": "UNKNOWN",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "contraction",
+        "title": "相对原点严格收缩",
+        "why": "检查一步更新是否向零收缩",
+        "required": false,
+        "statement": "e_next=e/2",
+        "claims": [
+          "(e)!=0 or (e_next)==0",
+          "(e)==0 or abs((e_next))<abs((e))"
+        ],
+        "status": "VERIFIED",
+        "message": "2 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "contraction",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "e_next=-e"
+      ]
+    },
+    "overall": "UNKNOWN",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "contraction",
+        "title": "相对原点严格收缩",
+        "why": "检查一步更新是否向零收缩",
+        "required": false,
+        "statement": "e_next=-e",
+        "claims": [
+          "(e)!=0 or (e_next)==0",
+          "(e)==0 or abs((e_next))<abs((e))"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "(e)==0 or abs((e_next))<abs((e))",
+        "witness": {
+          "e": "-1",
+          "e_next": "1"
+        },
+        "reason": "counterexample",
+        "detail": "存在满足前提且使结论为假的输入。反例输入 e=-1"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "injective",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "g(x)=x^3"
+      ]
+    },
+    "overall": "UNKNOWN",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "injective",
+        "title": "参数反演唯一性",
+        "why": "同一观测能否由不同参数产生",
+        "required": false,
+        "statement": "g(x)=x^3",
+        "claims": [
+          "((x)**(3))!=((propAux0)**(3)) or (x==propAux0)"
+        ],
+        "status": "VERIFIED",
+        "message": "1 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "injective",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "g(x)=x^2"
+      ]
+    },
+    "overall": "UNKNOWN",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "injective",
+        "title": "参数反演唯一性",
+        "why": "同一观测能否由不同参数产生",
+        "required": false,
+        "statement": "g(x)=x^2",
+        "claims": [
+          "((x)**(2))!=((propAux0)**(2)) or (x==propAux0)"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "((x)**(2))!=((propAux0)**(2)) or (x==propAux0)",
+        "witness": {
+          "x": "1",
+          "propAux0": "-1"
+        },
+        "reason": "counterexample",
+        "detail": "相同输出下的两组参数　x 为 1 和 -1。反例输入 x=1"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "unit",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "quaternion=[1,0,0,0]"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "unit",
+        "title": "单位向量或单位四元数",
+        "why": "作为姿态使用的四元数应满足单位模",
+        "required": true,
+        "statement": "quaternion=[1,0,0,0]",
+        "claims": [
+          "(1)*(1)+(0)*(0)+(0)*(0)+(0)*(0)==1"
+        ],
+        "status": "VERIFIED",
+        "message": "1 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "unit",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "quaternion=[1,0,0,1]"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "unit",
+        "title": "单位向量或单位四元数",
+        "why": "作为姿态使用的四元数应满足单位模",
+        "required": true,
+        "statement": "quaternion=[1,0,0,1]",
+        "claims": [
+          "(1)*(1)+(0)*(0)+(0)*(0)+(1)*(1)==1"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "(1)*(1)+(0)*(0)+(0)*(0)+(1)*(1)==1",
+        "witness": {
+          "quaternion_1": "1",
+          "quaternion_2": "0",
+          "quaternion_3": "0",
+          "quaternion_4": "1"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "norm",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "R=[[0,1],[-1,0]]",
+        "u=[x,y]",
+        "out=R@u"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "norm",
+        "title": "模长守恒",
+        "why": "检查矩阵作用是否保持向量模长",
+        "required": false,
+        "statement": "out=R@u",
+        "claims": [
+          "((R_1_1)*(u_1)+(R_1_2)*(u_2))*((R_1_1)*(u_1)+(R_1_2)*(u_2))+((R_2_1)*(u_1)+(R_2_2)*(u_2))*((R_2_1)*(u_1)+(R_2_2)*(u_2))==(u_1)*(u_1)+(u_2)*(u_2)"
+        ],
+        "status": "VERIFIED",
+        "message": "1 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "norm",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "R=[[0,1],[-1,0]]",
+        "u=[x,y]",
+        "out=2*(R@u)"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "norm",
+        "title": "模长守恒",
+        "why": "检查矩阵作用是否保持向量模长",
+        "required": false,
+        "statement": "out=2*(R@u)",
+        "claims": [
+          "((2)*((R_1_1)*(u_1)+(R_1_2)*(u_2)))*((2)*((R_1_1)*(u_1)+(R_1_2)*(u_2)))+((2)*((R_2_1)*(u_1)+(R_2_2)*(u_2)))*((2)*((R_2_1)*(u_1)+(R_2_2)*(u_2)))==(u_1)*(u_1)+(u_2)*(u_2)"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "((2)*((R_1_1)*(u_1)+(R_1_2)*(u_2)))*((2)*((R_1_1)*(u_1)+(R_1_2)*(u_2)))+((2)*((R_2_1)*(u_1)+(R_2_2)*(u_2)))*((2)*((R_2_1)*(u_1)+(R_2_2)*(u_2)))==(u_1)*(u_1)+(u_2)*(u_2)",
+        "witness": {
+          "x": "-1",
+          "y": "0",
+          "R_1_1": "0",
+          "R_1_2": "1",
+          "R_2_1": "-1",
+          "R_2_2": "0",
+          "u_1": "-1",
+          "u_2": "0",
+          "out_1": "0",
+          "out_2": "2"
+        },
+        "reason": "counterexample",
+        "detail": "存在满足前提且使结论为假的输入。反例输入 x=-1, y=0"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "simplex",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "weights=[0.25,0.75]"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "simplex",
+        "title": "归一化非负权重",
+        "why": "归一化概率应非负且总和为 1",
+        "required": true,
+        "statement": "weights=[0.25,0.75]",
+        "claims": [
+          "(0.25)>=0",
+          "(0.75)>=0",
+          "(0.25)+(0.75)==1"
+        ],
+        "status": "VERIFIED",
+        "message": "3 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "simplex",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "weights=[0.25,0.8]"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "simplex",
+        "title": "归一化非负权重",
+        "why": "归一化概率应非负且总和为 1",
+        "required": true,
+        "statement": "weights=[0.25,0.8]",
+        "claims": [
+          "(0.25)>=0",
+          "(0.8)>=0",
+          "(0.25)+(0.8)==1"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "(0.25)+(0.8)==1",
+        "witness": {
+          "weights_1": "1/4",
+          "weights_2": "4/5"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "ess",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "weights=[0.5,0.5]",
+        "ESS=2"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "ess",
+        "title": "有效样本量公式与界",
+        "why": "由归一化权重复核有效样本量及上下界",
+        "required": true,
+        "statement": "ESS=2",
+        "claims": [
+          "(weights_1)>=0",
+          "(weights_2)>=0",
+          "(weights_1)+(weights_2)==1",
+          "(ESS)*((weights_1)*(weights_1)+(weights_2)*(weights_2))==1",
+          "1<=(ESS)<=2"
+        ],
+        "status": "VERIFIED",
+        "message": "5 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "ess",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "weights=[0.5,0.5]",
+        "ESS=1"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "ess",
+        "title": "有效样本量公式与界",
+        "why": "由归一化权重复核有效样本量及上下界",
+        "required": true,
+        "statement": "ESS=1",
+        "claims": [
+          "(weights_1)>=0",
+          "(weights_2)>=0",
+          "(weights_1)+(weights_2)==1",
+          "(ESS)*((weights_1)*(weights_1)+(weights_2)*(weights_2))==1",
+          "1<=(ESS)<=2"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "(ESS)*((weights_1)*(weights_1)+(weights_2)*(weights_2))==1",
+        "witness": {
+          "weights_1": "1/2",
+          "weights_2": "1/2",
+          "ESS": "1"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "twist",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "refX=vx-b*w",
+        "refY=vy+a*w"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "twist",
+        "title": "平面刚体偏移速度",
+        "why": "任意平面刚体点满足速度平移公式",
+        "required": true,
+        "statement": "refX=vx-b*w",
+        "claims": [
+          "(refX)==(vx)-(b)*(w)",
+          "(refY)==(vy)+(a)*(w)"
+        ],
+        "status": "VERIFIED",
+        "message": "2 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "twist",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "refX=vx-b*w",
+        "refY=vy-a*w"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "twist",
+        "title": "平面刚体偏移速度",
+        "why": "任意平面刚体点满足速度平移公式",
+        "required": true,
+        "statement": "refX=vx-b*w",
+        "claims": [
+          "(refX)==(vx)-(b)*(w)",
+          "(refY)==(vy)+(a)*(w)"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "(refY)==(vy)+(a)*(w)",
+        "witness": {
+          "vx": "0",
+          "b": "0",
+          "w": "1",
+          "vy": "0",
+          "a": "1",
+          "refX": "0",
+          "refY": "-1"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "diff_drive",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "track=2",
+        "forward=(left+right)/2",
+        "omega=(right-left)/track"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "diff_drive",
+        "title": "差速底盘轮速一致性",
+        "why": "轮速应能从差速运动学反推",
+        "required": true,
+        "statement": "forward=(left+right)/2",
+        "claims": [
+          "(track)>0",
+          "2*(forward)==(left)+(right)",
+          "(track)*(omega)==(right)-(left)"
+        ],
+        "status": "VERIFIED",
+        "message": "3 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "diff_drive",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "track=2",
+        "forward=(left+right)/2",
+        "omega=(left-right)/track"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "diff_drive",
+        "title": "差速底盘轮速一致性",
+        "why": "轮速应能从差速运动学反推",
+        "required": true,
+        "statement": "forward=(left+right)/2",
+        "claims": [
+          "(track)>0",
+          "2*(forward)==(left)+(right)",
+          "(track)*(omega)==(right)-(left)"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "(track)*(omega)==(right)-(left)",
+        "witness": {
+          "left": "1/2",
+          "right": "0",
+          "track": "2",
+          "forward": "1/4",
+          "omega": "1/4"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "ackermann",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "阿克曼",
+      "derivation": [
+        "L=2",
+        "omega=v*t/L"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "ackermann",
+        "title": "单轨无侧滑约束",
+        "why": "单轨模型，t 表示转角正切",
+        "required": true,
+        "statement": "omega=v*t/L",
+        "claims": [
+          "(L)>0",
+          "(L)*(omega)==(v)*(t)"
+        ],
+        "status": "VERIFIED",
+        "message": "2 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "ackermann",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "阿克曼",
+      "derivation": [
+        "L=2",
+        "omega=-v*t/L"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "ackermann",
+        "title": "单轨无侧滑约束",
+        "why": "单轨模型，t 表示转角正切",
+        "required": true,
+        "statement": "omega=-v*t/L",
+        "claims": [
+          "(L)>0",
+          "(L)*(omega)==(v)*(t)"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "(L)*(omega)==(v)*(t)",
+        "witness": {
+          "v": "1",
+          "t": "1",
+          "L": "2",
+          "omega": "-1/2"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "curvature",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "Rmin=2",
+        "w=v/2"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "curvature",
+        "title": "最小转弯半径约束",
+        "why": "输出角速度应受速度和最小转弯半径共同限制",
+        "required": true,
+        "statement": "w=v/2",
+        "claims": [
+          "(Rmin)>0",
+          "(Rmin)*abs((w))<=abs((v))"
+        ],
+        "status": "VERIFIED",
+        "message": "2 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "curvature",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "Rmin=2",
+        "w=v"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "curvature",
+        "title": "最小转弯半径约束",
+        "why": "输出角速度应受速度和最小转弯半径共同限制",
+        "required": true,
+        "statement": "w=v",
+        "claims": [
+          "(Rmin)>0",
+          "(Rmin)*abs((w))<=abs((v))"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "(Rmin)*abs((w))<=abs((v))",
+        "witness": {
+          "v": "-1",
+          "Rmin": "2",
+          "w": "-1"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "euler",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "欧拉积分",
+      "derivation": [
+        "dt=1",
+        "c=1",
+        "s=0",
+        "dx=v*dt",
+        "dy=a*w*dt",
+        "dtheta=w*dt"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "euler",
+        "title": "平面刚体步首欧拉积分",
+        "why": "检查步首速度积分和偏移点旋转贡献",
+        "required": true,
+        "statement": "dx=v*dt",
+        "claims": [
+          "(dt)>0",
+          "(c)**2+(s)**2==1",
+          "(dx)==((v)*(c)-(a)*(w)*(s))*(dt)",
+          "(dy)==((v)*(s)+(a)*(w)*(c))*(dt)",
+          "(dtheta)==(w)*(dt)"
+        ],
+        "status": "VERIFIED",
+        "message": "5 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "euler",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "欧拉积分",
+      "derivation": [
+        "dt=1",
+        "c=1",
+        "s=0",
+        "dx=v*dt",
+        "dy=a*w*dt",
+        "dtheta=2*w*dt"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "euler",
+        "title": "平面刚体步首欧拉积分",
+        "why": "检查步首速度积分和偏移点旋转贡献",
+        "required": true,
+        "statement": "dx=v*dt",
+        "claims": [
+          "(dt)>0",
+          "(c)**2+(s)**2==1",
+          "(dx)==((v)*(c)-(a)*(w)*(s))*(dt)",
+          "(dy)==((v)*(s)+(a)*(w)*(c))*(dt)",
+          "(dtheta)==(w)*(dt)"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "(dtheta)==(w)*(dt)",
+        "witness": {
+          "v": "0",
+          "a": "0",
+          "w": "1",
+          "dt": "1",
+          "c": "1",
+          "s": "0",
+          "dx": "0",
+          "dy": "0",
+          "dtheta": "2"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "projection",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "假设 Z>0",
+        "fx=1",
+        "fy=1",
+        "u=X/Z+cx",
+        "v=Y/Z+cy"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "projection",
+        "title": "针孔重投影",
+        "why": "无畸变针孔投影与可见深度",
+        "required": true,
+        "statement": "u=X/Z+cx",
+        "claims": [
+          "(Z)>0",
+          "(fx)>0",
+          "(fy)>0",
+          "((u)-(cx))*(Z)==(fx)*(X)",
+          "((v)-(cy))*(Z)==(fy)*(Y)"
+        ],
+        "status": "VERIFIED",
+        "message": "4 条结论的否定均不可满足",
+        "given": [
+          "(Z)>0"
+        ]
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "projection",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "假设 Z>0",
+        "fx=1",
+        "fy=1",
+        "u=X/Z+cx",
+        "v=Y/Z-cy"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "projection",
+        "title": "针孔重投影",
+        "why": "无畸变针孔投影与可见深度",
+        "required": true,
+        "statement": "u=X/Z+cx",
+        "claims": [
+          "(Z)>0",
+          "(fx)>0",
+          "(fy)>0",
+          "((u)-(cx))*(Z)==(fx)*(X)",
+          "((v)-(cy))*(Z)==(fy)*(Y)"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "((v)-(cy))*(Z)==(fy)*(Y)",
+        "witness": {
+          "Z": "1",
+          "X": "0",
+          "cx": "0",
+          "Y": "0",
+          "cy": "1/2",
+          "fx": "1",
+          "fy": "1",
+          "u": "0",
+          "v": "-1/2"
+        },
+        "reason": "counterexample",
+        "given": [
+          "(Z)>0"
+        ]
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "plane",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "点到平面",
+      "derivation": [
+        "nx=1",
+        "ny=0",
+        "nz=0",
+        "r=nx*dx+ny*dy+nz*dz"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "plane",
+        "title": "点到平面残差",
+        "why": "单位法向量下点差的法向投影",
+        "required": true,
+        "statement": "r=nx*dx+ny*dy+nz*dz",
+        "claims": [
+          "(nx)**2+(ny)**2+(nz)**2==1",
+          "(r)==(dx)*(nx)+(dy)*(ny)+(dz)*(nz)"
+        ],
+        "status": "VERIFIED",
+        "message": "2 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "plane",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "点到平面",
+      "derivation": [
+        "nx=1",
+        "ny=0",
+        "nz=0",
+        "r=-nx*dx+ny*dy+nz*dz"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "plane",
+        "title": "点到平面残差",
+        "why": "单位法向量下点差的法向投影",
+        "required": true,
+        "statement": "r=-nx*dx+ny*dy+nz*dz",
+        "claims": [
+          "(nx)**2+(ny)**2+(nz)**2==1",
+          "(r)==(dx)*(nx)+(dy)*(ny)+(dz)*(nz)"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "(r)==(dx)*(nx)+(dy)*(ny)+(dz)*(nz)",
+        "witness": {
+          "dx": "1",
+          "dy": "0",
+          "dz": "0",
+          "nx": "1",
+          "ny": "0",
+          "nz": "0",
+          "r": "-1"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "scale",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "假设 Z>0",
+        "pixel(X,Y,Z)=[X/Z,Y/Z]"
+      ]
+    },
+    "overall": "UNKNOWN",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "scale",
+        "title": "投影正尺度不变性",
+        "why": "三维点的投影是否保留正尺度不变性",
+        "required": false,
+        "statement": "pixel(X,Y,Z)=[X/Z,Y/Z]",
+        "claims": [
+          "(((propAuxScale*X))/((propAuxScale*Z)))==((X)/(Z))",
+          "(((propAuxScale*Y))/((propAuxScale*Z)))==((Y)/(Z))"
+        ],
+        "status": "VERIFIED",
+        "message": "2 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "scale",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "假设 Z>0",
+        "pixel(X,Y,Z)=[X/Z,Y]"
+      ]
+    },
+    "overall": "UNKNOWN",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "scale",
+        "title": "投影正尺度不变性",
+        "why": "三维点的投影是否保留正尺度不变性",
+        "required": false,
+        "statement": "pixel(X,Y,Z)=[X/Z,Y]",
+        "claims": [
+          "(((propAuxScale*X))/((propAuxScale*Z)))==((X)/(Z))",
+          "((propAuxScale*Y))==(Y)"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "((propAuxScale*Y))==(Y)",
+        "witness": {
+          "Z": "1",
+          "X": "0",
+          "Y": "-1",
+          "propAuxScale": "1/2"
+        },
+        "reason": "counterexample",
+        "detail": "存在满足前提且使结论为假的输入。反例输入 Z=1, X=0, Y=-1"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "gain",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "P=1",
+        "R=1",
+        "H=1",
+        "K=0.5"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "gain",
+        "title": "标量卡尔曼增益",
+        "why": "标量线性观测的卡尔曼增益，P 为先验方差",
+        "required": true,
+        "statement": "K=0.5",
+        "claims": [
+          "(P)>=0",
+          "(R)>0",
+          "(K)*((H)*(H)*(P)+(R))==(P)*(H)"
+        ],
+        "status": "VERIFIED",
+        "message": "3 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "gain",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "P=1",
+        "R=1",
+        "H=1",
+        "K=1"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "gain",
+        "title": "标量卡尔曼增益",
+        "why": "标量线性观测的卡尔曼增益，P 为先验方差",
+        "required": true,
+        "statement": "K=1",
+        "claims": [
+          "(P)>=0",
+          "(R)>0",
+          "(K)*((H)*(H)*(P)+(R))==(P)*(H)"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "(K)*((H)*(H)*(P)+(R))==(P)*(H)",
+        "witness": {
+          "P": "1",
+          "R": "1",
+          "H": "1",
+          "K": "1"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "schur",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "H=[[4]]",
+        "B=[[1]]",
+        "D=[[2]]",
+        "D_inv=[[0.5]]",
+        "S=H-B@D_inv@B.T"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "schur",
+        "title": "分块消元",
+        "why": "分块系统消元结果及被消元块求逆",
+        "required": true,
+        "statement": "S=H-B@D_inv@B.T",
+        "claims": [
+          "((D_1_1)*(D_inv_1_1))==(1)",
+          "((H_1_1)-(((B_1_1)*(D_inv_1_1))*(B_1_1)))==((H_1_1)-(((B_1_1)*(D_inv_1_1))*(B_1_1)))"
+        ],
+        "status": "VERIFIED",
+        "message": "2 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "schur",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "H=[[4]]",
+        "B=[[1]]",
+        "D=[[2]]",
+        "D_inv=[[0.5]]",
+        "S=H+B@D_inv@B.T"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "schur",
+        "title": "分块消元",
+        "why": "分块系统消元结果及被消元块求逆",
+        "required": true,
+        "statement": "S=H+B@D_inv@B.T",
+        "claims": [
+          "((D_1_1)*(D_inv_1_1))==(1)",
+          "((H_1_1)+(((B_1_1)*(D_inv_1_1))*(B_1_1)))==((H_1_1)-(((B_1_1)*(D_inv_1_1))*(B_1_1)))"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "((H_1_1)+(((B_1_1)*(D_inv_1_1))*(B_1_1)))==((H_1_1)-(((B_1_1)*(D_inv_1_1))*(B_1_1)))",
+        "witness": {
+          "H_1_1": "4",
+          "B_1_1": "1",
+          "D_1_1": "2",
+          "D_inv_1_1": "1/2",
+          "S_1_1": "9/2"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "stationary",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "J=[[1],[1]]",
+        "r_star=[1,-1]"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "stationary",
+        "title": "正规方程 Jᵀr=0",
+        "why": "无约束最小二乘驻点需满足 Jᵀr=0，普通残差不要求驻点",
+        "required": true,
+        "statement": "J=[[1],[1]]；r_star=[1,-1]",
+        "claims": [
+          "(J_1_1)*(r_star_1)+(J_2_1)*(r_star_2)==0"
+        ],
+        "status": "VERIFIED",
+        "message": "1 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "stationary",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "J=[[1],[1]]",
+        "r_star=[1,1]"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "stationary",
+        "title": "正规方程 Jᵀr=0",
+        "why": "无约束最小二乘驻点需满足 Jᵀr=0，普通残差不要求驻点",
+        "required": true,
+        "statement": "J=[[1],[1]]；r_star=[1,1]",
+        "claims": [
+          "(J_1_1)*(r_star_1)+(J_2_1)*(r_star_2)==0"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "(J_1_1)*(r_star_1)+(J_2_1)*(r_star_2)==0",
+        "witness": {
+          "J_1_1": "1",
+          "J_2_1": "1",
+          "r_star_1": "1",
+          "r_star_2": "1"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "brake",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "delay=1",
+        "decel=1",
+        "假设 v>=0",
+        "stop_distance=v+v^2/2"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "brake",
+        "title": "匀减速与纯延迟停车距离",
+        "why": "纯延迟与恒定减速下的停车距离下界",
+        "required": true,
+        "statement": "stop_distance=v+v^2/2",
+        "claims": [
+          "(v)>=0",
+          "(delay)>=0",
+          "(decel)>0",
+          "2*(decel)*((stop_distance)-(v)*(delay))>=(v)**2"
+        ],
+        "status": "VERIFIED",
+        "message": "3 条结论的否定均不可满足",
+        "given": [
+          "(v)>=0"
+        ]
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "brake",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "delay=1",
+        "decel=1",
+        "假设 v>=0",
+        "stop_distance=v^2/2"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "brake",
+        "title": "匀减速与纯延迟停车距离",
+        "why": "纯延迟与恒定减速下的停车距离下界",
+        "required": true,
+        "statement": "stop_distance=v^2/2",
+        "claims": [
+          "(v)>=0",
+          "(delay)>=0",
+          "(decel)>0",
+          "2*(decel)*((stop_distance)-(v)*(delay))>=(v)**2"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "2*(decel)*((stop_distance)-(v)*(delay))>=(v)**2",
+        "witness": {
+          "v": "1",
+          "delay": "1",
+          "decel": "1",
+          "stop_distance": "1/2"
+        },
+        "reason": "counterexample",
+        "given": [
+          "(v)>=0"
+        ]
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "distance",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "delta=[3,4]",
+        "distance=5"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "distance",
+        "title": "欧氏距离平方",
+        "why": "欧氏距离非负且平方为分量平方和",
+        "required": true,
+        "statement": "distance=5",
+        "claims": [
+          "(distance)>=0",
+          "(distance)**2==(delta_1)*(delta_1)+(delta_2)*(delta_2)"
+        ],
+        "status": "VERIFIED",
+        "message": "2 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "distance",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "delta=[3,4]",
+        "distance=-5"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "distance",
+        "title": "欧氏距离平方",
+        "why": "欧氏距离非负且平方为分量平方和",
+        "required": true,
+        "statement": "distance=-5",
+        "claims": [
+          "(distance)>=0",
+          "(distance)**2==(delta_1)*(delta_1)+(delta_2)*(delta_2)"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "(distance)>=0",
+        "witness": {
+          "delta_1": "3",
+          "delta_2": "4",
+          "distance": "-5"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "equality",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "z=2*x",
+        "z==x+x"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L1",
+        "kind": "equality",
+        "title": "表达式一致性",
+        "why": "检查推导中的数学关系",
+        "required": true,
+        "statement": "z==x+x",
+        "claims": [
+          "(z)==((x)+(x))"
+        ],
+        "status": "VERIFIED",
+        "message": "1 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "equality",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "z=2*x",
+        "z==x+1"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L1",
+        "kind": "equality",
+        "title": "表达式一致性",
+        "why": "检查推导中的数学关系",
+        "required": true,
+        "statement": "z==x+1",
+        "claims": [
+          "(z)==((x)+(1))"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "(z)==((x)+(1))",
+        "witness": {
+          "x": "2",
+          "z": "4"
+        },
+        "reason": "counterexample",
+        "detail": "等式左边为 4，右边为 3"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "lyapunov",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "V=x*x",
+        "V_next=x*x/4"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "lyapunov",
+        "title": "离散李雅普诺夫函数严格下降",
+        "why": "候选能量在原点为零，在其余状态严格下降并保持非负",
+        "required": true,
+        "statement": "V_next=x*x/4",
+        "claims": [
+          "(x**2)>=0",
+          "(x**2)!=0 or ((V)==0 and (V_next)==0)",
+          "(x**2)==0 or (0<=(V_next) and (V_next)<(V))"
+        ],
+        "status": "VERIFIED",
+        "message": "3 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "lyapunov",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "V=x*x",
+        "V_next=x*x"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "lyapunov",
+        "title": "离散李雅普诺夫函数严格下降",
+        "why": "候选能量在原点为零，在其余状态严格下降并保持非负",
+        "required": true,
+        "statement": "V_next=x*x",
+        "claims": [
+          "(x**2)>=0",
+          "(x**2)!=0 or ((V)==0 and (V_next)==0)",
+          "(x**2)==0 or (0<=(V_next) and (V_next)<(V))"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "(x**2)==0 or (0<=(V_next) and (V_next)<(V))",
+        "witness": {
+          "x": "-1",
+          "V": "1",
+          "V_next": "1"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "chain",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "J_outer=[[1,1],[0,1]]",
+        "J_inner=[[1,0],[0,2]]",
+        "J_total=J_outer@J_inner"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "chain",
+        "title": "矩阵链式法则",
+        "why": "复合映射应按外层乘内层的顺序传播雅可比",
+        "required": true,
+        "statement": "J_total=J_outer@J_inner",
+        "claims": [
+          "((J_outer_1_1)*(J_inner_1_1)+(J_outer_1_2)*(J_inner_2_1))==((J_outer_1_1)*(J_inner_1_1)+(J_outer_1_2)*(J_inner_2_1))",
+          "((J_outer_1_1)*(J_inner_1_2)+(J_outer_1_2)*(J_inner_2_2))==((J_outer_1_1)*(J_inner_1_2)+(J_outer_1_2)*(J_inner_2_2))",
+          "((J_outer_2_1)*(J_inner_1_1)+(J_outer_2_2)*(J_inner_2_1))==((J_outer_2_1)*(J_inner_1_1)+(J_outer_2_2)*(J_inner_2_1))",
+          "((J_outer_2_1)*(J_inner_1_2)+(J_outer_2_2)*(J_inner_2_2))==((J_outer_2_1)*(J_inner_1_2)+(J_outer_2_2)*(J_inner_2_2))"
+        ],
+        "status": "VERIFIED",
+        "message": "4 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "chain",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "J_outer=[[1,1],[0,1]]",
+        "J_inner=[[1,0],[0,2]]",
+        "J_total=J_inner@J_outer"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "chain",
+        "title": "矩阵链式法则",
+        "why": "复合映射应按外层乘内层的顺序传播雅可比",
+        "required": true,
+        "statement": "J_total=J_inner@J_outer",
+        "claims": [
+          "((J_inner_1_1)*(J_outer_1_1)+(J_inner_1_2)*(J_outer_2_1))==((J_outer_1_1)*(J_inner_1_1)+(J_outer_1_2)*(J_inner_2_1))",
+          "((J_inner_1_1)*(J_outer_1_2)+(J_inner_1_2)*(J_outer_2_2))==((J_outer_1_1)*(J_inner_1_2)+(J_outer_1_2)*(J_inner_2_2))",
+          "((J_inner_2_1)*(J_outer_1_1)+(J_inner_2_2)*(J_outer_2_1))==((J_outer_2_1)*(J_inner_1_1)+(J_outer_2_2)*(J_inner_2_1))",
+          "((J_inner_2_1)*(J_outer_1_2)+(J_inner_2_2)*(J_outer_2_2))==((J_outer_2_1)*(J_inner_1_2)+(J_outer_2_2)*(J_inner_2_2))"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "((J_inner_1_1)*(J_outer_1_2)+(J_inner_1_2)*(J_outer_2_2))==((J_outer_1_1)*(J_inner_1_2)+(J_outer_1_2)*(J_inner_2_2))",
+        "witness": {
+          "J_outer_1_1": "1",
+          "J_outer_1_2": "1",
+          "J_outer_2_1": "0",
+          "J_outer_2_2": "1",
+          "J_inner_1_1": "1",
+          "J_inner_1_2": "0",
+          "J_inner_2_1": "0",
+          "J_inner_2_2": "2",
+          "J_total_1_1": "1",
+          "J_total_1_2": "1",
+          "J_total_2_1": "0",
+          "J_total_2_2": "2"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "mse",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "errors=[3,4]",
+        "mse=12.5"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "mse",
+        "title": "均方误差",
+        "why": "残差平方和除以分量数",
+        "required": true,
+        "statement": "mse=12.5",
+        "claims": [
+          "(mse)*2==(errors_1)*(errors_1)+(errors_2)*(errors_2)"
+        ],
+        "status": "VERIFIED",
+        "message": "1 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "mse",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "errors=[3,4]",
+        "mse=25"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "mse",
+        "title": "均方误差",
+        "why": "残差平方和除以分量数",
+        "required": true,
+        "statement": "mse=25",
+        "claims": [
+          "(mse)*2==(errors_1)*(errors_1)+(errors_2)*(errors_2)"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "(mse)*2==(errors_1)*(errors_1)+(errors_2)*(errors_2)",
+        "witness": {
+          "errors_1": "3",
+          "errors_2": "4",
+          "mse": "25"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "cross",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "a=[1,0,0]",
+        "b=[0,1,0]",
+        "cross_product=[0,0,1]"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "cross",
+        "title": "三维向量叉积",
+        "why": "三维向量右手叉积各分量应一致",
+        "required": true,
+        "statement": "cross_product=[0,0,1]",
+        "claims": [
+          "(0)==(a_2)*(b_3)-(a_3)*(b_2)",
+          "(0)==(a_3)*(b_1)-(a_1)*(b_3)",
+          "(1)==(a_1)*(b_2)-(a_2)*(b_1)"
+        ],
+        "status": "VERIFIED",
+        "message": "3 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "cross",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "a=[1,0,0]",
+        "b=[0,1,0]",
+        "cross_product=[0,0,-1]"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "cross",
+        "title": "三维向量叉积",
+        "why": "三维向量右手叉积各分量应一致",
+        "required": true,
+        "statement": "cross_product=[0,0,-1]",
+        "claims": [
+          "(0)==(a_2)*(b_3)-(a_3)*(b_2)",
+          "(0)==(a_3)*(b_1)-(a_1)*(b_3)",
+          "(-(1))==(a_1)*(b_2)-(a_2)*(b_1)"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "(-(1))==(a_1)*(b_2)-(a_2)*(b_1)",
+        "witness": {
+          "a_1": "1",
+          "a_2": "0",
+          "a_3": "0",
+          "b_1": "0",
+          "b_2": "1",
+          "b_3": "0",
+          "cross_product_1": "0",
+          "cross_product_2": "0",
+          "cross_product_3": "-1"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "partition",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "guard_a=v<0",
+        "guard_b=v>=0"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "partition",
+        "title": "守卫互斥且完备",
+        "why": "分支整体是否形成互斥且完备的划分",
+        "required": true,
+        "statement": "guard_a、guard_b",
+        "claims": [
+          "(v<0) or (v>=0)",
+          "not ((v>=0) and (v<0))"
+        ],
+        "status": "VERIFIED",
+        "message": "2 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "partition",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "guard_a=v<0",
+        "guard_b=v>=-1"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "partition",
+        "title": "守卫互斥且完备",
+        "why": "分支整体是否形成互斥且完备的划分",
+        "required": true,
+        "statement": "guard_a、guard_b",
+        "claims": [
+          "(v<0) or (v>=-1)",
+          "not ((v>=-1) and (v<0))"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "not ((v>=-1) and (v<0))",
+        "witness": {
+          "v": "-1/2"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "coverage",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "guard_a=v<0",
+        "guard_b=v>=0"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "coverage",
+        "title": "守卫完备性",
+        "why": "同一输入是否至少触发一个分支",
+        "required": true,
+        "statement": "guard_a、guard_b",
+        "claims": [
+          "(v<0) or (v>=0)"
+        ],
+        "status": "VERIFIED",
+        "message": "1 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "coverage",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "guard_a=v<0",
+        "guard_b=v>0"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "coverage",
+        "title": "守卫完备性",
+        "why": "同一输入是否至少触发一个分支",
+        "required": true,
+        "statement": "guard_a、guard_b",
+        "claims": [
+          "(v<0) or (v>0)"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "(v<0) or (v>0)",
+        "witness": {
+          "v": "0"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "exclusion",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "guard_a=v<0",
+        "guard_b=v>=0"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "exclusion",
+        "title": "守卫互斥性",
+        "why": "同一输入是否可能触发多个分支",
+        "required": true,
+        "statement": "guard_a、guard_b",
+        "claims": [
+          "not ((v>=0) and (v<0))"
+        ],
+        "status": "VERIFIED",
+        "message": "1 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "exclusion",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "guard_a=v<0",
+        "guard_b=v>=-1"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "exclusion",
+        "title": "守卫互斥性",
+        "why": "同一输入是否可能触发多个分支",
+        "required": true,
+        "statement": "guard_a、guard_b",
+        "claims": [
+          "not ((v>=-1) and (v<0))"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "not ((v>=-1) and (v<0))",
+        "witness": {
+          "v": "-1/2"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "implication",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "requires_drive=speed>0",
+        "guard_drive=speed>1"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "implication",
+        "title": "转移前置条件蕴含",
+        "why": "检查转移条件能否保证进入该状态所需前提",
+        "required": true,
+        "statement": "guard_drive = speed>1；requires_drive = speed>0",
+        "claims": [
+          "not (speed>1) or (speed>0)"
+        ],
+        "status": "VERIFIED",
+        "message": "1 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "implication",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "requires_drive=speed>0",
+        "guard_drive=speed>=0"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "implication",
+        "title": "转移前置条件蕴含",
+        "why": "检查转移条件能否保证进入该状态所需前提",
+        "required": true,
+        "statement": "guard_drive = speed>=0；requires_drive = speed>0",
+        "claims": [
+          "not (speed>=0) or (speed>0)"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "not (speed>=0) or (speed>0)",
+        "witness": {
+          "speed": "0"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "dwell",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "t_enter=1",
+        "min_dwell=2",
+        "t_exit=3"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "dwell",
+        "title": "持续时间下界",
+        "why": "停留时间需达到最小驻留时长",
+        "required": true,
+        "statement": "t_enter=1；t_exit=3；min_dwell=2",
+        "claims": [
+          "(min_dwell)>=0",
+          "(t_exit)-(t_enter)>=(min_dwell)"
+        ],
+        "status": "VERIFIED",
+        "message": "2 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "dwell",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "t_enter=1",
+        "min_dwell=2",
+        "t_exit=2"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "dwell",
+        "title": "持续时间下界",
+        "why": "停留时间需达到最小驻留时长",
+        "required": true,
+        "statement": "t_enter=1；t_exit=2；min_dwell=2",
+        "claims": [
+          "(min_dwell)>=0",
+          "(t_exit)-(t_enter)>=(min_dwell)"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "(t_exit)-(t_enter)>=(min_dwell)",
+        "witness": {
+          "t_enter": "1",
+          "min_dwell": "2",
+          "t_exit": "2"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "freshness",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "now=10",
+        "max_age=1",
+        "stamp=9"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "freshness",
+        "title": "观测新鲜度",
+        "why": "数据时间戳不得来自未来或超出容限",
+        "required": true,
+        "statement": "stamp=9；now=10；max_age=1",
+        "claims": [
+          "(max_age)>=0",
+          "0<=(now)-(stamp)<=(max_age)"
+        ],
+        "status": "VERIFIED",
+        "message": "2 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "freshness",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "now=10",
+        "max_age=1",
+        "stamp=11"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "freshness",
+        "title": "观测新鲜度",
+        "why": "数据时间戳不得来自未来或超出容限",
+        "required": true,
+        "statement": "stamp=11；now=10；max_age=1",
+        "claims": [
+          "(max_age)>=0",
+          "0<=(now)-(stamp)<=(max_age)"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "0<=(now)-(stamp)<=(max_age)",
+        "witness": {
+          "now": "10",
+          "max_age": "1",
+          "stamp": "11"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "periodic",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "period=1",
+        "work=0.1",
+        "jitter=0.2",
+        "deadline=1.3"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "periodic",
+        "title": "周期轮询最坏相位响应上界",
+        "why": "响应上界需计入一整个轮询周期、处理耗时和抖动",
+        "required": true,
+        "statement": "period=1；work=0.1；jitter=0.2；deadline=1.3",
+        "claims": [
+          "(period)>0",
+          "(work)>=0",
+          "(jitter)>=0",
+          "(period)+(work)+(jitter)<=(deadline)"
+        ],
+        "status": "VERIFIED",
+        "message": "4 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "periodic",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "period=1",
+        "work=0.1",
+        "jitter=0.2",
+        "deadline=1.2"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "periodic",
+        "title": "周期轮询最坏相位响应上界",
+        "why": "响应上界需计入一整个轮询周期、处理耗时和抖动",
+        "required": true,
+        "statement": "period=1；work=0.1；jitter=0.2；deadline=1.2",
+        "claims": [
+          "(period)>0",
+          "(work)>=0",
+          "(jitter)>=0",
+          "(period)+(work)+(jitter)<=(deadline)"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "(period)+(work)+(jitter)<=(deadline)",
+        "witness": {
+          "period": "1",
+          "work": "1/10",
+          "jitter": "1/5",
+          "deadline": "6/5"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "balance",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "total=3",
+        "counts=[1,2]"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "balance",
+        "title": "非负计数守恒",
+        "why": "分项计数非负且合计等于总数",
+        "required": true,
+        "statement": "counts=[1,2]",
+        "claims": [
+          "(total)>=0",
+          "(1)>=0",
+          "(2)>=0",
+          "(total)==(1)+(2)"
+        ],
+        "status": "VERIFIED",
+        "message": "4 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "balance",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "total=3",
+        "counts=[1,3]"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "balance",
+        "title": "非负计数守恒",
+        "why": "分项计数非负且合计等于总数",
+        "required": true,
+        "statement": "counts=[1,3]",
+        "claims": [
+          "(total)>=0",
+          "(1)>=0",
+          "(3)>=0",
+          "(total)==(1)+(3)"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "(total)==(1)+(3)",
+        "witness": {
+          "total": "3",
+          "counts_1": "1",
+          "counts_2": "3"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "timeout",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "expired=limit>0 and elapsed>=limit"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "timeout",
+        "title": "非正超时停用与正超时边界",
+        "why": "非正限值停用，正限值在达到时触发",
+        "required": true,
+        "statement": "expired = limit>0 and elapsed>=limit",
+        "claims": [
+          "not (limit>0 and elapsed>=limit) or ((limit)>0 and (elapsed)>=(limit))",
+          "not ((limit)>0 and (elapsed)>=(limit)) or (limit>0 and elapsed>=limit)"
+        ],
+        "status": "VERIFIED",
+        "message": "2 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "timeout",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "expired=elapsed>=limit"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "timeout",
+        "title": "非正超时停用与正超时边界",
+        "why": "非正限值停用，正限值在达到时触发",
+        "required": true,
+        "statement": "expired = elapsed>=limit",
+        "claims": [
+          "not (elapsed>=limit) or ((limit)>0 and (elapsed)>=(limit))",
+          "not ((limit)>0 and (elapsed)>=(limit)) or (elapsed>=limit)"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "not (elapsed>=limit) or ((limit)>0 and (elapsed)>=(limit))",
+        "witness": {
+          "elapsed": "0",
+          "limit": "0"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "ordered",
+    "expected": "VERIFIED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "timestamps=[1,2,3]"
+      ]
+    },
+    "overall": "VERIFIED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "ordered",
+        "title": "事件时间有序",
+        "why": "事件序列的时间戳应非递减",
+        "required": true,
+        "statement": "timestamps=[1,2,3]",
+        "claims": [
+          "(1)<=(2)",
+          "(2)<=(3)"
+        ],
+        "status": "VERIFIED",
+        "message": "2 条结论的否定均不可满足"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  },
+  {
+    "target": "ordered",
+    "expected": "FAILED",
+    "input": {
+      "id": "Example",
+      "title": "推导",
+      "derivation": [
+        "timestamps=[1,3,2]"
+      ]
+    },
+    "overall": "FAILED",
+    "checks": [
+      {
+        "level": "L2",
+        "kind": "ordered",
+        "title": "事件时间有序",
+        "why": "事件序列的时间戳应非递减",
+        "required": true,
+        "statement": "timestamps=[1,3,2]",
+        "claims": [
+          "(1)<=(3)",
+          "(3)<=(2)"
+        ],
+        "status": "FAILED",
+        "message": "存在满足前提且使结论为假的输入",
+        "claim": "(3)<=(2)",
+        "witness": {
+          "timestamps_1": "1",
+          "timestamps_2": "3",
+          "timestamps_3": "2"
+        },
+        "reason": "counterexample"
+      }
+    ],
+    "unresolved": [],
+    "ok": true
+  }
+]
